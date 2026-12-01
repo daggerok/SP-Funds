@@ -8,20 +8,20 @@
   "terValue": 0.5,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$17.46",
-  "navValue": 17.46,
-  "aum": "$490.16M",
-  "aumValue": 490160000,
-  "asOfDate": "2026-11-27",
+  "nav": "$17.45",
+  "navValue": 17.45,
+  "aum": "$490.01M",
+  "aumValue": 490010000,
+  "asOfDate": "2026-11-30",
   "inceptionDate": "2019-12-27",
   "exchange": "NYSE",
-  "closePrice": "$17.47",
-  "closePriceValue": 17.47,
-  "closePriceAsOfDate": "2026-11-27",
-  "premiumDiscount": "0.06%",
-  "premiumDiscountValue": 0.06,
+  "closePrice": "$17.45",
+  "closePriceValue": 17.45,
+  "closePriceAsOfDate": "2026-11-30",
+  "premiumDiscount": "-0.02%",
+  "premiumDiscountValue": -0.02,
   "sharesOutstanding": 28075000,
-  "midpoint": 490189500,
+  "midpoint": 489908750,
   "cusip": "886364702",
   "isin": null,
   "distributions": {
@@ -428,8 +428,8 @@
     "cagr5y": 0.72,
     "cagr10y": null,
     "siAnn": 0.92,
-    "dividendYield": 3.57,
-    "dividendYieldText": "3.57%",
+    "dividendYield": 3.58,
+    "dividendYieldText": "3.58%",
     "dividendYieldBasis": "indicated",
     "secYield": 5.24,
     "secYieldText": "5.24%",
@@ -441,8 +441,8 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 176,
-    "asOfDate": "2026-11-30"
+    "totalRows": 177,
+    "asOfDate": "2026-12-01"
   },
   "history": {
     "pages": [
@@ -450,10 +450,10 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1738,
-    "asOfDate": "2026-11-30"
+    "totalRows": 1739,
+    "asOfDate": "2026-12-01"
   },
-  "generatedAt": "2026-12-01T04:56:33Z",
+  "generatedAt": "2026-12-01T17:25:47Z",
   "netTerValue": 0.5,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -474,11 +474,11 @@
     "benchmark": "Bloomberg Global Aggregate Index"
   },
   "yields": {
-    "dividendYield": 3.57,
-    "dividendYieldText": "3.57%",
+    "dividendYield": 3.58,
+    "dividendYieldText": "3.58%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "derived: latest official distribution x inferred payments per year / official NAV",
-    "distributionRate": 3.57,
+    "distributionRate": 3.58,
     "secYield": 5.24,
     "secYieldText": "5.24%",
     "secYieldKind": "official SP Funds 30-day SEC yield (fund page Fund Details)"

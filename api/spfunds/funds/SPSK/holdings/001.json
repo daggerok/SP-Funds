@@ -3,7 +3,7 @@
   "kind": "holdings",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 176,
+  "totalRows": 177,
   "headers": [
     "Name",
     "Ticker",
@@ -19,7 +19,7 @@
       "Ticker": "BT6MTT4",
       "Identifier": "BT6MTT4",
       "Weight": "1.7",
-      "Market Value": "8353256.67",
+      "Market Value": "8345837.38",
       "Shares Held": "8971000",
       "Asset Category": "Fixed Income"
     },
@@ -27,8 +27,8 @@
       "Name": "Global Sukuk Ventures 4.25% 11/10/2035",
       "Ticker": "BVSYBV8",
       "Identifier": "BVSYBV8",
-      "Weight": "1.52",
-      "Market Value": "7474595.71",
+      "Weight": "1.53",
+      "Market Value": "7482066.18",
       "Shares Held": "8169000",
       "Asset Category": "Fixed Income"
     },
@@ -37,7 +37,7 @@
       "Ticker": "BNDT833",
       "Identifier": "BNDT833",
       "Weight": "1.51",
-      "Market Value": "7398067.82",
+      "Market Value": "7378727.37",
       "Shares Held": "7870000",
       "Asset Category": "Fixed Income"
     },
@@ -46,7 +46,7 @@
       "Ticker": "BNC3KG3",
       "Identifier": "BNC3KG3",
       "Weight": "1.5",
-      "Market Value": "7352500.82",
+      "Market Value": "7343573.91",
       "Shares Held": "7568000",
       "Asset Category": "Fixed Income"
     },
@@ -55,34 +55,43 @@
       "Ticker": "BNKVR46",
       "Identifier": "BNKVR46",
       "Weight": "1.46",
-      "Market Value": "7176866.1",
+      "Market Value": "7169978.25",
       "Shares Held": "8175000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Suci Second Investment Co 6% 10/25/2028",
-      "Ticker": "BMWPXT6",
-      "Identifier": "BMWPXT6",
+      "Name": "Cash & Other",
+      "Ticker": "Cash&Other",
+      "Identifier": "Cash&Other",
       "Weight": "1.3",
-      "Market Value": "6373154.11",
-      "Shares Held": "6324000",
-      "Asset Category": "Equity"
+      "Market Value": "6355742.04",
+      "Shares Held": "6355742",
+      "Asset Category": "Cash"
     },
     {
       "Name": "KSA Sukuk Ltd 5.268% 10/25/2028",
       "Ticker": "BM9WJ69",
       "Identifier": "BM9WJ69",
       "Weight": "1.28",
-      "Market Value": "6297234.86",
+      "Market Value": "6295379.34",
       "Shares Held": "6304000",
       "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Suci Second Investment Co 6% 10/25/2028",
+      "Ticker": "BMWPXT6",
+      "Identifier": "BMWPXT6",
+      "Weight": "1.25",
+      "Market Value": "6112128.81",
+      "Shares Held": "6074000",
+      "Asset Category": "Equity"
     },
     {
       "Name": "KSA Sukuk Ltd 5.25% 06/04/2034",
       "Ticker": "BN6KFN2",
       "Identifier": "BN6KFN2",
       "Weight": "1.21",
-      "Market Value": "5941876.84",
+      "Market Value": "5927513.22",
       "Shares Held": "6114000",
       "Asset Category": "Fixed Income"
     },
@@ -91,25 +100,16 @@
       "Ticker": "BT7N0N7",
       "Identifier": "BT7N0N7",
       "Weight": "1.2",
-      "Market Value": "5880905.76",
+      "Market Value": "5872126.67",
       "Shares Held": "6158000",
       "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Cash & Other",
-      "Ticker": "Cash&Other",
-      "Identifier": "Cash&Other",
-      "Weight": "1.19",
-      "Market Value": "5848406.9",
-      "Shares Held": "5848407",
-      "Asset Category": "Cash"
     },
     {
       "Name": "KSA Sukuk Ltd 2.969% 10/29/2029",
       "Ticker": "BKPTPV7",
       "Identifier": "BKPTPV7",
       "Weight": "1.19",
-      "Market Value": "5819265.47",
+      "Market Value": "5813167.04",
       "Shares Held": "6239000",
       "Asset Category": "Fixed Income"
     },
@@ -117,45 +117,45 @@
       "Name": "KSA Ijarah Sukuk Ltd 5.598% 09/09/2036",
       "Ticker": "BWNN292",
       "Identifier": "BWNN292",
-      "Weight": "1.11",
-      "Market Value": "5416730.9",
+      "Weight": "1.1",
+      "Market Value": "5407013.35",
       "Shares Held": "5550000",
       "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Suci Second Investment Co 5.171% 03/05/2031",
-      "Ticker": "BSNZ0Q3",
-      "Identifier": "BSNZ0Q3",
-      "Weight": "1.11",
-      "Market Value": "5441529.09",
-      "Shares Held": "5577000",
-      "Asset Category": "Equity"
     },
     {
       "Name": "Isdb Trust Services NO 2 SARL 4.906% 10/03/2028",
       "Ticker": "BS298C8",
       "Identifier": "BS298C8",
       "Weight": "1.09",
-      "Market Value": "5329772.42",
+      "Market Value": "5321426.98",
       "Shares Held": "5325000",
       "Asset Category": "Fund"
-    },
-    {
-      "Name": "Suci Second Investment Co 5.133% 01/28/2036",
-      "Ticker": "BWQLPR2",
-      "Identifier": "BWQLPR2",
-      "Weight": "1.08",
-      "Market Value": "5283905.36",
-      "Shares Held": "5567000",
-      "Asset Category": "Equity"
     },
     {
       "Name": "Perusahaan Penerbit SBSN Indonesia III 4.7% 06/06/2032",
       "Ticker": "71567RAV8",
       "Identifier": "71567RAV8",
       "Weight": "1.07",
-      "Market Value": "5230863.4",
+      "Market Value": "5225904.4",
       "Shares Held": "5510000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Suci Second Investment Co 5.171% 03/05/2031",
+      "Ticker": "BSNZ0Q3",
+      "Identifier": "BSNZ0Q3",
+      "Weight": "1.07",
+      "Market Value": "5240982.12",
+      "Shares Held": "5377000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Suci Second Investment Co 5.133% 01/28/2036",
+      "Ticker": "BWQLPR2",
+      "Identifier": "BWQLPR2",
+      "Weight": "1.04",
+      "Market Value": "5087678.89",
+      "Shares Held": "5367000",
       "Asset Category": "Equity"
     },
     {
@@ -163,7 +163,7 @@
       "Ticker": "BQH7NQ2",
       "Identifier": "BQH7NQ2",
       "Weight": "1.03",
-      "Market Value": "5065617.47",
+      "Market Value": "5054743.4",
       "Shares Held": "5077000",
       "Asset Category": "Fund"
     },
@@ -172,7 +172,7 @@
       "Ticker": "BFX3CW6",
       "Identifier": "BFX3CW6",
       "Weight": "1.02",
-      "Market Value": "5022174.4",
+      "Market Value": "5017296.66",
       "Shares Held": "5135000",
       "Asset Category": "Fixed Income"
     },
@@ -181,7 +181,7 @@
       "Ticker": "BMFZL88",
       "Identifier": "BMFZL88",
       "Weight": "0.97",
-      "Market Value": "4763072.01",
+      "Market Value": "4755644.67",
       "Shares Held": "4862000",
       "Asset Category": "Fixed Income"
     },
@@ -190,7 +190,7 @@
       "Ticker": "BMQ80H8",
       "Identifier": "BMQ80H8",
       "Weight": "0.95",
-      "Market Value": "4676486.07",
+      "Market Value": "4670097.24",
       "Shares Held": "5375000",
       "Asset Category": "Fixed Income"
     },
@@ -199,7 +199,7 @@
       "Ticker": "BSNSS35",
       "Identifier": "BSNSS35",
       "Weight": "0.93",
-      "Market Value": "4545472.32",
+      "Market Value": "4541808.33",
       "Shares Held": "4745000",
       "Asset Category": "Fixed Income"
     },
@@ -208,7 +208,7 @@
       "Ticker": "BMF0F03",
       "Identifier": "BMF0F03",
       "Weight": "0.92",
-      "Market Value": "4490170.63",
+      "Market Value": "4483862.79",
       "Shares Held": "4502000",
       "Asset Category": "Fund"
     },
@@ -217,17 +217,8 @@
       "Ticker": "BTRVRW9",
       "Identifier": "BTRVRW9",
       "Weight": "0.9",
-      "Market Value": "4424819.68",
+      "Market Value": "4423631.09",
       "Shares Held": "4615000",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Suci Second Investment Co 4.875% 05/08/2032",
-      "Ticker": "BTTMQ67",
-      "Identifier": "BTTMQ67",
-      "Weight": "0.9",
-      "Market Value": "4426889.24",
-      "Shares Held": "4625000",
       "Asset Category": "Equity"
     },
     {
@@ -235,7 +226,7 @@
       "Ticker": "BVMSYK6",
       "Identifier": "BVMSYK6",
       "Weight": "0.9",
-      "Market Value": "4418340.54",
+      "Market Value": "4413209.72",
       "Shares Held": "4560000",
       "Asset Category": "Fixed Income"
     },
@@ -244,7 +235,7 @@
       "Ticker": "BP5JT43",
       "Identifier": "BP5JT43",
       "Weight": "0.89",
-      "Market Value": "4350131.01",
+      "Market Value": "4357051.97",
       "Shares Held": "4500000",
       "Asset Category": "Equity"
     },
@@ -253,7 +244,7 @@
       "Ticker": "BTWSBF6",
       "Identifier": "BTWSBF6",
       "Weight": "0.88",
-      "Market Value": "4334528.42",
+      "Market Value": "4321151.52",
       "Shares Held": "4428000",
       "Asset Category": "Fund"
     },
@@ -262,7 +253,7 @@
       "Ticker": "BL6LXR1",
       "Identifier": "BL6LXR1",
       "Weight": "0.88",
-      "Market Value": "4308424.81",
+      "Market Value": "4302595.53",
       "Shares Held": "4469000",
       "Asset Category": "Fixed Income"
     },
@@ -271,7 +262,7 @@
       "Ticker": "BVK2MP1",
       "Identifier": "BVK2MP1",
       "Weight": "0.87",
-      "Market Value": "4279114.75",
+      "Market Value": "4262954.5",
       "Shares Held": "4373000",
       "Asset Category": "Fund"
     },
@@ -280,7 +271,7 @@
       "Ticker": "BMZQ318",
       "Identifier": "BMZQ318",
       "Weight": "0.86",
-      "Market Value": "4224240.44",
+      "Market Value": "4224745.45",
       "Shares Held": "4252000",
       "Asset Category": "Equity"
     },
@@ -289,7 +280,7 @@
       "Ticker": "BL54L33",
       "Identifier": "BL54L33",
       "Weight": "0.85",
-      "Market Value": "4182919.24",
+      "Market Value": "4170290.32",
       "Shares Held": "4350000",
       "Asset Category": "Fixed Income"
     },
@@ -298,16 +289,25 @@
       "Ticker": "BMW2F46",
       "Identifier": "BMW2F46",
       "Weight": "0.85",
-      "Market Value": "4183916.51",
+      "Market Value": "4185643.11",
       "Shares Held": "4424000",
       "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Suci Second Investment Co 4.875% 05/08/2032",
+      "Ticker": "BTTMQ67",
+      "Identifier": "BTTMQ67",
+      "Weight": "0.82",
+      "Market Value": "4035504.23",
+      "Shares Held": "4225000",
+      "Asset Category": "Equity"
     },
     {
       "Name": "Adnoc Murban Sukuk Ltd 4.75% 05/06/2035",
       "Ticker": "BNKB6J4",
       "Identifier": "BNKB6J4",
       "Weight": "0.82",
-      "Market Value": "4037470.83",
+      "Market Value": "4029519.72",
       "Shares Held": "4255000",
       "Asset Category": "Fixed Income"
     },
@@ -316,7 +316,7 @@
       "Ticker": "BSNST43",
       "Identifier": "BSNST43",
       "Weight": "0.81",
-      "Market Value": "3992097.68",
+      "Market Value": "3988034.34",
       "Shares Held": "4248000",
       "Asset Category": "Fixed Income"
     },
@@ -325,17 +325,8 @@
       "Ticker": "BL6LXQ0",
       "Identifier": "BL6LXQ0",
       "Weight": "0.81",
-      "Market Value": "3965788.42",
+      "Market Value": "3966457.68",
       "Shares Held": "4289000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Saudi Electricity Sukuk Programme Co 5.684% 04/11/2053",
-      "Ticker": "BP68Z63",
-      "Identifier": "BP68Z63",
-      "Weight": "0.79",
-      "Market Value": "3857368.13",
-      "Shares Held": "4452000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -343,7 +334,7 @@
       "Ticker": "BMW2F24",
       "Identifier": "BMW2F24",
       "Weight": "0.79",
-      "Market Value": "3855332.63",
+      "Market Value": "3860650.66",
       "Shares Held": "4265000",
       "Asset Category": "Fixed Income"
     },
@@ -352,7 +343,7 @@
       "Ticker": "BN4L5K4",
       "Identifier": "BN4L5K4",
       "Weight": "0.77",
-      "Market Value": "3752078.96",
+      "Market Value": "3749874.22",
       "Shares Held": "3789000",
       "Asset Category": "Fixed Income"
     },
@@ -361,44 +352,53 @@
       "Ticker": "BTXQV82",
       "Identifier": "BTXQV82",
       "Weight": "0.76",
-      "Market Value": "3704291.69",
+      "Market Value": "3703809.82",
       "Shares Held": "3772000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Saudi Electricity Sukuk Programme Co 5.194% 02/13/2034",
-      "Ticker": "BRBZFJ6",
-      "Identifier": "BRBZFJ6",
-      "Weight": "0.76",
-      "Market Value": "3737594.18",
-      "Shares Held": "3934000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Suci Second Investment Co 6.25% 10/25/2033",
-      "Ticker": "BMWPY26",
-      "Identifier": "BMWPY26",
-      "Weight": "0.75",
-      "Market Value": "3681286.72",
-      "Shares Held": "3595000",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "EDO Sukuk Ltd 5.875% 09/21/2033",
-      "Ticker": "BR55K75",
-      "Identifier": "BR55K75",
-      "Weight": "0.73",
-      "Market Value": "3554151.73",
-      "Shares Held": "3600000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "STC Sukuk Co Ltd 3.89% 05/13/2029",
       "Ticker": "BHNG702",
       "Identifier": "BHNG702",
-      "Weight": "0.71",
-      "Market Value": "3503919.61",
+      "Weight": "0.72",
+      "Market Value": "3507603.29",
       "Shares Held": "3653000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Saudi Electricity Sukuk Programme Co 5.194% 02/13/2034",
+      "Ticker": "BRBZFJ6",
+      "Identifier": "BRBZFJ6",
+      "Weight": "0.72",
+      "Market Value": "3546343.01",
+      "Shares Held": "3734000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "EDO Sukuk Ltd 5.875% 09/21/2033",
+      "Ticker": "BR55K75",
+      "Identifier": "BR55K75",
+      "Weight": "0.72",
+      "Market Value": "3551026.68",
+      "Shares Held": "3600000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Suci Second Investment Co 6.25% 10/25/2033",
+      "Ticker": "BMWPY26",
+      "Identifier": "BMWPY26",
+      "Weight": "0.71",
+      "Market Value": "3468158.18",
+      "Shares Held": "3395000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Saudi Electricity Sukuk Programme Co 5.684% 04/11/2053",
+      "Ticker": "BP68Z63",
+      "Identifier": "BP68Z63",
+      "Weight": "0.71",
+      "Market Value": "3503188.73",
+      "Shares Held": "4052000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -406,7 +406,7 @@
       "Ticker": "BWNN2B4",
       "Identifier": "BWNN2B4",
       "Weight": "0.71",
-      "Market Value": "3489573.28",
+      "Market Value": "3494616.88",
       "Shares Held": "3550000",
       "Asset Category": "Fixed Income"
     },
@@ -415,7 +415,7 @@
       "Ticker": "BYZPV04",
       "Identifier": "BYZPV04",
       "Weight": "0.7",
-      "Market Value": "3419188.88",
+      "Market Value": "3418991.97",
       "Shares Held": "3490000",
       "Asset Category": "Fixed Income"
     },
@@ -424,7 +424,7 @@
       "Ticker": "BVPH626",
       "Identifier": "BVPH626",
       "Weight": "0.7",
-      "Market Value": "3410507.19",
+      "Market Value": "3411562.5",
       "Shares Held": "3639000",
       "Asset Category": "Equity"
     },
@@ -433,7 +433,7 @@
       "Ticker": "BS48856",
       "Identifier": "BS48856",
       "Weight": "0.69",
-      "Market Value": "3395420.17",
+      "Market Value": "3395093.52",
       "Shares Held": "3660000",
       "Asset Category": "Fixed Income"
     },
@@ -442,17 +442,8 @@
       "Ticker": "BMBQK33",
       "Identifier": "BMBQK33",
       "Weight": "0.67",
-      "Market Value": "3281038.24",
+      "Market Value": "3277102.08",
       "Shares Held": "3320000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Saudi Electricity Sukuk Programme Co 5.065% 01/22/2036",
-      "Ticker": "BVMLPD5",
-      "Identifier": "BVMLPD5",
-      "Weight": "0.66",
-      "Market Value": "3217562.16",
-      "Shares Held": "3524000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -460,25 +451,16 @@
       "Ticker": "BQH8G66",
       "Identifier": "BQH8G66",
       "Weight": "0.66",
-      "Market Value": "3226694.28",
+      "Market Value": "3225670.68",
       "Shares Held": "3412000",
       "Asset Category": "Equity"
-    },
-    {
-      "Name": "Saudi Electricity Sukuk Programme Co 4.632% 04/11/2033",
-      "Ticker": "BP68Z29",
-      "Identifier": "BP68Z29",
-      "Weight": "0.66",
-      "Market Value": "3243539.2",
-      "Shares Held": "3450000",
-      "Asset Category": "Fixed Income"
     },
     {
       "Name": "Sharjah Sukuk Program Ltd 6.092% 03/19/2034",
       "Ticker": "BN6MLS5",
       "Identifier": "BN6MLS5",
       "Weight": "0.66",
-      "Market Value": "3234017.35",
+      "Market Value": "3232126.92",
       "Shares Held": "3250000",
       "Asset Category": "Fixed Income"
     },
@@ -487,16 +469,34 @@
       "Ticker": "71567RAS5",
       "Identifier": "71567RAS5",
       "Weight": "0.65",
-      "Market Value": "3164133.4",
+      "Market Value": "3161780.4",
       "Shares Held": "3620000",
       "Asset Category": "Equity"
+    },
+    {
+      "Name": "Saudi Electricity Sukuk Programme Co 4.632% 04/11/2033",
+      "Ticker": "BP68Z29",
+      "Identifier": "BP68Z29",
+      "Weight": "0.62",
+      "Market Value": "3049113.57",
+      "Shares Held": "3250000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Saudi Electricity Sukuk Programme Co 5.065% 01/22/2036",
+      "Ticker": "BVMLPD5",
+      "Identifier": "BVMLPD5",
+      "Weight": "0.62",
+      "Market Value": "3038551.9",
+      "Shares Held": "3324000",
+      "Asset Category": "Fixed Income"
     },
     {
       "Name": "Isdb Trust Services NO 2 SARL 4.047% 10/15/2029",
       "Ticker": "BR4TZR3",
       "Identifier": "BR4TZR3",
       "Weight": "0.62",
-      "Market Value": "3056350.91",
+      "Market Value": "3049058.01",
       "Shares Held": "3126000",
       "Asset Category": "Fund"
     },
@@ -505,7 +505,7 @@
       "Ticker": "BTXQV93",
       "Identifier": "BTXQV93",
       "Weight": "0.61",
-      "Market Value": "2999608.21",
+      "Market Value": "2998544.86",
       "Shares Held": "3123000",
       "Asset Category": "Fixed Income"
     },
@@ -514,35 +514,8 @@
       "Ticker": "BVBQT62",
       "Identifier": "BVBQT62",
       "Weight": "0.6",
-      "Market Value": "2937772.96",
+      "Market Value": "2937102.19",
       "Shares Held": "3110000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Sharjah Sukuk Program Ltd 5.433% 04/17/2035",
-      "Ticker": "BR4S8X7",
-      "Identifier": "BR4S8X7",
-      "Weight": "0.59",
-      "Market Value": "2909072.79",
-      "Shares Held": "3049000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Perusahaan Penerbit SBSN Indonesia III 5.25% 11/25/2034",
-      "Ticker": "BRWLH75",
-      "Identifier": "BRWLH75",
-      "Weight": "0.59",
-      "Market Value": "2896323.54",
-      "Shares Held": "3058000",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "DIB Sukuk Ltd 4.8% 08/16/2028",
-      "Ticker": "BMZMFF4",
-      "Identifier": "BMZMFF4",
-      "Weight": "0.59",
-      "Market Value": "2888268.07",
-      "Shares Held": "2914000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -550,7 +523,7 @@
       "Ticker": "BLDCTP7",
       "Identifier": "BLDCTP7",
       "Weight": "0.59",
-      "Market Value": "2908573.2",
+      "Market Value": "2910203.4",
       "Shares Held": "2964000",
       "Asset Category": "Equity"
     },
@@ -559,8 +532,53 @@
       "Ticker": "BNKDVM8",
       "Identifier": "BNKDVM8",
       "Weight": "0.59",
-      "Market Value": "2883226.5",
+      "Market Value": "2884013.55",
       "Shares Held": "2915000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Perusahaan Penerbit SBSN Indonesia III 5.25% 11/25/2034",
+      "Ticker": "BRWLH75",
+      "Identifier": "BRWLH75",
+      "Weight": "0.59",
+      "Market Value": "2899075.74",
+      "Shares Held": "3058000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Sharjah Sukuk Program Ltd 5.433% 04/17/2035",
+      "Ticker": "BR4S8X7",
+      "Identifier": "BR4S8X7",
+      "Weight": "0.59",
+      "Market Value": "2906222.04",
+      "Shares Held": "3049000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "DIB Sukuk Ltd 4.8% 08/16/2028",
+      "Ticker": "BMZMFF4",
+      "Identifier": "BMZMFF4",
+      "Weight": "0.59",
+      "Market Value": "2885270.58",
+      "Shares Held": "2914000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "RAK Capital 5% 03/12/2035",
+      "Ticker": "BR4XWF2",
+      "Identifier": "BR4XWF2",
+      "Weight": "0.58",
+      "Market Value": "2829234.61",
+      "Shares Held": "2947000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Mdgh Sukuk Ltd 5% 06/04/2035",
+      "Ticker": "BNBV831",
+      "Identifier": "BNBV831",
+      "Weight": "0.58",
+      "Market Value": "2838851.73",
+      "Shares Held": "2952000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -568,7 +586,7 @@
       "Ticker": "BRSCCN3",
       "Identifier": "BRSCCN3",
       "Weight": "0.58",
-      "Market Value": "2828726.81",
+      "Market Value": "2827215.18",
       "Shares Held": "2947000",
       "Asset Category": "Fixed Income"
     },
@@ -577,62 +595,26 @@
       "Ticker": "BSHT9V9",
       "Identifier": "BSHT9V9",
       "Weight": "0.58",
-      "Market Value": "2823444.28",
+      "Market Value": "2822643.4",
       "Shares Held": "2860000",
       "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "SRC Sukuk Ltd 5.375% 02/27/2035",
-      "Ticker": "BV1BZB4",
-      "Identifier": "BV1BZB4",
-      "Weight": "0.58",
-      "Market Value": "2820728.54",
-      "Shares Held": "2947000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "RAK Capital 5% 03/12/2035",
-      "Ticker": "BR4XWF2",
-      "Identifier": "BR4XWF2",
-      "Weight": "0.58",
-      "Market Value": "2834388.38",
-      "Shares Held": "2947000",
-      "Asset Category": "Equity"
     },
     {
       "Name": "KFH Sukuk Co 4.563% 01/13/2031",
       "Ticker": "BVPBXJ4",
       "Identifier": "BVPBXJ4",
       "Weight": "0.58",
-      "Market Value": "2839068.59",
+      "Market Value": "2836117.78",
       "Shares Held": "2964000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Mdgh Sukuk Ltd 5% 06/04/2035",
-      "Ticker": "BNBV831",
-      "Identifier": "BNBV831",
-      "Weight": "0.58",
-      "Market Value": "2845067.84",
-      "Shares Held": "2952000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "SRC Sukuk Ltd 4.875% 10/02/2035",
-      "Ticker": "BVMSYL7",
-      "Identifier": "BVMSYL7",
+      "Name": "SRC Sukuk Ltd 5.375% 02/27/2035",
+      "Ticker": "BV1BZB4",
+      "Identifier": "BV1BZB4",
       "Weight": "0.57",
-      "Market Value": "2781169.29",
-      "Shares Held": "3035000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Almarai Sukuk Ltd 5.233% 07/25/2033",
-      "Ticker": "BNG21T6",
-      "Identifier": "BNG21T6",
-      "Weight": "0.57",
-      "Market Value": "2774022.48",
-      "Shares Held": "2850000",
+      "Market Value": "2815587.17",
+      "Shares Held": "2947000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -640,8 +622,26 @@
       "Ticker": "BSY0BK8",
       "Identifier": "BSY0BK8",
       "Weight": "0.57",
-      "Market Value": "2792559.55",
+      "Market Value": "2791642.59",
       "Shares Held": "2881000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Almarai Sukuk Ltd 5.233% 07/25/2033",
+      "Ticker": "BNG21T6",
+      "Identifier": "BNG21T6",
+      "Weight": "0.57",
+      "Market Value": "2771531.75",
+      "Shares Held": "2850000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "SRC Sukuk Ltd 4.875% 10/02/2035",
+      "Ticker": "BVMSYL7",
+      "Identifier": "BVMSYL7",
+      "Weight": "0.57",
+      "Market Value": "2780447.45",
+      "Shares Held": "3035000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -649,8 +649,26 @@
       "Ticker": "BVPH3X6",
       "Identifier": "BVPH3X6",
       "Weight": "0.56",
-      "Market Value": "2739983.35",
+      "Market Value": "2734887.55",
       "Shares Held": "2831000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Perusahaan Penerbit SBSN Indonesia III 5% 05/25/2030",
+      "Ticker": "BS2GPJ5",
+      "Identifier": "BS2GPJ5",
+      "Weight": "0.55",
+      "Market Value": "2707658.09",
+      "Shares Held": "2753000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "DP World Crescent Ltd 4.848% 09/26/2028",
+      "Ticker": "BFCMGH7",
+      "Identifier": "BFCMGH7",
+      "Weight": "0.55",
+      "Market Value": "2716565.06",
+      "Shares Held": "2764000",
       "Asset Category": "Equity"
     },
     {
@@ -663,12 +681,12 @@
       "Asset Category": "Equity"
     },
     {
-      "Name": "Perusahaan Penerbit SBSN Indonesia III 5% 05/25/2030",
-      "Ticker": "BS2GPJ5",
-      "Identifier": "BS2GPJ5",
-      "Weight": "0.55",
-      "Market Value": "2709860.49",
-      "Shares Held": "2753000",
+      "Name": "Perusahaan Penerbit SBSN Indonesia III 5% 12/01/2035",
+      "Ticker": "71567RBH8",
+      "Identifier": "71567RBH8",
+      "Weight": "0.54",
+      "Market Value": "2621902.08",
+      "Shares Held": "2841000",
       "Asset Category": "Equity"
     },
     {
@@ -676,25 +694,16 @@
       "Ticker": "BV1D9M9",
       "Identifier": "BV1D9M9",
       "Weight": "0.54",
-      "Market Value": "2624762.4",
+      "Market Value": "2623644.02",
       "Shares Held": "2643000",
       "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Perusahaan Penerbit SBSN Indonesia III 5% 12/01/2035",
-      "Ticker": "71567RBH8",
-      "Identifier": "71567RBH8",
-      "Weight": "0.53",
-      "Market Value": "2617214.43",
-      "Shares Held": "2841000",
-      "Asset Category": "Equity"
     },
     {
       "Name": "DIB Sukuk Ltd 5.243% 03/04/2029",
       "Ticker": "BQC4WZ0",
       "Identifier": "BQC4WZ0",
       "Weight": "0.53",
-      "Market Value": "2574301.85",
+      "Market Value": "2573043.9",
       "Shares Held": "2583000",
       "Asset Category": "Fixed Income"
     },
@@ -703,7 +712,7 @@
       "Ticker": "71567RAQ9",
       "Identifier": "71567RAQ9",
       "Weight": "0.53",
-      "Market Value": "2585419.83",
+      "Market Value": "2584473.75",
       "Shares Held": "3942000",
       "Asset Category": "Equity"
     },
@@ -712,17 +721,8 @@
       "Ticker": "BNKG7Y1",
       "Identifier": "BNKG7Y1",
       "Weight": "0.53",
-      "Market Value": "2617712.55",
+      "Market Value": "2615358",
       "Shares Held": "2729000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Al Rajhi Sukuk Ltd 5.047% 03/12/2029",
-      "Ticker": "BPCTNF5",
-      "Identifier": "BPCTNF5",
-      "Weight": "0.52",
-      "Market Value": "2547657.51",
-      "Shares Held": "2583000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -730,26 +730,26 @@
       "Ticker": "71567RAX4",
       "Identifier": "71567RAX4",
       "Weight": "0.52",
-      "Market Value": "2569371.88",
+      "Market Value": "2570930.43",
       "Shares Held": "2555000",
       "Asset Category": "Equity"
+    },
+    {
+      "Name": "Al Rajhi Sukuk Ltd 5.047% 03/12/2029",
+      "Ticker": "BPCTNF5",
+      "Identifier": "BPCTNF5",
+      "Weight": "0.52",
+      "Market Value": "2545226.93",
+      "Shares Held": "2583000",
+      "Asset Category": "Fixed Income"
     },
     {
       "Name": "KFH Sukuk Co 5.011% 01/17/2029",
       "Ticker": "BRF2010",
       "Identifier": "BRF2010",
       "Weight": "0.52",
-      "Market Value": "2545335.54",
+      "Market Value": "2545297.19",
       "Shares Held": "2579000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "SIB Sukuk Co III Ltd 4.6% 11/12/2030",
-      "Ticker": "BMJ0PJ8",
-      "Identifier": "BMJ0PJ8",
-      "Weight": "0.51",
-      "Market Value": "2491271.15",
-      "Shares Held": "2618000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -757,7 +757,7 @@
       "Ticker": "BV2FKM1",
       "Identifier": "BV2FKM1",
       "Weight": "0.51",
-      "Market Value": "2479736.61",
+      "Market Value": "2485245.8",
       "Shares Held": "2675000",
       "Asset Category": "Fixed Income"
     },
@@ -766,8 +766,17 @@
       "Ticker": "BGRDLK0",
       "Identifier": "BGRDLK0",
       "Weight": "0.51",
-      "Market Value": "2499821.6",
+      "Market Value": "2498003.21",
       "Shares Held": "2541000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "SIB Sukuk Co III Ltd 4.6% 11/12/2030",
+      "Ticker": "BMJ0PJ8",
+      "Identifier": "BMJ0PJ8",
+      "Weight": "0.51",
+      "Market Value": "2489889.32",
+      "Shares Held": "2618000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -775,7 +784,7 @@
       "Ticker": "BRCB689",
       "Identifier": "BRCB689",
       "Weight": "0.5",
-      "Market Value": "2474576.3",
+      "Market Value": "2473962.08",
       "Shares Held": "2500000",
       "Asset Category": "Fixed Income"
     },
@@ -784,17 +793,8 @@
       "Ticker": "BS84D22",
       "Identifier": "BS84D22",
       "Weight": "0.5",
-      "Market Value": "2455404.08",
+      "Market Value": "2456193.74",
       "Shares Held": "2559000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Ma'aden Sukuk Ltd 5.25% 01/29/2036",
-      "Ticker": "55407NAD4",
-      "Identifier": "55407NAD4",
-      "Weight": "0.5",
-      "Market Value": "2465080.72",
-      "Shares Held": "2650000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -802,25 +802,34 @@
       "Ticker": "BKFH1X5",
       "Identifier": "BKFH1X5",
       "Weight": "0.5",
-      "Market Value": "2429697.59",
+      "Market Value": "2430217.07",
       "Shares Held": "2559000",
       "Asset Category": "Equity"
     },
     {
-      "Name": "DP World Crescent Ltd 4.848% 09/26/2028",
-      "Ticker": "BFCMGH7",
-      "Identifier": "BFCMGH7",
+      "Name": "Ma'aden Sukuk Ltd 5.25% 01/29/2036",
+      "Ticker": "55407NAD4",
+      "Identifier": "55407NAD4",
+      "Weight": "0.5",
+      "Market Value": "2470489.4",
+      "Shares Held": "2650000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Sharjah Sukuk Program Ltd 3.234% 10/23/2029",
+      "Ticker": "BJNPR70",
+      "Identifier": "BJNPR70",
       "Weight": "0.49",
-      "Market Value": "2420257.1",
-      "Shares Held": "2464000",
-      "Asset Category": "Equity"
+      "Market Value": "2378685.12",
+      "Shares Held": "2576000",
+      "Asset Category": "Fixed Income"
     },
     {
       "Name": "Perusahaan Penerbit SBSN Indonesia III 4.45% 02/20/2029",
       "Ticker": "71567RAM8",
       "Identifier": "71567RAM8",
       "Weight": "0.49",
-      "Market Value": "2384867.17",
+      "Market Value": "2382319.87",
       "Shares Held": "2426000",
       "Asset Category": "Equity"
     },
@@ -829,26 +838,8 @@
       "Ticker": "BLD74V3",
       "Identifier": "BLD74V3",
       "Weight": "0.49",
-      "Market Value": "2379895.95",
+      "Market Value": "2379235.83",
       "Shares Held": "2407000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Saudi Electricity Sukuk Programme Co 4.518% 01/22/2032",
-      "Ticker": "BVMLPC4",
-      "Identifier": "BVMLPC4",
-      "Weight": "0.49",
-      "Market Value": "2388705.36",
-      "Shares Held": "2550000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Sharjah Sukuk Program Ltd 3.234% 10/23/2029",
-      "Ticker": "BJNPR70",
-      "Identifier": "BJNPR70",
-      "Weight": "0.48",
-      "Market Value": "2374680.58",
-      "Shares Held": "2576000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -856,7 +847,7 @@
       "Ticker": "BSVLRR3",
       "Identifier": "BSVLRR3",
       "Weight": "0.48",
-      "Market Value": "2343117.64",
+      "Market Value": "2342720.14",
       "Shares Held": "2427000",
       "Asset Category": "Equity"
     },
@@ -865,7 +856,7 @@
       "Ticker": "BLCG6V5",
       "Identifier": "BLCG6V5",
       "Weight": "0.47",
-      "Market Value": "2287393.28",
+      "Market Value": "2293303.42",
       "Shares Held": "2576000",
       "Asset Category": "Fixed Income"
     },
@@ -874,8 +865,17 @@
       "Ticker": "BPCQYB9",
       "Identifier": "BPCQYB9",
       "Weight": "0.47",
-      "Market Value": "2317982.46",
+      "Market Value": "2319613.56",
       "Shares Held": "2447000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "QIB Sukuk Ltd 4.803% 06/12/2030",
+      "Ticker": "BRV14M0",
+      "Identifier": "BRV14M0",
+      "Weight": "0.47",
+      "Market Value": "2320469.39",
+      "Shares Held": "2382000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -883,25 +883,16 @@
       "Ticker": "71567RAP1",
       "Identifier": "71567RAP1",
       "Weight": "0.47",
-      "Market Value": "2314186.12",
+      "Market Value": "2316505.71",
       "Shares Held": "2549000",
       "Asset Category": "Equity"
-    },
-    {
-      "Name": "QIB Sukuk Ltd 4.803% 06/12/2030",
-      "Ticker": "BRV14M0",
-      "Identifier": "BRV14M0",
-      "Weight": "0.47",
-      "Market Value": "2320398.38",
-      "Shares Held": "2382000",
-      "Asset Category": "Fixed Income"
     },
     {
       "Name": "Ma'aden Sukuk Ltd 5.25% 02/13/2030",
       "Ticker": "BNM4RF4",
       "Identifier": "BNM4RF4",
       "Weight": "0.46",
-      "Market Value": "2272937.84",
+      "Market Value": "2273319.82",
       "Shares Held": "2328000",
       "Asset Category": "Fixed Income"
     },
@@ -910,26 +901,26 @@
       "Ticker": "BTWMPV2",
       "Identifier": "BTWMPV2",
       "Weight": "0.46",
-      "Market Value": "2238042.09",
+      "Market Value": "2229932.98",
       "Shares Held": "2300000",
       "Asset Category": "Fund"
-    },
-    {
-      "Name": "EDO Sukuk Ltd 5.662% 07/03/2031",
-      "Ticker": "BR2NP99",
-      "Identifier": "BR2NP99",
-      "Weight": "0.45",
-      "Market Value": "2221128.05",
-      "Shares Held": "2250000",
-      "Asset Category": "Fixed Income"
     },
     {
       "Name": "EI Sukuk Co Ltd 5.059% 03/25/2030",
       "Ticker": "BQLQ923",
       "Identifier": "BQLQ923",
       "Weight": "0.45",
-      "Market Value": "2219189.6",
+      "Market Value": "2220844.31",
       "Shares Held": "2269000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "EDO Sukuk Ltd 5.662% 07/03/2031",
+      "Ticker": "BR2NP99",
+      "Identifier": "BR2NP99",
+      "Weight": "0.45",
+      "Market Value": "2222589.62",
+      "Shares Held": "2250000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -937,17 +928,8 @@
       "Ticker": "BT9QYP4",
       "Identifier": "BT9QYP4",
       "Weight": "0.44",
-      "Market Value": "2138002.04",
+      "Market Value": "2135939.74",
       "Shares Held": "2200000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Saudi Electricity Global Sukuk Co 2 5.06% 04/08/2043",
-      "Ticker": "B8FR766",
-      "Identifier": "B8FR766",
-      "Weight": "0.43",
-      "Market Value": "2114375.38",
-      "Shares Held": "2464000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -955,26 +937,17 @@
       "Ticker": "BV6KGS0",
       "Identifier": "BV6KGS0",
       "Weight": "0.43",
-      "Market Value": "2090678.91",
+      "Market Value": "2093709.7",
       "Shares Held": "2199000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "QIB Sukuk Ltd 5.581% 11/22/2028",
-      "Ticker": "BP39MN5",
-      "Identifier": "BP39MN5",
+      "Name": "BSF Sukuk Co Ltd 4.75% 05/31/2028",
+      "Ticker": "BR2Q0M6",
+      "Identifier": "BR2Q0M6",
       "Weight": "0.43",
-      "Market Value": "2109870.26",
-      "Shares Held": "2107000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Malaysia Sovereign Sukuk Bhd 4.949% 07/30/2036",
-      "Ticker": "BRCB678",
-      "Identifier": "BRCB678",
-      "Weight": "0.43",
-      "Market Value": "2122460.25",
-      "Shares Held": "2180000",
+      "Market Value": "2086547.06",
+      "Shares Held": "2111000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -982,8 +955,53 @@
       "Ticker": "BRBZNK3",
       "Identifier": "BRBZNK3",
       "Weight": "0.43",
-      "Market Value": "2089970.16",
+      "Market Value": "2088266.4",
       "Shares Held": "2124000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Saudi Electricity Global Sukuk Co 2 5.06% 04/08/2043",
+      "Ticker": "B8FR766",
+      "Identifier": "B8FR766",
+      "Weight": "0.43",
+      "Market Value": "2122915.63",
+      "Shares Held": "2464000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Malaysia Sovereign Sukuk Bhd 4.949% 07/30/2036",
+      "Ticker": "BRCB678",
+      "Identifier": "BRCB678",
+      "Weight": "0.43",
+      "Market Value": "2131156.05",
+      "Shares Held": "2180000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "QIB Sukuk Ltd 5.581% 11/22/2028",
+      "Ticker": "BP39MN5",
+      "Identifier": "BP39MN5",
+      "Weight": "0.43",
+      "Market Value": "2108308.24",
+      "Shares Held": "2107000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "STC Sukuk Co II Ltd 4.489% 01/15/2031",
+      "Ticker": "BS48834",
+      "Identifier": "BS48834",
+      "Weight": "0.42",
+      "Market Value": "2049803.57",
+      "Shares Held": "2159000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "QIB Sukuk Ltd 4.402% 03/05/2031",
+      "Ticker": "BWPJHX7",
+      "Identifier": "BWPJHX7",
+      "Weight": "0.42",
+      "Market Value": "2037070.86",
+      "Shares Held": "2135000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -991,25 +1009,16 @@
       "Ticker": "BMV3KK1",
       "Identifier": "BMV3KK1",
       "Weight": "0.42",
-      "Market Value": "2039118.09",
+      "Market Value": "2039657.9",
       "Shares Held": "2280000",
       "Asset Category": "Equity"
-    },
-    {
-      "Name": "QIB Sukuk Ltd 4.402% 03/05/2031",
-      "Ticker": "BWPJHX7",
-      "Identifier": "BWPJHX7",
-      "Weight": "0.42",
-      "Market Value": "2036929.48",
-      "Shares Held": "2135000",
-      "Asset Category": "Fixed Income"
     },
     {
       "Name": "Malaysia Wakala Sukuk Bhd 2.07% 04/28/2031",
       "Ticker": "Y57542AA3",
       "Identifier": "Y57542AA3",
       "Weight": "0.42",
-      "Market Value": "2051113.46",
+      "Market Value": "2049269.5",
       "Shares Held": "2300000",
       "Asset Category": "Fixed Income"
     },
@@ -1018,17 +1027,8 @@
       "Ticker": "BKSC1D7",
       "Identifier": "BKSC1D7",
       "Weight": "0.41",
-      "Market Value": "2008196.71",
+      "Market Value": "2010479.84",
       "Shares Held": "2275000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Fab Sukuk Co Ltd 4.779% 01/23/2029",
-      "Ticker": "BR87487",
-      "Identifier": "BR87487",
-      "Weight": "0.41",
-      "Market Value": "2033583.13",
-      "Shares Held": "2059000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1036,8 +1036,26 @@
       "Ticker": "71567RAK2",
       "Identifier": "71567RAK2",
       "Weight": "0.41",
-      "Market Value": "2014381.06",
+      "Market Value": "2013163.66",
       "Shares Held": "2029000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Fab Sukuk Co Ltd 4.779% 01/23/2029",
+      "Ticker": "BR87487",
+      "Identifier": "BR87487",
+      "Weight": "0.41",
+      "Market Value": "2031522.21",
+      "Shares Held": "2059000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "National Central Cooling Co PJSC 5.279% 03/05/2030",
+      "Ticker": "BSKQPX1",
+      "Identifier": "BSKQPX1",
+      "Weight": "0.39",
+      "Market Value": "1918352.03",
+      "Shares Held": "1950000",
       "Asset Category": "Equity"
     },
     {
@@ -1045,7 +1063,25 @@
       "Ticker": "BRK4C26",
       "Identifier": "BRK4C26",
       "Weight": "0.39",
-      "Market Value": "1927733.8",
+      "Market Value": "1927222.24",
+      "Shares Held": "1937000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Perusahaan Penerbit SBSN Indonesia III 5.1% 07/02/2029",
+      "Ticker": "BQH8HG3",
+      "Identifier": "BQH8HG3",
+      "Weight": "0.39",
+      "Market Value": "1925610.44",
+      "Shares Held": "1937000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "BSF Sukuk Co Ltd 5.375% 01/21/2030",
+      "Ticker": "BTGTP53",
+      "Identifier": "BTGTP53",
+      "Weight": "0.39",
+      "Market Value": "1914034.52",
       "Shares Held": "1937000",
       "Asset Category": "Fixed Income"
     },
@@ -1054,35 +1090,17 @@
       "Ticker": "BFD1J96",
       "Identifier": "BFD1J96",
       "Weight": "0.39",
-      "Market Value": "1924126.74",
+      "Market Value": "1922854.09",
       "Shares Held": "1937000",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Perusahaan Penerbit SBSN Indonesia III 5.1% 07/02/2029",
-      "Ticker": "BQH8HG3",
-      "Identifier": "BQH8HG3",
+      "Name": "Saudi Electricity Sukuk Programme Co 4.518% 01/22/2032",
+      "Ticker": "BVMLPC4",
+      "Identifier": "BVMLPC4",
       "Weight": "0.39",
-      "Market Value": "1927353.74",
-      "Shares Held": "1937000",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "National Central Cooling Co PJSC 5.279% 03/05/2030",
-      "Ticker": "BSKQPX1",
-      "Identifier": "BSKQPX1",
-      "Weight": "0.39",
-      "Market Value": "1919939.99",
-      "Shares Held": "1950000",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "BSF Sukuk Co Ltd 5.375% 01/21/2030",
-      "Ticker": "BTGTP53",
-      "Identifier": "BTGTP53",
-      "Weight": "0.39",
-      "Market Value": "1917089.23",
-      "Shares Held": "1937000",
+      "Market Value": "1920788.05",
+      "Shares Held": "2050000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1099,8 +1117,17 @@
       "Ticker": "BWRXLX5",
       "Identifier": "BWRXLX5",
       "Weight": "0.38",
-      "Market Value": "1856985.39",
+      "Market Value": "1852310.78",
       "Shares Held": "1900000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Esic Sukuk Ltd 5.831% 02/14/2029",
+      "Ticker": "BRPS1V5",
+      "Identifier": "BRPS1V5",
+      "Weight": "0.38",
+      "Market Value": "1864562.9",
+      "Shares Held": "1869000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1108,7 +1135,7 @@
       "Ticker": "BP486M8",
       "Identifier": "BP486M8",
       "Weight": "0.38",
-      "Market Value": "1852786.92",
+      "Market Value": "1862078.01",
       "Shares Held": "1950000",
       "Asset Category": "Fixed Income"
     },
@@ -1117,26 +1144,17 @@
       "Ticker": "BQT3HY4",
       "Identifier": "BQT3HY4",
       "Weight": "0.38",
-      "Market Value": "1847307.75",
+      "Market Value": "1847604.82",
       "Shares Held": "1935000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Esic Sukuk Ltd 5.831% 02/14/2029",
-      "Ticker": "BRPS1V5",
-      "Identifier": "BRPS1V5",
-      "Weight": "0.38",
-      "Market Value": "1865739.1",
-      "Shares Held": "1869000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "QIB Sukuk Ltd 4.485% 09/17/2029",
-      "Ticker": "BRBQDD9",
-      "Identifier": "BRBQDD9",
+      "Name": "Emaar Sukuk Ltd 3.7% 07/06/2031",
+      "Ticker": "BND89Z9",
+      "Identifier": "BND89Z9",
       "Weight": "0.37",
-      "Market Value": "1811556.68",
-      "Shares Held": "1869000",
+      "Market Value": "1805563.58",
+      "Shares Held": "1950000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1144,35 +1162,17 @@
       "Ticker": "BV3PWK2",
       "Identifier": "BV3PWK2",
       "Weight": "0.37",
-      "Market Value": "1831948.43",
+      "Market Value": "1833505.3",
       "Shares Held": "1937000",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Emaar Sukuk Ltd 3.7% 07/06/2031",
-      "Ticker": "BND89Z9",
-      "Identifier": "BND89Z9",
+      "Name": "QIB Sukuk Ltd 4.485% 09/17/2029",
+      "Ticker": "BRBQDD9",
+      "Identifier": "BRBQDD9",
       "Weight": "0.37",
-      "Market Value": "1804930.45",
-      "Shares Held": "1950000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "STC Sukuk Co II Ltd 4.489% 01/15/2031",
-      "Ticker": "BS48834",
-      "Identifier": "BS48834",
-      "Weight": "0.36",
-      "Market Value": "1763001.54",
-      "Shares Held": "1859000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "BSF Sukuk Co Ltd 4.75% 05/31/2028",
-      "Ticker": "BR2Q0M6",
-      "Identifier": "BR2Q0M6",
-      "Weight": "0.36",
-      "Market Value": "1787611.33",
-      "Shares Held": "1811000",
+      "Market Value": "1810799.68",
+      "Shares Held": "1869000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1180,7 +1180,7 @@
       "Ticker": "BRJSMH4",
       "Identifier": "BRJSMH4",
       "Weight": "0.35",
-      "Market Value": "1706626.13",
+      "Market Value": "1705639.36",
       "Shares Held": "1733000",
       "Asset Category": "Fixed Income"
     },
@@ -1189,26 +1189,8 @@
       "Ticker": "BR2PN46",
       "Identifier": "BR2PN46",
       "Weight": "0.35",
-      "Market Value": "1722055.66",
+      "Market Value": "1722609.77",
       "Shares Held": "1800000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Perusahaan Penerbit SBSN Indonesia III 5.65% 11/25/2054",
-      "Ticker": "BRWKS80",
-      "Identifier": "BRWKS80",
-      "Weight": "0.34",
-      "Market Value": "1645019.04",
-      "Shares Held": "1869000",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "MAF Sukuk Ltd 3.9325% 02/28/2030",
-      "Ticker": "BKWBF94",
-      "Identifier": "BKWBF94",
-      "Weight": "0.34",
-      "Market Value": "1657395.97",
-      "Shares Held": "1750000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1216,8 +1198,17 @@
       "Ticker": "BXXNMN3",
       "Identifier": "BXXNMN3",
       "Weight": "0.34",
-      "Market Value": "1658952.82",
+      "Market Value": "1653776.71",
       "Shares Held": "1700000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "MAF Sukuk Ltd 3.9325% 02/28/2030",
+      "Ticker": "BKWBF94",
+      "Identifier": "BKWBF94",
+      "Weight": "0.34",
+      "Market Value": "1655615.5",
+      "Shares Held": "1750000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1225,8 +1216,26 @@
       "Ticker": "BSRK4K6",
       "Identifier": "BSRK4K6",
       "Weight": "0.34",
-      "Market Value": "1662572.57",
+      "Market Value": "1667923.15",
       "Shares Held": "1699000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Perusahaan Penerbit SBSN Indonesia III 5.65% 11/25/2054",
+      "Ticker": "BRWKS80",
+      "Identifier": "BRWKS80",
+      "Weight": "0.34",
+      "Market Value": "1646233.89",
+      "Shares Held": "1869000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Sharjah Sukuk Program Ltd 3.886% 04/04/2030",
+      "Ticker": "BP8L128",
+      "Identifier": "BP8L128",
+      "Weight": "0.33",
+      "Market Value": "1635793.81",
+      "Shares Held": "1750000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1234,26 +1243,8 @@
       "Ticker": "BTMMRL6",
       "Identifier": "BTMMRL6",
       "Weight": "0.33",
-      "Market Value": "1608403.43",
+      "Market Value": "1607689.33",
       "Shares Held": "1696000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Sharjah Sukuk Program Ltd 3.886% 04/04/2030",
-      "Ticker": "BP8L128",
-      "Identifier": "BP8L128",
-      "Weight": "0.33",
-      "Market Value": "1634557.79",
-      "Shares Held": "1750000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Fab Sukuk Co Ltd 5.153% 01/16/2030",
-      "Ticker": "BTKTD44",
-      "Identifier": "BTKTD44",
-      "Weight": "0.32",
-      "Market Value": "1582593.09",
-      "Shares Held": "1601000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1261,7 +1252,7 @@
       "Ticker": "BX7WL40",
       "Identifier": "BX7WL40",
       "Weight": "0.32",
-      "Market Value": "1548816.96",
+      "Market Value": "1552205.6",
       "Shares Held": "1600000",
       "Asset Category": "Fixed Income"
     },
@@ -1270,8 +1261,17 @@
       "Ticker": "BK6QWG1",
       "Identifier": "BK6QWG1",
       "Weight": "0.32",
-      "Market Value": "1554801.18",
+      "Market Value": "1554341.19",
       "Shares Held": "1597000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Fab Sukuk Co Ltd 5.153% 01/16/2030",
+      "Ticker": "BTKTD44",
+      "Identifier": "BTKTD44",
+      "Weight": "0.32",
+      "Market Value": "1580647.26",
+      "Shares Held": "1601000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1279,7 +1279,7 @@
       "Ticker": "BPK85K3",
       "Identifier": "BPK85K3",
       "Weight": "0.31",
-      "Market Value": "1495636.92",
+      "Market Value": "1497526.11",
       "Shares Held": "1535000",
       "Asset Category": "Fixed Income"
     },
@@ -1288,26 +1288,26 @@
       "Ticker": "BJLBK71",
       "Identifier": "BJLBK71",
       "Weight": "0.3",
-      "Market Value": "1446352.35",
+      "Market Value": "1449555.38",
       "Shares Held": "1550000",
       "Asset Category": "Equity"
-    },
-    {
-      "Name": "Khazanah Global Sukuk Bhd 4.687% 06/01/2028",
-      "Ticker": "BR2Q8K0",
-      "Identifier": "BR2Q8K0",
-      "Weight": "0.29",
-      "Market Value": "1427633.3",
-      "Shares Held": "1437000",
-      "Asset Category": "Fixed Income"
     },
     {
       "Name": "Alinma Sukuk Ltd 4.937% 07/15/2030",
       "Ticker": "BTQLGW3",
       "Identifier": "BTQLGW3",
       "Weight": "0.29",
-      "Market Value": "1440995.95",
+      "Market Value": "1440517.67",
       "Shares Held": "1480000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Khazanah Global Sukuk Bhd 4.687% 06/01/2028",
+      "Ticker": "BR2Q8K0",
+      "Identifier": "BR2Q8K0",
+      "Weight": "0.29",
+      "Market Value": "1426909.03",
+      "Shares Held": "1437000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1315,7 +1315,7 @@
       "Ticker": "BT7L5W5",
       "Identifier": "BT7L5W5",
       "Weight": "0.28",
-      "Market Value": "1363505.12",
+      "Market Value": "1362478.49",
       "Shares Held": "1400000",
       "Asset Category": "Fixed Income"
     },
@@ -1324,53 +1324,26 @@
       "Ticker": "BKWGXD9",
       "Identifier": "BKWGXD9",
       "Weight": "0.28",
-      "Market Value": "1381933.64",
+      "Market Value": "1379725.25",
       "Shares Held": "1550000",
       "Asset Category": "Equity"
-    },
-    {
-      "Name": "Khazanah Global Sukuk Bhd 4.484% 09/05/2029",
-      "Ticker": "BSY54K4",
-      "Identifier": "BSY54K4",
-      "Weight": "0.27",
-      "Market Value": "1299652.8",
-      "Shares Held": "1325000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "SIB Sukuk Co III Ltd 5.2% 02/26/2030",
-      "Ticker": "BTLR110",
-      "Identifier": "BTLR110",
-      "Weight": "0.27",
-      "Market Value": "1323981.65",
-      "Shares Held": "1350000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "ICDPS Sukuk Ltd 4.95% 02/14/2029",
-      "Ticker": "BSHRGP6",
-      "Identifier": "BSHRGP6",
-      "Weight": "0.27",
-      "Market Value": "1317876.4",
-      "Shares Held": "1325000",
-      "Asset Category": "Fixed Income"
     },
     {
       "Name": "Mashreq AL Islami Sukuk Co Ltd 5.03% 04/22/2030",
       "Ticker": "BV8FT17",
       "Identifier": "BV8FT17",
       "Weight": "0.27",
-      "Market Value": "1320212.28",
+      "Market Value": "1319274.67",
       "Shares Held": "1342000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "ICDPS Sukuk Ltd 4.391% 10/09/2030",
-      "Ticker": "BRC1WZ8",
-      "Identifier": "BRC1WZ8",
+      "Name": "Fab Sukuk Co Ltd 4.581% 01/17/2028",
+      "Ticker": "BQCZDC7",
+      "Identifier": "BQCZDC7",
       "Weight": "0.27",
-      "Market Value": "1335236.94",
-      "Shares Held": "1385000",
+      "Market Value": "1316331.32",
+      "Shares Held": "1325000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1378,25 +1351,16 @@
       "Ticker": "BQH89R8",
       "Identifier": "BQH89R8",
       "Weight": "0.27",
-      "Market Value": "1343320.35",
+      "Market Value": "1345789.89",
       "Shares Held": "1563000",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Fab Sukuk Co Ltd 4.581% 01/17/2028",
-      "Ticker": "BQCZDC7",
-      "Identifier": "BQCZDC7",
+      "Name": "Khazanah Global Sukuk Bhd 4.484% 09/05/2029",
+      "Ticker": "BSY54K4",
+      "Identifier": "BSY54K4",
       "Weight": "0.27",
-      "Market Value": "1316484.62",
-      "Shares Held": "1325000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Warba Sukuk Ltd 5.351% 07/10/2029",
-      "Ticker": "BT6MM06",
-      "Identifier": "BT6MM06",
-      "Weight": "0.27",
-      "Market Value": "1308478.07",
+      "Market Value": "1299873.88",
       "Shares Held": "1325000",
       "Asset Category": "Fixed Income"
     },
@@ -1405,16 +1369,43 @@
       "Ticker": "BRPS3M0",
       "Identifier": "BRPS3M0",
       "Weight": "0.27",
-      "Market Value": "1302727.75",
+      "Market Value": "1301868.95",
       "Shares Held": "1315000",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Boubyan Sukuk Ltd 4.973% 06/04/2030",
-      "Ticker": "BTNMLJ1",
-      "Identifier": "BTNMLJ1",
-      "Weight": "0.26",
-      "Market Value": "1288049.61",
+      "Name": "SIB Sukuk Co III Ltd 5.2% 02/26/2030",
+      "Ticker": "BTLR110",
+      "Identifier": "BTLR110",
+      "Weight": "0.27",
+      "Market Value": "1324291.72",
+      "Shares Held": "1350000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "ICDPS Sukuk Ltd 4.391% 10/09/2030",
+      "Ticker": "BRC1WZ8",
+      "Identifier": "BRC1WZ8",
+      "Weight": "0.27",
+      "Market Value": "1330807.36",
+      "Shares Held": "1385000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "ICDPS Sukuk Ltd 4.95% 02/14/2029",
+      "Ticker": "BSHRGP6",
+      "Identifier": "BSHRGP6",
+      "Weight": "0.27",
+      "Market Value": "1315087.24",
+      "Shares Held": "1325000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Warba Sukuk Ltd 5.351% 07/10/2029",
+      "Ticker": "BT6MM06",
+      "Identifier": "BT6MM06",
+      "Weight": "0.27",
+      "Market Value": "1307069.07",
       "Shares Held": "1325000",
       "Asset Category": "Fixed Income"
     },
@@ -1423,35 +1414,8 @@
       "Ticker": "BMG9H69",
       "Identifier": "BMG9H69",
       "Weight": "0.26",
-      "Market Value": "1294377.77",
+      "Market Value": "1294448.64",
       "Shares Held": "1291000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Aercap Sukuk Ltd/ Cayman Islands 4.5% 10/03/2029",
-      "Ticker": "BRV46T0",
-      "Identifier": "BRV46T0",
-      "Weight": "0.26",
-      "Market Value": "1283126.12",
-      "Shares Held": "1325000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "SIB Sukuk Co III Ltd 5.25% 07/03/2029",
-      "Ticker": "BR2NPH7",
-      "Identifier": "BR2NPH7",
-      "Weight": "0.26",
-      "Market Value": "1273730.49",
-      "Shares Held": "1291000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Aldar Sukuk No 2 Ltd 3.875% 10/22/2029",
-      "Ticker": "BKT2JY3",
-      "Identifier": "BKT2JY3",
-      "Weight": "0.26",
-      "Market Value": "1257669.24",
-      "Shares Held": "1325000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1459,7 +1423,7 @@
       "Ticker": "BSJN5T9",
       "Identifier": "BSJN5T9",
       "Weight": "0.26",
-      "Market Value": "1266368.99",
+      "Market Value": "1266642.75",
       "Shares Held": "1300000",
       "Asset Category": "Fixed Income"
     },
@@ -1468,8 +1432,44 @@
       "Ticker": "BKV2KY8",
       "Identifier": "BKV2KY8",
       "Weight": "0.26",
-      "Market Value": "1268933.18",
+      "Market Value": "1269068.11",
       "Shares Held": "1325000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "EI Sukuk Co Ltd 6.126% 10/20/2031",
+      "Ticker": "BTQHZS0",
+      "Identifier": "BTQHZS0",
+      "Weight": "0.26",
+      "Market Value": "1268955.13",
+      "Shares Held": "1250000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Aldar Sukuk No 2 Ltd 3.875% 10/22/2029",
+      "Ticker": "BKT2JY3",
+      "Identifier": "BKT2JY3",
+      "Weight": "0.26",
+      "Market Value": "1259440.68",
+      "Shares Held": "1325000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Boubyan Sukuk Ltd 4.973% 06/04/2030",
+      "Ticker": "BTNMLJ1",
+      "Identifier": "BTNMLJ1",
+      "Weight": "0.26",
+      "Market Value": "1286948.2",
+      "Shares Held": "1325000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "SIB Sukuk Co III Ltd 5.25% 07/03/2029",
+      "Ticker": "BR2NPH7",
+      "Identifier": "BR2NPH7",
+      "Weight": "0.26",
+      "Market Value": "1273246.18",
+      "Shares Held": "1291000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1477,8 +1477,26 @@
       "Ticker": "BSSD8M4",
       "Identifier": "BSSD8M4",
       "Weight": "0.26",
-      "Market Value": "1291553.06",
+      "Market Value": "1291914.38",
       "Shares Held": "1325000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Aercap Sukuk Ltd/ Cayman Islands 4.5% 10/03/2029",
+      "Ticker": "BRV46T0",
+      "Identifier": "BRV46T0",
+      "Weight": "0.26",
+      "Market Value": "1282865.76",
+      "Shares Held": "1325000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "QIIB Senior Oryx Ltd 4.5% 11/13/2030",
+      "Ticker": "BQ3R6T0",
+      "Identifier": "BQ3R6T0",
+      "Weight": "0.25",
+      "Market Value": "1229403.33",
+      "Shares Held": "1281000",
       "Asset Category": "Equity"
     },
     {
@@ -1486,7 +1504,7 @@
       "Ticker": "BM98CS0",
       "Identifier": "BM98CS0",
       "Weight": "0.25",
-      "Market Value": "1234591.72",
+      "Market Value": "1238257.52",
       "Shares Held": "1400000",
       "Asset Category": "Fixed Income"
     },
@@ -1495,26 +1513,26 @@
       "Ticker": "BVPWCG7",
       "Identifier": "BVPWCG7",
       "Weight": "0.25",
-      "Market Value": "1219143.35",
+      "Market Value": "1224658.09",
       "Shares Held": "1315000",
       "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "QIIB Senior Oryx Ltd 4.5% 11/13/2030",
-      "Ticker": "BQ3R6T0",
-      "Identifier": "BQ3R6T0",
-      "Weight": "0.25",
-      "Market Value": "1229399.8",
-      "Shares Held": "1281000",
-      "Asset Category": "Equity"
     },
     {
       "Name": "Almarai Sukuk Ltd 4.45% 09/24/2030",
       "Ticker": "BQT3GK3",
       "Identifier": "BQT3GK3",
       "Weight": "0.25",
-      "Market Value": "1239083.43",
+      "Market Value": "1239046.43",
       "Shares Held": "1308000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Saudi Electricity Sukuk Programme Co 4.31% 01/22/2029",
+      "Ticker": "BVMLPB3",
+      "Identifier": "BVMLPB3",
+      "Weight": "0.24",
+      "Market Value": "1185605.28",
+      "Shares Held": "1223000",
       "Asset Category": "Fixed Income"
     },
     {
@@ -1522,7 +1540,7 @@
       "Ticker": "BWRQQY0",
       "Identifier": "BWRQQY0",
       "Weight": "0.24",
-      "Market Value": "1179193.85",
+      "Market Value": "1177829.82",
       "Shares Held": "1274000",
       "Asset Category": "Fixed Income"
     },
@@ -1531,34 +1549,16 @@
       "Ticker": "71567RAT3",
       "Identifier": "71567RAT3",
       "Weight": "0.24",
-      "Market Value": "1184524.8",
+      "Market Value": "1195027.2",
       "Shares Held": "1920000",
       "Asset Category": "Equity"
-    },
-    {
-      "Name": "Saudi Electricity Sukuk Programme Co 4.31% 01/22/2029",
-      "Ticker": "BVMLPB3",
-      "Identifier": "BVMLPB3",
-      "Weight": "0.24",
-      "Market Value": "1187378.57",
-      "Shares Held": "1223000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Malaysia Sovereign Sukuk Bhd 4.236% 04/22/2045",
-      "Ticker": "Y5749LAB7",
-      "Identifier": "Y5749LAB7",
-      "Weight": "0.22",
-      "Market Value": "1092809.4",
-      "Shares Held": "1325000",
-      "Asset Category": "Fixed Income"
     },
     {
       "Name": "AIR Lease Corp Sukuk Ltd 5.85% 04/01/2028",
       "Ticker": "BNHVS80",
       "Identifier": "BNHVS80",
       "Weight": "0.22",
-      "Market Value": "1060159.86",
+      "Market Value": "1061975.24",
       "Shares Held": "1063000",
       "Asset Category": "Fixed Income"
     },
@@ -1567,7 +1567,16 @@
       "Ticker": "Y54788AB3",
       "Identifier": "Y54788AB3",
       "Weight": "0.22",
-      "Market Value": "1055069.86",
+      "Market Value": "1069936.77",
+      "Shares Held": "1325000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Malaysia Sovereign Sukuk Bhd 4.236% 04/22/2045",
+      "Ticker": "Y5749LAB7",
+      "Identifier": "Y5749LAB7",
+      "Weight": "0.22",
+      "Market Value": "1100151.41",
       "Shares Held": "1325000",
       "Asset Category": "Fixed Income"
     },
@@ -1576,7 +1585,7 @@
       "Ticker": "C087380",
       "Identifier": "C087380",
       "Weight": "0.2",
-      "Market Value": "994633.44",
+      "Market Value": "995973.58",
       "Shares Held": "1000000",
       "Asset Category": "Fixed Income"
     },
@@ -1585,7 +1594,7 @@
       "Ticker": "Y57542AB1",
       "Identifier": "Y57542AB1",
       "Weight": "0.18",
-      "Market Value": "860859.75",
+      "Market Value": "865746.39",
       "Shares Held": "1325000",
       "Asset Category": "Fixed Income"
     },
@@ -1594,10 +1603,10 @@
       "Ticker": "BLPHWG2",
       "Identifier": "BLPHWG2",
       "Weight": "0.17",
-      "Market Value": "855900.84",
+      "Market Value": "854824.17",
       "Shares Held": "1000000",
       "Asset Category": "Fixed Income"
     }
   ],
-  "asOfDate": "2026-11-30"
+  "asOfDate": "2026-12-01"
 }

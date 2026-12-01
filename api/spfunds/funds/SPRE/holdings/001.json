@@ -3,7 +3,7 @@
   "kind": "holdings",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 29,
+  "totalRows": 28,
   "headers": [
     "Name",
     "Ticker",
@@ -18,81 +18,45 @@
       "Name": "Welltower Inc",
       "Ticker": "WELL",
       "Identifier": "95040Q104",
-      "Weight": "13.44",
-      "Market Value": "26731062.33",
-      "Shares Held": "107057",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Goodman Group",
-      "Ticker": "GMG AU",
-      "Identifier": "B03FYZ4",
-      "Weight": "12.37",
-      "Market Value": "24595592.31",
-      "Shares Held": "1308032",
+      "Weight": "13.45",
+      "Market Value": "26647463.5",
+      "Shares Held": "108610",
       "Asset Category": "Equity"
     },
     {
       "Name": "Equinix Inc",
       "Ticker": "EQIX",
       "Identifier": "29444U700",
-      "Weight": "12.25",
-      "Market Value": "24345986.4",
-      "Shares Held": "24720",
+      "Weight": "12.38",
+      "Market Value": "24543168",
+      "Shares Held": "24960",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Goodman Group",
+      "Ticker": "GMG AU",
+      "Identifier": "B03FYZ4",
+      "Weight": "12.38",
+      "Market Value": "24537610.77",
+      "Shares Held": "1324409",
       "Asset Category": "Equity"
     },
     {
       "Name": "Weyerhaeuser Co",
       "Ticker": "WY",
       "Identifier": "962166104",
-      "Weight": "10.72",
-      "Market Value": "21317692.79",
-      "Shares Held": "1023413",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Janus Living Inc",
-      "Ticker": "JAN",
-      "Identifier": "471024109",
-      "Weight": "5.09",
-      "Market Value": "10125247.36",
-      "Shares Held": "295714",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Equity LifeStyle Properties Inc",
-      "Ticker": "ELS",
-      "Identifier": "29472R108",
-      "Weight": "4.99",
-      "Market Value": "9926371.91",
-      "Shares Held": "156247",
+      "Weight": "10.96",
+      "Market Value": "21726409.97",
+      "Shares Held": "1044037",
       "Asset Category": "Equity"
     },
     {
       "Name": "Sun Communities Inc",
       "Ticker": "SUI",
       "Identifier": "866674104",
-      "Weight": "4.96",
-      "Market Value": "9863329.3",
-      "Shares Held": "82490",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "EastGroup Properties Inc",
-      "Ticker": "EGP",
-      "Identifier": "277276101",
-      "Weight": "4.94",
-      "Market Value": "9816665.3",
-      "Shares Held": "49130",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Terreno Realty Corp",
-      "Ticker": "TRNO",
-      "Identifier": "88146M101",
-      "Weight": "4.89",
-      "Market Value": "9720546.84",
-      "Shares Held": "145998",
+      "Weight": "4.84",
+      "Market Value": "9589468.77",
+      "Shares Held": "80577",
       "Asset Category": "Equity"
     },
     {
@@ -100,80 +64,116 @@
       "Ticker": "CHC AU",
       "Identifier": "B15F6S6",
       "Weight": "4.82",
-      "Market Value": "9590811.27",
+      "Market Value": "9542439.61",
       "Shares Held": "654562",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Janus Living Inc",
+      "Ticker": "JAN",
+      "Identifier": "471024109",
+      "Weight": "4.81",
+      "Market Value": "9535492.95",
+      "Shares Held": "281865",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Equity LifeStyle Properties Inc",
+      "Ticker": "ELS",
+      "Identifier": "29472R108",
+      "Weight": "4.78",
+      "Market Value": "9467597.04",
+      "Shares Held": "150854",
       "Asset Category": "Equity"
     },
     {
       "Name": "IGB Real Estate Investment Trust",
       "Ticker": "IGBREIT MK",
       "Identifier": "B89JCF2",
-      "Weight": "4.74",
-      "Market Value": "9428116.01",
+      "Weight": "4.77",
+      "Market Value": "9449020.83",
       "Shares Held": "14284289",
       "Asset Category": "Fund"
+    },
+    {
+      "Name": "EastGroup Properties Inc",
+      "Ticker": "EGP",
+      "Identifier": "277276101",
+      "Weight": "4.74",
+      "Market Value": "9399688.32",
+      "Shares Held": "47454",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Terreno Realty Corp",
+      "Ticker": "TRNO",
+      "Identifier": "88146M101",
+      "Weight": "4.72",
+      "Market Value": "9357761.04",
+      "Shares Held": "142172",
+      "Asset Category": "Equity"
     },
     {
       "Name": "KLCCP Stapled Group",
       "Ticker": "KLCCSS MK",
       "Identifier": "B92NSW7",
-      "Weight": "3.57",
-      "Market Value": "7090035.35",
-      "Shares Held": "3571887",
+      "Weight": "3.9",
+      "Market Value": "7731233.06",
+      "Shares Held": "3830348",
       "Asset Category": "Equity"
-    },
-    {
-      "Name": "RL Commercial REIT Inc",
-      "Ticker": "RCR PM",
-      "Identifier": "BLFMKR4",
-      "Weight": "2.89",
-      "Market Value": "5750221.45",
-      "Shares Held": "60975310",
-      "Asset Category": "Fund"
     },
     {
       "Name": "Axis Real Estate Investment Trust",
       "Ticker": "AXRB MK",
       "Identifier": "B0CMCL8",
-      "Weight": "2.71",
-      "Market Value": "5387958.64",
-      "Shares Held": "12909173",
+      "Weight": "2.94",
+      "Market Value": "5818791.21",
+      "Shares Held": "13415727",
       "Asset Category": "Fund"
     },
     {
       "Name": "Dubai Residential REIT",
       "Ticker": "DUBAIRES UH",
       "Identifier": "BSTQTQ3",
-      "Weight": "2.52",
-      "Market Value": "5019044.22",
-      "Shares Held": "14290853",
+      "Weight": "2.9",
+      "Market Value": "5746285.09",
+      "Shares Held": "15869468",
       "Asset Category": "Fund"
     },
     {
-      "Name": "Fermi Inc",
-      "Ticker": "FRMI",
-      "Identifier": "314911108",
-      "Weight": "2.14",
-      "Market Value": "4251011.22",
-      "Shares Held": "2104461",
-      "Asset Category": "Equity"
+      "Name": "RL Commercial REIT Inc",
+      "Ticker": "RCR PM",
+      "Identifier": "BLFMKR4",
+      "Weight": "2.9",
+      "Market Value": "5750221.45",
+      "Shares Held": "60975310",
+      "Asset Category": "Fund"
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "Cash&Other",
+      "Identifier": "Cash&Other",
+      "Weight": "1.82",
+      "Market Value": "3614884.55",
+      "Shares Held": "3614885",
+      "Asset Category": "Cash"
     },
     {
       "Name": "IMPACT Growth Real Estate Investment Trust",
       "Ticker": "IMPACT TB",
       "Identifier": "BRCFFZ1",
-      "Weight": "0.86",
-      "Market Value": "1710741.74",
-      "Shares Held": "4566064",
+      "Weight": "0.89",
+      "Market Value": "1757600.07",
+      "Shares Held": "4617447",
       "Asset Category": "Fund"
     },
     {
       "Name": "INET Freehold and Leasehold Real Estate Investment Trust",
       "Ticker": "INETRE/F TB",
       "Identifier": "BNNSJC6",
-      "Weight": "0.48",
-      "Market Value": "961562.1",
-      "Shares Held": "2639196",
+      "Weight": "0.55",
+      "Market Value": "1091083.25",
+      "Shares Held": "2970025",
       "Asset Category": "Fund"
     },
     {
@@ -186,57 +186,48 @@
       "Asset Category": "Fund"
     },
     {
-      "Name": "Peker Gayrimenkul Yatirim Ortakligi AS",
-      "Ticker": "PEKGY TI",
-      "Identifier": "BDT8SW3",
-      "Weight": "0.33",
-      "Market Value": "660940.89",
-      "Shares Held": "20849093",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Avrupakent Gayrimenkul Yatirim Ortakligi AS",
       "Ticker": "AVPGY TI",
       "Identifier": "BNDY4W9",
+      "Weight": "0.35",
+      "Market Value": "687775.04",
+      "Shares Held": "741357",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Peker Gayrimenkul Yatirim Ortakligi AS",
+      "Ticker": "PEKGY TI",
+      "Identifier": "BDT8SW3",
       "Weight": "0.3",
-      "Market Value": "587950.99",
-      "Shares Held": "644927",
+      "Market Value": "594955.67",
+      "Shares Held": "20849093",
       "Asset Category": "Equity"
     },
     {
       "Name": "Panora Gayrimenkul Yatirim Ortakligi",
       "Ticker": "PAGYO TI",
       "Identifier": "BB2C7C1",
-      "Weight": "0.27",
-      "Market Value": "527161.59",
+      "Weight": "0.25",
+      "Market Value": "495900.65",
       "Shares Held": "242288",
       "Asset Category": "Equity"
-    },
-    {
-      "Name": "Cash & Other",
-      "Ticker": "Cash&Other",
-      "Identifier": "Cash&Other",
-      "Weight": "0.25",
-      "Market Value": "503357.53",
-      "Shares Held": "503358",
-      "Asset Category": "Cash"
     },
     {
       "Name": "MALAYSIAN RINGGIT",
       "Ticker": "MYR",
       "Identifier": "CASHMYR",
-      "Weight": "0.09",
-      "Market Value": "182550.35",
-      "Shares Held": "752290",
+      "Weight": "0.17",
+      "Market Value": "330822.56",
+      "Shares Held": "1365305",
       "Asset Category": "Equity"
     },
     {
-      "Name": "SINGAPORE DOLLAR",
-      "Ticker": "SGD",
-      "Identifier": "CASHSGD",
+      "Name": "THAI BAHT",
+      "Ticker": "THB",
+      "Identifier": "CASHTHB",
       "Weight": "0",
-      "Market Value": "3852.17",
-      "Shares Held": "4971",
+      "Market Value": "4857.97",
+      "Shares Held": "164637",
       "Asset Category": "Equity"
     },
     {
@@ -258,12 +249,12 @@
       "Asset Category": "Equity"
     },
     {
-      "Name": "THAI BAHT",
-      "Ticker": "THB",
-      "Identifier": "CASHTHB",
+      "Name": "SINGAPORE DOLLAR",
+      "Ticker": "SGD",
+      "Identifier": "CASHSGD",
       "Weight": "0",
-      "Market Value": "-8652.1",
-      "Shares Held": "-293280",
+      "Market Value": "3850.23",
+      "Shares Held": "4971",
       "Asset Category": "Equity"
     },
     {
@@ -271,10 +262,10 @@
       "Ticker": "AUD",
       "Identifier": "CASHAUD",
       "Weight": "-0.02",
-      "Market Value": "-34010.77",
+      "Market Value": "-33869.95",
       "Shares Held": "-51206",
       "Asset Category": "Equity"
     }
   ],
-  "asOfDate": "2026-11-30"
+  "asOfDate": "2026-12-01"
 }
