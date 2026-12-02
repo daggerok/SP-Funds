@@ -8,20 +8,20 @@
   "terValue": 0.55,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$41.16",
-  "navValue": 41.16,
-  "aum": "$236.66M",
-  "aumValue": 236660000,
+  "nav": "$41.91",
+  "navValue": 41.91,
+  "aum": "$241.01M",
+  "aumValue": 241010000,
   "asOfDate": "2026-12-01",
   "inceptionDate": "2023-11-30",
   "exchange": "NYSE Arca",
-  "closePrice": "$41.19",
-  "closePriceValue": 41.19,
+  "closePrice": "$42.19",
+  "closePriceValue": 42.19,
   "closePriceAsOfDate": "2026-12-01",
-  "premiumDiscount": "0.08%",
-  "premiumDiscountValue": 0.08,
+  "premiumDiscount": "0.66%",
+  "premiumDiscountValue": 0.66,
   "sharesOutstanding": 5750000,
-  "midpoint": 236670000,
+  "midpoint": 240982500,
   "cusip": "84612A101",
   "isin": null,
   "distributions": {
@@ -250,13 +250,13 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "2026-10-31",
-      "ytd": 30.04,
-      "yr1": 26.19,
-      "yr3": null,
+      "asOfDate": "2026-11-30",
+      "ytd": 17.47,
+      "yr1": 18.59,
+      "yr3": 27.9,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 33.32
+      "sinceInception": 27.9
     },
     "quarterEnd": {
       "asOfDate": "2026-09-30",
@@ -269,22 +269,22 @@
     }
   },
   "metrics": {
-    "ytd": 30.04,
-    "tr1y": 26.19,
-    "tr3y": null,
+    "ytd": 17.47,
+    "tr1y": 18.59,
+    "tr3y": 109.22,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": null,
+    "cagr3y": 27.9,
     "cagr5y": null,
     "cagr10y": null,
-    "siAnn": 33.32,
+    "siAnn": 27.9,
     "dividendYield": 0.19,
     "dividendYieldText": "0.19%",
     "dividendYieldBasis": "indicated",
     "secYield": 0.19,
     "secYieldText": "0.19%",
     "returnsBasis": "official SP Funds month-end NAV total returns (fund page Performance Statistics table, fund NAV row); cumulative 3/5/10-year figures derived exactly from the published annualized returns",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "holdings": {
     "pages": [
@@ -299,10 +299,10 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 752,
-    "asOfDate": "2026-12-01"
+    "totalRows": 753,
+    "asOfDate": "2026-12-02"
   },
-  "generatedAt": "2026-12-02T12:38:07Z",
+  "generatedAt": "2026-12-02T22:45:44Z",
   "netTerValue": 0.55,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -356,17 +356,17 @@
         "values": [
           "SP Funds S&P Global Technology ETF",
           "SPTE MKT",
-          "-9.05",
-          "1.00",
-          "8.56",
-          "29.40",
-          "131.15",
-          "25.33",
+          "-9.42",
+          "-13.27",
+          "-15.17",
+          "17.21",
+          "109.38",
+          "18.53",
+          "27.93",
           "-",
           "-",
-          "-",
-          "33.23",
-          "10/31/2026"
+          "27.93",
+          "11/30/2026"
         ]
       },
       {
@@ -374,17 +374,17 @@
         "values": [
           "SP Funds S&P Global Technology ETF",
           "SPTE NAV",
-          "-8.49",
-          "1.97",
-          "9.80",
-          "30.04",
-          "131.61",
-          "26.19",
+          "-9.67",
+          "-12.84",
+          "-14.79",
+          "17.47",
+          "109.22",
+          "18.59",
+          "27.9",
           "-",
           "-",
-          "-",
-          "33.32",
-          "10/31/2026"
+          "27.90",
+          "11/30/2026"
         ]
       },
       {
@@ -392,17 +392,17 @@
         "values": [
           "S&P Global 1200 Shariah Information Technology (Sector) Capped (USD) TR",
           "SPSITUT",
-          "-9.10",
-          "0.50",
-          "11.47",
-          "38.42",
-          "149.14",
-          "36.09",
+          "-9.25",
+          "-13.46",
+          "-16.29",
+          "25.62",
+          "126.09",
+          "29.13",
+          "31.25",
           "-",
           "-",
-          "-",
-          "36.69",
-          "10/31/2026"
+          "31.25",
+          "11/30/2026"
         ]
       },
       {
@@ -410,17 +410,17 @@
         "values": [
           "S&P 500 TR",
           "SPTR2",
-          "-0.87",
-          "1.48",
-          "5.73",
-          "11.77",
-          "72.19",
-          "12.11",
+          "-3.00",
+          "-4.18",
+          "-2.57",
+          "8.41",
+          "67.03",
+          "8.48",
+          "18.65",
           "-",
           "-",
-          "-",
-          "20.45",
-          "10/31/2026"
+          "18.65",
+          "11/30/2026"
         ]
       }
     ]

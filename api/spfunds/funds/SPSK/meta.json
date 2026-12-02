@@ -8,20 +8,20 @@
   "terValue": 0.5,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$17.45",
-  "navValue": 17.45,
-  "aum": "$490.01M",
-  "aumValue": 490010000,
+  "nav": "$17.41",
+  "navValue": 17.41,
+  "aum": "$488.70M",
+  "aumValue": 488700000,
   "asOfDate": "2026-12-01",
   "inceptionDate": "2019-12-27",
   "exchange": "NYSE",
-  "closePrice": "$17.45",
-  "closePriceValue": 17.45,
+  "closePrice": "$17.39",
+  "closePriceValue": 17.39,
   "closePriceAsOfDate": "2026-12-01",
-  "premiumDiscount": "-0.02%",
-  "premiumDiscountValue": -0.02,
+  "premiumDiscount": "-0.10%",
+  "premiumDiscountValue": -0.1,
   "sharesOutstanding": 28075000,
-  "midpoint": 489908750,
+  "midpoint": 488785750,
   "cusip": "886364702",
   "isin": null,
   "distributions": {
@@ -400,13 +400,13 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "2026-10-31",
-      "ytd": -1.2,
-      "yr1": -0.93,
-      "yr3": 4.45,
-      "yr5": 0.72,
+      "asOfDate": "2026-11-30",
+      "ytd": -1.25,
+      "yr1": -1.12,
+      "yr3": 3.54,
+      "yr5": 0.71,
       "yr10": null,
-      "sinceInception": 0.92
+      "sinceInception": 0.9
     },
     "quarterEnd": {
       "asOfDate": "2026-09-30",
@@ -419,22 +419,22 @@
     }
   },
   "metrics": {
-    "ytd": -1.2,
-    "tr1y": -0.93,
-    "tr3y": 13.95,
-    "tr5y": 3.65,
+    "ytd": -1.25,
+    "tr1y": -1.12,
+    "tr3y": 11,
+    "tr5y": 3.6,
     "tr10y": null,
-    "cagr3y": 4.45,
-    "cagr5y": 0.72,
+    "cagr3y": 3.54,
+    "cagr5y": 0.71,
     "cagr10y": null,
-    "siAnn": 0.92,
+    "siAnn": 0.9,
     "dividendYield": 3.58,
     "dividendYieldText": "3.58%",
     "dividendYieldBasis": "indicated",
     "secYield": 5.26,
     "secYieldText": "5.26%",
     "returnsBasis": "official SP Funds month-end NAV total returns (fund page Performance Statistics table, fund NAV row); cumulative 3/5/10-year figures derived exactly from the published annualized returns",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "holdings": {
     "pages": [
@@ -450,10 +450,10 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1739,
-    "asOfDate": "2026-12-01"
+    "totalRows": 1740,
+    "asOfDate": "2026-12-02"
   },
-  "generatedAt": "2026-12-02T12:38:07Z",
+  "generatedAt": "2026-12-02T22:45:44Z",
   "netTerValue": 0.5,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -507,17 +507,17 @@
         "values": [
           "SP Funds Dow Jones Global Sukuk ETF",
           "SPSK MKT",
-          "1.28",
-          "-0.72",
-          "-1.11",
-          "-1.09",
-          "6.61",
-          "-1.05",
-          "4.55",
-          "0.74",
+          "-0.22",
+          "-1.58",
+          "-1.63",
+          "-1.30",
+          "6.38",
+          "-1.28",
+          "3.46",
+          "0.69",
           "-",
-          "0.94",
-          "10/31/2026"
+          "0.90",
+          "11/30/2026"
         ]
       },
       {
@@ -525,17 +525,17 @@
         "values": [
           "SP Funds Dow Jones Global Sukuk ETF",
           "SPSK NAV",
-          "1.11",
-          "-0.68",
-          "-1.11",
-          "-1.20",
-          "6.47",
-          "-0.93",
-          "4.45",
-          "0.72",
+          "-0.05",
+          "-1.48",
+          "-1.45",
+          "-1.25",
+          "6.42",
+          "-1.12",
+          "3.54",
+          "0.71",
           "-",
-          "0.92",
-          "10/31/2026"
+          "0.90",
+          "11/30/2026"
         ]
       },
       {
@@ -543,17 +543,17 @@
         "values": [
           "Bloomberg Global Aggregate Index",
           "-",
-          "1.41",
           "-0.56",
-          "-1.45",
-          "-1.30",
-          "-3.11",
-          "-0.81",
-          "4.72",
-          "-1.54",
+          "-1.56",
+          "-2.34",
+          "-1.85",
+          "-3.65",
+          "-1.60",
+          "2.82",
+          "-1.59",
           "-",
-          "-0.46",
-          "10/31/2026"
+          "-0.54",
+          "11/30/2026"
         ]
       },
       {
@@ -561,17 +561,17 @@
         "values": [
           "Dow Jones Sukuk Total Return Index (ex-Reinvestment)",
           "DJSUKTX",
-          "0.98",
-          "-0.50",
-          "-0.76",
-          "-0.53",
-          "17.28",
-          "-0.17",
-          "5.30",
-          "1.56",
+          "-0.06",
+          "-1.30",
+          "-1.13",
+          "-0.59",
+          "17.21",
+          "-0.40",
+          "4.30",
+          "1.57",
           "-",
-          "2.36",
-          "10/31/2026"
+          "2.32",
+          "11/30/2026"
         ]
       }
     ]

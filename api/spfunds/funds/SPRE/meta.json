@@ -8,20 +8,20 @@
   "terValue": 0.5,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$18.87",
-  "navValue": 18.87,
-  "aum": "$198.17M",
-  "aumValue": 198170000,
+  "nav": "$18.94",
+  "navValue": 18.94,
+  "aum": "$198.87M",
+  "aumValue": 198870000,
   "asOfDate": "2026-12-01",
   "inceptionDate": "2020-12-29",
   "exchange": "NYSE Arca",
-  "closePrice": "$18.89",
-  "closePriceValue": 18.89,
+  "closePrice": "$18.95",
+  "closePriceValue": 18.95,
   "closePriceAsOfDate": "2026-12-01",
-  "premiumDiscount": "0.09%",
-  "premiumDiscountValue": 0.09,
+  "premiumDiscount": "0.05%",
+  "premiumDiscountValue": 0.05,
   "sharesOutstanding": 10500000,
-  "midpoint": 198135000,
+  "midpoint": 198870000,
   "cusip": "886364769",
   "isin": null,
   "distributions": {
@@ -400,13 +400,13 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "2026-10-31",
-      "ytd": -1.69,
-      "yr1": -0.22,
-      "yr3": 8.2,
-      "yr5": -2.27,
+      "asOfDate": "2026-11-30",
+      "ytd": 0.03,
+      "yr1": -0.24,
+      "yr3": 4.82,
+      "yr5": -2.02,
       "yr10": null,
-      "sinceInception": 2.74
+      "sinceInception": 3.01
     },
     "quarterEnd": {
       "asOfDate": "2026-09-30",
@@ -419,22 +419,22 @@
     }
   },
   "metrics": {
-    "ytd": -1.69,
-    "tr1y": -0.22,
-    "tr3y": 26.67,
-    "tr5y": -10.85,
+    "ytd": 0.03,
+    "tr1y": -0.24,
+    "tr3y": 15.17,
+    "tr5y": -9.7,
     "tr10y": null,
-    "cagr3y": 8.2,
-    "cagr5y": -2.27,
+    "cagr3y": 4.82,
+    "cagr5y": -2.02,
     "cagr10y": null,
-    "siAnn": 2.74,
-    "dividendYield": 4.26,
-    "dividendYieldText": "4.26%",
+    "siAnn": 3.01,
+    "dividendYield": 4.24,
+    "dividendYieldText": "4.24%",
     "dividendYieldBasis": "indicated",
     "secYield": 2.55,
     "secYieldText": "2.55%",
     "returnsBasis": "official SP Funds month-end NAV total returns (fund page Performance Statistics table, fund NAV row); cumulative 3/5/10-year figures derived exactly from the published annualized returns",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "holdings": {
     "pages": [
@@ -450,10 +450,10 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1487,
-    "asOfDate": "2026-12-01"
+    "totalRows": 1488,
+    "asOfDate": "2026-12-02"
   },
-  "generatedAt": "2026-12-02T12:38:07Z",
+  "generatedAt": "2026-12-02T22:45:44Z",
   "netTerValue": 0.5,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -470,15 +470,15 @@
   "identifiers": {
     "cusip": "886364769",
     "isin": null,
-    "indexTicker": "SPTR2",
-    "benchmark": "S&P 500 TR"
+    "indexTicker": "SPERSCUT",
+    "benchmark": "S&P Global All Equity REIT Shariah Capped Index (USD) TR"
   },
   "yields": {
-    "dividendYield": 4.26,
-    "dividendYieldText": "4.26%",
+    "dividendYield": 4.24,
+    "dividendYieldText": "4.24%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "derived: latest official distribution x inferred payments per year / official NAV",
-    "distributionRate": 4.26,
+    "distributionRate": 4.24,
     "secYield": 2.55,
     "secYieldText": "2.55%",
     "secYieldKind": "official SP Funds 30-day SEC yield (fund page Fund Details)"
@@ -500,25 +500,25 @@
     "proxyVotes": "https://www.sp-funds.com/wp-content/uploads/Tidal-Trust-I-SP-ETFs-Voting-Table-1.xlsx"
   },
   "performance": {
-    "benchmark": "SPTR2",
-    "benchmarkName": "S&P 500 TR",
+    "benchmark": "SPERSCUT",
+    "benchmarkName": "S&P Global All Equity REIT Shariah Capped Index (USD) TR",
     "rows": [
       {
         "label": "SPRE MKT",
         "values": [
           "SP Funds S&P Global REIT Sharia ETF",
           "SPRE MKT",
-          "-1.60",
-          "-12.57",
-          "-11.12",
-          "-1.94",
-          "16.86",
-          "-0.62",
-          "8.11",
-          "-2.36",
+          "2.03",
+          "-8.29",
+          "-8.70",
+          "0.05",
+          "19.23",
+          "-0.03",
+          "4.81",
+          "-2.09",
           "-",
-          "2.70",
-          "10/31/2026"
+          "3.02",
+          "11/30/2026"
         ]
       },
       {
@@ -526,17 +526,35 @@
         "values": [
           "SP Funds S&P Global REIT Sharia ETF",
           "SPRE NAV",
-          "-1.45",
-          "-12.26",
-          "-10.57",
-          "-1.69",
-          "17.13",
-          "-0.22",
-          "8.20",
-          "-2.27",
+          "1.75",
+          "-8.68",
+          "-8.62",
+          "0.03",
+          "19.18",
+          "-0.24",
+          "4.82",
+          "-2.02",
           "-",
-          "2.74",
-          "10/31/2026"
+          "3.01",
+          "11/30/2026"
+        ]
+      },
+      {
+        "label": "SPERSCUT",
+        "values": [
+          "S&P Global All Equity REIT Shariah Capped Index (USD) TR",
+          "SPERSCUT",
+          "0.00",
+          "-4.53",
+          "-3.78",
+          "5.67",
+          "28.94",
+          "5.47",
+          "6.88",
+          "-0.61",
+          "-",
+          "4.39",
+          "11/30/2026"
         ]
       },
       {
@@ -544,17 +562,17 @@
         "values": [
           "S&P 500 TR",
           "SPTR2",
-          "-0.87",
-          "1.48",
-          "5.73",
-          "11.77",
-          "120.98",
-          "12.11",
-          "23.40",
-          "12.06",
+          "-3.00",
+          "-4.18",
+          "-2.57",
+          "8.41",
+          "114.35",
+          "8.48",
+          "18.65",
+          "11.54",
           "-",
-          "14.55",
-          "10/31/2026"
+          "13.74",
+          "11/30/2026"
         ]
       }
     ]
