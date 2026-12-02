@@ -3,7 +3,7 @@
   "kind": "history",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1747,
+  "totalRows": 1746,
   "headers": [
     "Date",
     "Close",
@@ -6012,5 +6012,5 @@
       "Volume": "365600"
     }
   ],
-  "asOfDate": "2026-12-01"
+  "asOfDate": "2026-11-30"
 }
