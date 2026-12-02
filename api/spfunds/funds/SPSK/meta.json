@@ -12,12 +12,12 @@
   "navValue": 17.45,
   "aum": "$490.01M",
   "aumValue": 490010000,
-  "asOfDate": "2026-11-30",
+  "asOfDate": "2026-12-01",
   "inceptionDate": "2019-12-27",
   "exchange": "NYSE",
   "closePrice": "$17.45",
   "closePriceValue": 17.45,
-  "closePriceAsOfDate": "2026-11-30",
+  "closePriceAsOfDate": "2026-12-01",
   "premiumDiscount": "-0.02%",
   "premiumDiscountValue": -0.02,
   "sharesOutstanding": 28075000,
@@ -431,8 +431,8 @@
     "dividendYield": 3.58,
     "dividendYieldText": "3.58%",
     "dividendYieldBasis": "indicated",
-    "secYield": 5.24,
-    "secYieldText": "5.24%",
+    "secYield": 5.26,
+    "secYieldText": "5.26%",
     "returnsBasis": "official SP Funds month-end NAV total returns (fund page Performance Statistics table, fund NAV row); cumulative 3/5/10-year figures derived exactly from the published annualized returns",
     "performanceAsOf": "2026-10-31"
   },
@@ -442,7 +442,7 @@
     ],
     "pageSize": 250,
     "totalRows": 177,
-    "asOfDate": "2026-12-01"
+    "asOfDate": "2026-12-02"
   },
   "history": {
     "pages": [
@@ -450,10 +450,10 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1738,
-    "asOfDate": "2026-11-30"
+    "totalRows": 1739,
+    "asOfDate": "2026-12-01"
   },
-  "generatedAt": "2026-12-02T01:40:43Z",
+  "generatedAt": "2026-12-02T12:38:07Z",
   "netTerValue": 0.5,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -479,8 +479,8 @@
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "derived: latest official distribution x inferred payments per year / official NAV",
     "distributionRate": 3.58,
-    "secYield": 5.24,
-    "secYieldText": "5.24%",
+    "secYield": 5.26,
+    "secYieldText": "5.26%",
     "secYieldKind": "official SP Funds 30-day SEC yield (fund page Fund Details)"
   },
   "documents": {
