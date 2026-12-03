@@ -3,7 +3,7 @@
   "kind": "history",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1740,
+  "totalRows": 1741,
   "headers": [
     "Date",
     "Close",
@@ -4449,8 +4449,14 @@
       "Date": "Dec 02 2026",
       "Close": "17.39",
       "Adj Close": "17.39",
-      "Volume": "119833"
+      "Volume": "120100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "17.38",
+      "Adj Close": "17.38",
+      "Volume": "70098"
     }
   ],
-  "asOfDate": "2026-12-02"
+  "asOfDate": "2026-12-03"
 }
