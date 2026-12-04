@@ -8,20 +8,20 @@
   "terValue": 0.45,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$55.37",
-  "navValue": 55.37,
-  "aum": "$3.36B",
-  "aumValue": 3355650000,
-  "asOfDate": "2026-12-02",
+  "nav": "$55.65",
+  "navValue": 55.65,
+  "aum": "$3.37B",
+  "aumValue": 3372250000,
+  "asOfDate": "2026-12-03",
   "inceptionDate": "2019-12-17",
   "exchange": "NYSE Arca",
-  "closePrice": "$55.40",
-  "closePriceValue": 55.4,
-  "closePriceAsOfDate": "2026-12-02",
-  "premiumDiscount": "0.05%",
-  "premiumDiscountValue": 0.05,
+  "closePrice": "$55.66",
+  "closePriceValue": 55.66,
+  "closePriceAsOfDate": "2026-12-03",
+  "premiumDiscount": "0.02%",
+  "premiumDiscountValue": 0.02,
   "sharesOutstanding": 60600000,
-  "midpoint": 3355422000,
+  "midpoint": 3372390000,
   "cusip": "886364801",
   "isin": null,
   "distributions": {
@@ -442,7 +442,7 @@
     ],
     "pageSize": 250,
     "totalRows": 217,
-    "asOfDate": "2026-12-03"
+    "asOfDate": "2026-12-04"
   },
   "history": {
     "pages": [
@@ -450,10 +450,10 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1748,
-    "asOfDate": "2026-12-02"
+    "totalRows": 1750,
+    "asOfDate": "2026-12-04"
   },
-  "generatedAt": "2026-12-04T02:00:11Z",
+  "generatedAt": "2026-12-04T22:08:30Z",
   "netTerValue": 0.45,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
