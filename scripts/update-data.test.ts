@@ -944,8 +944,13 @@ describe('pipeline', () => {
     // the benchmark block adds exactly the SPY and the QQQ chart to the five fund charts, no request per fund
     expect(seen.filter((url) => /chart\/[A-Z]+\?period1=0&.*includePrePost=false/.test(url)).map((url) => /chart\/([A-Z]+)\?/.exec(url)![1]).sort()).toEqual(['QQQ', 'SPRE', 'SPSK', 'SPTE', 'SPUS', 'SPWO', 'SPY']);
 
+    // the 30 mocked daily bars of every fund (2026-08-29 to 2026-09-27, rising 0.01 a day): only 1W is covered, 1M and longer are null
+    const ranges = JSON.parse(await readFile(new URL('ranges.json', apiRoot), 'utf8'));
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 5 }, ['SPRE', 'SPSK', 'SPTE', 'SPUS', 'SPWO']]);
+    expect(ranges.ranges.SPUS).toEqual({ asOf: '2026-09-27', close: 59.29, since: '2026-08-29', low: [59.22, null, null, null, null, null, null, null, null], high: [59.29, null, null, null, null, null, null, null, null] });
+
     const tree = await listFiles(apiRoot);
-    expect(tree.length).toBe(1 + 5 * 3); // index.json + meta, one holdings and one history page per fund
+    expect(tree.length).toBe(2 + 5 * 3); // index.json, ranges.json + meta, one holdings and one history page per fund
     const before = new Map<string, string>();
     for (const file of tree) before.set(file, await readFile(new URL(file, apiRoot), 'utf8'));
     seen.length = 0;
@@ -1238,10 +1243,12 @@ describe('pipeline 4', () => {
     const apiRoot = await tempApiRoot();
     await runUpdater(offlineConfig({ TICKERS: 'SPUS' }), { apiRoot, fetcher: sampleFetcher().fetcher, now: NOW });
     const first = await snapshot(apiRoot);
+    // ranges.json is compared apart: the mocked fund is 30 days old, so a shorter answer starts inside the 31-day truncation margin of the block and moves its entry (a gap of 100 days is beyond it and keeps the entry)
+    const withoutRanges = (files: Record<string, string>): Record<string, string> => Object.fromEntries(Object.entries(files).filter(([file]) => file !== 'ranges.json'));
     const windowed = offlineConfig({ TICKERS: 'SPUS', HISTORY_RANGE: '1y' });
     const second = await runUpdater(windowed, { apiRoot, fetcher: sampleFetcher({ 'yahoo-SPUS': yahooWindow('SPUS', 5) }).fetcher, now: day(0.5) });
     expect(second.written).toBe(0);
-    expect(await snapshot(apiRoot)).toEqual(first);
+    expect(withoutRanges(await snapshot(apiRoot))).toEqual(withoutRanges(first));
     // a distribution re-adjusted the whole Yahoo series by 0.98: the older published days are rescaled by the overlap, never left behind
     await runUpdater(windowed, { apiRoot, fetcher: sampleFetcher({ 'yahoo-SPUS': yahooWindow('SPUS', 10, 0.98) }).fetcher, now: day(1) });
     const history = JSON.parse(await readFile(new URL('funds/SPUS/history/001.json', apiRoot), 'utf8'));
@@ -1258,10 +1265,10 @@ describe('pipeline 4', () => {
     // one that joins the published days keeps them all, one that does not join keeps the fund as published
     const full = offlineConfig({ TICKERS: 'SPUS' });
     await runUpdater(full, { apiRoot, fetcher: sampleFetcher({ 'yahoo-SPUS': yahooWindow('SPUS', 2, 0.98) }).fetcher, now: day(3) });
-    expect(await snapshot(apiRoot)).toEqual(before);
+    expect(withoutRanges(await snapshot(apiRoot))).toEqual(withoutRanges(before));
     const lone = await runUpdater(full, { apiRoot, fetcher: sampleFetcher({ 'yahoo-SPUS': JSON.stringify(gap) }).fetcher, now: day(4) });
     expect(lone.degraded).toEqual(['SPUS']);
-    expect(await snapshot(apiRoot)).toEqual(before);
+    expect(withoutRanges(await snapshot(apiRoot))).toEqual(withoutRanges(before));
   });
 
   test('a relaxed guard still keeps numeric published weights from an all-blank weight sheet (Q24)', async () => {
