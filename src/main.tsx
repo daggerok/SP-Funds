@@ -5015,7 +5015,7 @@ function setupGuide(): void {
 
 // ---- ui-std guide, the app part of a brand (ui-std/guide-brand.tsx): what this page has, read from its own definitions ----
 
-const GUIDE_APP = { brand: 'SP Funds', source: 'sp-funds.com homepage catalog, fund pages and daily holdings CSV + SEC EDGAR N-PORT-P holdings fallback + Yahoo Finance history/dividends' }; // the one line per repo: brand and sources of etf-std/registry.json, written by guide.ts
+const GUIDE_APP = { brand: 'SP Funds', source: 'sp-funds.com homepage catalog, fund pages and daily holdings CSV + SEC EDGAR N-PORT-P holdings fallback + Yahoo Finance history/dividends', schedule: 'every workday at 8:12, 10:06, 12:16, 14:16, 16:26, 19:17 and 22:17, and on Saturday at 8:12 New York time' }; // the one line per repo: brand and sources of etf-std/registry.json, schedule from the repo's own cron lines, written by guide.ts
 
 /** Types of the columns of a table as its header shows them (the last render of the scope), else detected from `rows` the same way; none without data. */
 function guideColumnTypes(scope: string, columns: FilterColumn[], rows: any[]): Array<ColType | undefined> {
@@ -5073,7 +5073,7 @@ function guideTopics(): GuideTopic[] {
       id: 'classes',
       title: 'All ETFs and Asset classes',
       body: [
-        `All ETFs shows the whole catalog except the blacklist${allToggle ? '; its checkbox selects or deselects every fund' : ''}.`,
+        `All ETFs shows the whole catalog except the blacklist${!allToggle ? '' : allToggle.getAttribute('role') === 'switch' ? '; its switch selects or deselects every fund, with the knob in the middle while only some are selected' : '; its checkbox selects or deselects every fund'}.`,
         `Asset classes narrows the table to the ticked classes (${categories.length} here: ${categories.join(', ')}). All are ticked at first, unticking every class is All ETFs again, and the All ETFs pill is lit only while nothing narrows the table. The choice is remembered in this browser.`,
       ],
     }
@@ -5122,7 +5122,7 @@ function guideTopics(): GuideTopic[] {
       title: 'Where the data comes from and how fresh it is',
       body: [
         `The table reads ${feed} and the per-fund files of the same static feed, which the updater of this repository builds from: ${GUIDE_APP.source}.`,
-        `${generated ? `This copy of the feed was generated ${generated} (your time). ` : ''}The data workflow refreshes it every workday at 9:37 and 20:17 New York time.`,
+        `${generated ? `This copy of the feed was generated ${generated} (your time). ` : ''}The data workflow refreshes it ${GUIDE_APP.schedule}.`,
         'As Of is the date of a fund\'s NAV and net assets, Return As Of the date its returns are calculated as of; issuers publish at different times, so the dates can differ between funds.',
       ],
     },
