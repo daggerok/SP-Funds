@@ -3,7 +3,7 @@
   "kind": "holdings",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 388,
+  "totalRows": 385,
   "headers": [
     "Name",
     "Ticker",
@@ -15,21 +15,30 @@
   ],
   "rows": [
     {
-      "Name": "Kinsus Interconnect Technology Corp",
-      "Ticker": "3189 TT",
-      "Identifier": "6687872",
-      "Weight": "0.07",
-      "Market Value": "184004.01",
-      "Shares Held": "9781",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Smith & Nephew PLC",
       "Ticker": "SNN",
       "Identifier": "83175M205",
       "Weight": "0.07",
-      "Market Value": "177418.96",
+      "Market Value": "181148.66",
       "Shares Held": "5738",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Kinsus Interconnect Technology Corp",
+      "Ticker": "3189 TT",
+      "Identifier": "6687872",
+      "Weight": "0.07",
+      "Market Value": "170760.57",
+      "Shares Held": "9781",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Whitecap Resources Inc",
+      "Ticker": "WCP CN",
+      "Identifier": "B418WK4",
+      "Weight": "0.07",
+      "Market Value": "175715.82",
+      "Shares Held": "14996",
       "Asset Category": "Equity"
     },
     {
@@ -37,17 +46,8 @@
       "Ticker": "DPLM LN",
       "Identifier": "0182663",
       "Weight": "0.07",
-      "Market Value": "160966.57",
+      "Market Value": "160459.66",
       "Shares Held": "1712",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Hygon Information Technology Co Ltd",
-      "Ticker": "688041 C1",
-      "Identifier": "BQZDHW6",
-      "Weight": "0.07",
-      "Market Value": "166455",
-      "Shares Held": "5453",
       "Asset Category": "Equity"
     },
     {
@@ -55,98 +55,44 @@
       "Ticker": "PTTEP TB",
       "Identifier": "B1359K1",
       "Weight": "0.07",
-      "Market Value": "178123.47",
+      "Market Value": "175830.86",
       "Shares Held": "42039",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Fortum Oyj",
-      "Ticker": "FORTUM FH",
-      "Identifier": "5579550",
-      "Weight": "0.06",
-      "Market Value": "136217.76",
-      "Shares Held": "5410",
+      "Name": "IHH Healthcare Bhd",
+      "Ticker": "IHH MK",
+      "Identifier": "B83X6P8",
+      "Weight": "0.07",
+      "Market Value": "171836.44",
+      "Shares Held": "93938",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Fuji Electric Co Ltd",
-      "Ticker": "6504 JP",
-      "Identifier": "6356365",
-      "Weight": "0.06",
-      "Market Value": "148954.79",
-      "Shares Held": "2004",
+      "Name": "Hygon Information Technology Co Ltd",
+      "Ticker": "688041 C1",
+      "Identifier": "BQZDHW6",
+      "Weight": "0.07",
+      "Market Value": "162846.89",
+      "Shares Held": "5453",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Northam Platinum Holdings Ltd",
-      "Ticker": "NPH SJ",
-      "Identifier": "BMZ1NS0",
-      "Weight": "0.06",
-      "Market Value": "151372.45",
-      "Shares Held": "10381",
+      "Name": "Far EasTone Telecommunications Co Ltd",
+      "Ticker": "4904 TT",
+      "Identifier": "6421854",
+      "Weight": "0.07",
+      "Market Value": "167193.46",
+      "Shares Held": "53648",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Samsung Biologics Co Ltd",
-      "Ticker": "207940 KS",
-      "Identifier": "BYNJCV6",
-      "Weight": "0.06",
-      "Market Value": "151465.66",
-      "Shares Held": "153",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SD Guthrie Bhd",
-      "Ticker": "SDG MK",
-      "Identifier": "BF6RHY2",
-      "Weight": "0.06",
-      "Market Value": "160139.32",
-      "Shares Held": "113321",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Taisei Corp",
-      "Ticker": "1801 JP",
-      "Identifier": "6870100",
-      "Weight": "0.06",
-      "Market Value": "148241.13",
-      "Shares Held": "2007",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "CMOC Group Ltd",
-      "Ticker": "3993 HK",
-      "Identifier": "B1VRCG6",
-      "Weight": "0.06",
-      "Market Value": "156220.42",
-      "Shares Held": "109941",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Daifuku Co Ltd",
-      "Ticker": "DFKUY",
-      "Identifier": "233802206",
-      "Weight": "0.06",
-      "Market Value": "151260.48",
-      "Shares Held": "10248",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Emirates Integrated Telecommunications Co PJSC",
-      "Ticker": "DU UH",
-      "Identifier": "B13TMN7",
-      "Weight": "0.06",
-      "Market Value": "158010.16",
-      "Shares Held": "39752",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Powertech Technology Inc",
-      "Ticker": "6239 TT",
-      "Identifier": "6599676",
-      "Weight": "0.06",
-      "Market Value": "140806.64",
-      "Shares Held": "20579",
+      "Name": "Obic Co Ltd",
+      "Ticker": "4684 JP",
+      "Identifier": "6136749",
+      "Weight": "0.07",
+      "Market Value": "169911.51",
+      "Shares Held": "4103",
       "Asset Category": "Equity"
     },
     {
@@ -154,134 +100,8 @@
       "Ticker": "SKAB SS",
       "Identifier": "7142091",
       "Weight": "0.06",
-      "Market Value": "145342.29",
+      "Market Value": "145131.46",
       "Shares Held": "4710",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Vanguard International Semiconductor Corp",
-      "Ticker": "5347 TT",
-      "Identifier": "6109677",
-      "Weight": "0.06",
-      "Market Value": "141354.31",
-      "Shares Held": "36682",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "NAURA Technology Group Co Ltd",
-      "Ticker": "002371 C2",
-      "Identifier": "BD5LYF1",
-      "Weight": "0.06",
-      "Market Value": "140141.45",
-      "Shares Held": "1700",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Toromont Industries Ltd",
-      "Ticker": "TIH CN",
-      "Identifier": "2897103",
-      "Weight": "0.06",
-      "Market Value": "140772.05",
-      "Shares Held": "1017",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Globalwafers Co Ltd",
-      "Ticker": "6488 TT",
-      "Identifier": "BS7JP33",
-      "Weight": "0.06",
-      "Market Value": "136247.78",
-      "Shares Held": "7459",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Shimano Inc",
-      "Ticker": "SMNNY",
-      "Identifier": "82455C101",
-      "Weight": "0.06",
-      "Market Value": "143652.37",
-      "Shares Held": "10991",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lotes Co Ltd",
-      "Ticker": "3533 TT",
-      "Identifier": "B1GJFG8",
-      "Weight": "0.06",
-      "Market Value": "142549.38",
-      "Shares Held": "2700",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Orion Oyj",
-      "Ticker": "ORNBV FH",
-      "Identifier": "B17NY40",
-      "Weight": "0.06",
-      "Market Value": "156101.28",
-      "Shares Held": "1376",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "LandMark Optoelectronics Corp",
-      "Ticker": "3081 TT",
-      "Identifier": "BL951P4",
-      "Weight": "0.06",
-      "Market Value": "152643.44",
-      "Shares Held": "2749",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Swedish Orphan Biovitrum AB",
-      "Ticker": "SOBI SS",
-      "Identifier": "B1CC9H0",
-      "Weight": "0.06",
-      "Market Value": "140124.98",
-      "Shares Held": "2722",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "JFrog Ltd",
-      "Ticker": "FROG",
-      "Identifier": "M6191J100",
-      "Weight": "0.06",
-      "Market Value": "160839",
-      "Shares Held": "1350",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Metso Oyj",
-      "Ticker": "METSO FH",
-      "Identifier": "B1FN8X9",
-      "Weight": "0.06",
-      "Market Value": "155442.9",
-      "Shares Held": "9410",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Genscript Biotech Corp",
-      "Ticker": "1548 HK",
-      "Identifier": "BD9Q2J2",
-      "Weight": "0.06",
-      "Market Value": "148328.06",
-      "Shares Held": "36307",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Intertek Group PLC",
-      "Ticker": "IKTSY",
-      "Identifier": "461130106",
-      "Weight": "0.06",
-      "Market Value": "158152.61",
-      "Shares Held": "2051",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "China Shenhua Energy Co Ltd",
-      "Ticker": "601088 C1",
-      "Identifier": "BP3R262",
-      "Weight": "0.06",
-      "Market Value": "151266.67",
-      "Shares Held": "20339",
       "Asset Category": "Equity"
     },
     {
@@ -289,8 +109,26 @@
       "Ticker": "SSDOY",
       "Identifier": "824841407",
       "Weight": "0.06",
-      "Market Value": "147615.86",
+      "Market Value": "146060.88",
       "Shares Held": "5362",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Taisei Corp",
+      "Ticker": "1801 JP",
+      "Identifier": "6870100",
+      "Weight": "0.06",
+      "Market Value": "143647.37",
+      "Shares Held": "2007",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "China Shenhua Energy Co Ltd",
+      "Ticker": "601088 C1",
+      "Identifier": "BP3R262",
+      "Weight": "0.06",
+      "Market Value": "151422.69",
+      "Shares Held": "20339",
       "Asset Category": "Equity"
     },
     {
@@ -298,8 +136,53 @@
       "Ticker": "NTOIY",
       "Identifier": "64104Y106",
       "Weight": "0.06",
-      "Market Value": "154791",
+      "Market Value": "153270",
       "Shares Held": "11700",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "NAURA Technology Group Co Ltd",
+      "Ticker": "002371 C2",
+      "Identifier": "BD5LYF1",
+      "Weight": "0.06",
+      "Market Value": "139885.61",
+      "Shares Held": "1700",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Fortum Oyj",
+      "Ticker": "FORTUM FH",
+      "Identifier": "5579550",
+      "Weight": "0.06",
+      "Market Value": "135968.56",
+      "Shares Held": "5410",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Northam Platinum Holdings Ltd",
+      "Ticker": "NPH SJ",
+      "Identifier": "BMZ1NS0",
+      "Weight": "0.06",
+      "Market Value": "154151.58",
+      "Shares Held": "10381",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Shimano Inc",
+      "Ticker": "SMNNY",
+      "Identifier": "82455C101",
+      "Weight": "0.06",
+      "Market Value": "145081.2",
+      "Shares Held": "10991",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Powertech Technology Inc",
+      "Ticker": "6239 TT",
+      "Identifier": "6599676",
+      "Weight": "0.06",
+      "Market Value": "135117.79",
+      "Shares Held": "20579",
       "Asset Category": "Equity"
     },
     {
@@ -307,143 +190,143 @@
       "Ticker": "SIG AU",
       "Identifier": "BF13K02",
       "Weight": "0.06",
-      "Market Value": "145413.61",
+      "Market Value": "145309.73",
       "Shares Held": "77600",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Fortune Electric Co Ltd",
-      "Ticker": "1519 TT",
-      "Identifier": "6347604",
-      "Weight": "0.05",
-      "Market Value": "125552.69",
-      "Shares Held": "7389",
+      "Name": "Genscript Biotech Corp",
+      "Ticker": "1548 HK",
+      "Identifier": "BD9Q2J2",
+      "Weight": "0.06",
+      "Market Value": "142454.9",
+      "Shares Held": "36307",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Shimadzu Corp",
-      "Ticker": "7701 JP",
-      "Identifier": "6804369",
-      "Weight": "0.05",
-      "Market Value": "113771.77",
-      "Shares Held": "3684",
+      "Name": "CMOC Group Ltd",
+      "Ticker": "3993 HK",
+      "Identifier": "B1VRCG6",
+      "Weight": "0.06",
+      "Market Value": "148045.54",
+      "Shares Held": "109941",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Beiersdorf AG",
-      "Ticker": "BDRFY",
-      "Identifier": "07724U103",
-      "Weight": "0.05",
-      "Market Value": "113346.48",
-      "Shares Held": "6411",
+      "Name": "Samsung Biologics Co Ltd",
+      "Ticker": "207940 KS",
+      "Identifier": "BYNJCV6",
+      "Weight": "0.06",
+      "Market Value": "152033.88",
+      "Shares Held": "153",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Airtac International Group",
-      "Ticker": "1590 TT",
-      "Identifier": "B52J816",
-      "Weight": "0.05",
-      "Market Value": "127883.3",
-      "Shares Held": "4345",
+      "Name": "Swedish Orphan Biovitrum AB",
+      "Ticker": "SOBI SS",
+      "Identifier": "B1CC9H0",
+      "Weight": "0.06",
+      "Market Value": "140666.07",
+      "Shares Held": "2722",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Norsk Hydro ASA",
-      "Ticker": "NHYDY",
-      "Identifier": "656531605",
-      "Weight": "0.05",
-      "Market Value": "119493.46",
-      "Shares Held": "17729",
+      "Name": "Toromont Industries Ltd",
+      "Ticker": "TIH CN",
+      "Identifier": "2897103",
+      "Weight": "0.06",
+      "Market Value": "137299.12",
+      "Shares Held": "1017",
       "Asset Category": "Equity"
     },
     {
-      "Name": "ADNOC Drilling Co PJSC",
-      "Ticker": "ADNOCDRI UH",
-      "Identifier": "BN12D39",
-      "Weight": "0.05",
-      "Market Value": "121563.93",
-      "Shares Held": "76720",
+      "Name": "Metso Oyj",
+      "Ticker": "METSO FH",
+      "Identifier": "B1FN8X9",
+      "Weight": "0.06",
+      "Market Value": "154979.83",
+      "Shares Held": "9410",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Orkla ASA",
-      "Ticker": "ORKLY",
-      "Identifier": "686331109",
-      "Weight": "0.05",
-      "Market Value": "112381.37",
-      "Shares Held": "10061",
+      "Name": "Daifuku Co Ltd",
+      "Ticker": "DFKUY",
+      "Identifier": "233802206",
+      "Weight": "0.06",
+      "Market Value": "145214.16",
+      "Shares Held": "10248",
       "Asset Category": "Equity"
     },
     {
-      "Name": "H & M Hennes & Mauritz AB",
-      "Ticker": "HNNMY",
-      "Identifier": "425883105",
-      "Weight": "0.05",
-      "Market Value": "113442",
-      "Shares Held": "32412",
+      "Name": "AtkinsRealis Group Inc",
+      "Ticker": "ATRL CN",
+      "Identifier": "BRJNZ47",
+      "Weight": "0.06",
+      "Market Value": "135321.02",
+      "Shares Held": "2081",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Henkel AG & Co KGaA",
-      "Ticker": "HENKY",
-      "Identifier": "42550U109",
-      "Weight": "0.05",
-      "Market Value": "116445.76",
-      "Shares Held": "5344",
+      "Name": "Vanguard International Semiconductor Corp",
+      "Ticker": "5347 TT",
+      "Identifier": "6109677",
+      "Weight": "0.06",
+      "Market Value": "137071.92",
+      "Shares Held": "36682",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Lynas Rare Earths Ltd",
-      "Ticker": "LYC AU",
-      "Identifier": "6121176",
-      "Weight": "0.05",
-      "Market Value": "113921.54",
-      "Shares Held": "11409",
+      "Name": "Lotes Co Ltd",
+      "Ticker": "3533 TT",
+      "Identifier": "B1GJFG8",
+      "Weight": "0.06",
+      "Market Value": "133978.82",
+      "Shares Held": "2700",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Eisai Co Ltd",
-      "Ticker": "4523 JP",
-      "Identifier": "6307200",
-      "Weight": "0.05",
-      "Market Value": "131019.55",
-      "Shares Held": "3724",
+      "Name": "Intertek Group PLC",
+      "Ticker": "IKTSY",
+      "Identifier": "461130106",
+      "Weight": "0.06",
+      "Market Value": "157188.64",
+      "Shares Held": "2051",
       "Asset Category": "Equity"
     },
     {
-      "Name": "BlueScope Steel Ltd",
-      "Ticker": "BSL AU",
-      "Identifier": "6533232",
-      "Weight": "0.05",
-      "Market Value": "128894.38",
-      "Shares Held": "5766",
+      "Name": "eMemory Technology Inc",
+      "Ticker": "3529 TT",
+      "Identifier": "B2PXYH2",
+      "Weight": "0.06",
+      "Market Value": "137091.38",
+      "Shares Held": "1746",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Coloplast A/S",
-      "Ticker": "CLPBY",
-      "Identifier": "19624Y200",
-      "Weight": "0.05",
-      "Market Value": "118295.24",
-      "Shares Held": "16732",
+      "Name": "Nitori Holdings Co Ltd",
+      "Ticker": "NCLTY",
+      "Identifier": "65479L108",
+      "Weight": "0.06",
+      "Market Value": "133348.67",
+      "Shares Held": "11687",
       "Asset Category": "Equity"
     },
     {
-      "Name": "China Gold International Resources Corp Ltd",
-      "Ticker": "2099 HK",
-      "Identifier": "B60FNV8",
-      "Weight": "0.05",
-      "Market Value": "133322.8",
-      "Shares Held": "7037",
+      "Name": "LandMark Optoelectronics Corp",
+      "Ticker": "3081 TT",
+      "Identifier": "BL951P4",
+      "Weight": "0.06",
+      "Market Value": "138905.6",
+      "Shares Held": "2749",
       "Asset Category": "Equity"
     },
     {
-      "Name": "SKF AB",
-      "Ticker": "SKFRY",
-      "Identifier": "784375404",
-      "Weight": "0.05",
-      "Market Value": "122016.75",
-      "Shares Held": "4397",
+      "Name": "Fuji Electric Co Ltd",
+      "Ticker": "6504 JP",
+      "Identifier": "6356365",
+      "Weight": "0.06",
+      "Market Value": "142746.07",
+      "Shares Held": "2004",
       "Asset Category": "Equity"
     },
     {
@@ -451,170 +334,8 @@
       "Ticker": "6869 HK",
       "Identifier": "BSBND71",
       "Weight": "0.05",
-      "Market Value": "128874.63",
+      "Market Value": "112946.76",
       "Shares Held": "10831",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Aritzia Inc",
-      "Ticker": "ATZ CN",
-      "Identifier": "BDCG2C2",
-      "Weight": "0.05",
-      "Market Value": "127041.02",
-      "Shares Held": "1158",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "eMemory Technology Inc",
-      "Ticker": "3529 TT",
-      "Identifier": "B2PXYH2",
-      "Weight": "0.05",
-      "Market Value": "125028.37",
-      "Shares Held": "1746",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SCREEN Holdings Co Ltd",
-      "Ticker": "7735 JP",
-      "Identifier": "6251028",
-      "Weight": "0.05",
-      "Market Value": "130554.13",
-      "Shares Held": "2498",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "AtkinsRealis Group Inc",
-      "Ticker": "ATRL CN",
-      "Identifier": "BRJNZ47",
-      "Weight": "0.05",
-      "Market Value": "135212.11",
-      "Shares Held": "2081",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "BYD Co Ltd",
-      "Ticker": "002594 C2",
-      "Identifier": "BD5CQ69",
-      "Weight": "0.05",
-      "Market Value": "130432.45",
-      "Shares Held": "11807",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Tenaris SA",
-      "Ticker": "TS",
-      "Identifier": "88031M109",
-      "Weight": "0.05",
-      "Market Value": "120493.52",
-      "Shares Held": "2089",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Bank AlBilad",
-      "Ticker": "ALBI AB",
-      "Identifier": "B12LZP7",
-      "Weight": "0.05",
-      "Market Value": "124370.31",
-      "Shares Held": "22198",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Pan Pacific International Holdings Corp",
-      "Ticker": "DQJCY",
-      "Identifier": "69807K105",
-      "Weight": "0.05",
-      "Market Value": "125479.95",
-      "Shares Held": "12765",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Macronix International Co Ltd",
-      "Ticker": "2337 TT",
-      "Identifier": "6574101",
-      "Weight": "0.05",
-      "Market Value": "131844.91",
-      "Shares Held": "58482",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "LS Electric Co Ltd",
-      "Ticker": "010120 KS",
-      "Identifier": "6378217",
-      "Weight": "0.05",
-      "Market Value": "116771.24",
-      "Shares Held": "897",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "BE Semiconductor Industries NV",
-      "Ticker": "BESI NA",
-      "Identifier": "BG0SCK9",
-      "Weight": "0.05",
-      "Market Value": "133189.74",
-      "Shares Held": "839",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Elm Co",
-      "Ticker": "ELM AB",
-      "Identifier": "BNYDSH8",
-      "Weight": "0.05",
-      "Market Value": "121571.87",
-      "Shares Held": "713",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Unicharm Corp",
-      "Ticker": "UNICY",
-      "Identifier": "90460M204",
-      "Weight": "0.05",
-      "Market Value": "114077.77",
-      "Shares Held": "34396",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Nitori Holdings Co Ltd",
-      "Ticker": "NCLTY",
-      "Identifier": "65479L108",
-      "Weight": "0.05",
-      "Market Value": "133056.5",
-      "Shares Held": "11687",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Raia Drogasil SA",
-      "Ticker": "RADL3 BZ",
-      "Identifier": "B7FQV64",
-      "Weight": "0.05",
-      "Market Value": "117226.09",
-      "Shares Held": "39399",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Moncler SpA",
-      "Ticker": "MONC IM",
-      "Identifier": "BGLP232",
-      "Weight": "0.05",
-      "Market Value": "129896.72",
-      "Shares Held": "3031",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Petronas Gas Bhd",
-      "Ticker": "PTG MK",
-      "Identifier": "6703972",
-      "Weight": "0.05",
-      "Market Value": "124689.88",
-      "Shares Held": "29362",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "WuXi AppTec Co Ltd",
-      "Ticker": "603259 C1",
-      "Identifier": "BHWLWV4",
-      "Weight": "0.05",
-      "Market Value": "116631.38",
-      "Shares Held": "5100",
       "Asset Category": "Equity"
     },
     {
@@ -622,17 +343,107 @@
       "Ticker": "3606 HK",
       "Identifier": "BWGCFG4",
       "Weight": "0.05",
-      "Market Value": "117218.62",
+      "Market Value": "116816.67",
       "Shares Held": "18363",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Ebara Corp",
-      "Ticker": "6361 JP",
-      "Identifier": "6302700",
+      "Name": "Shimadzu Corp",
+      "Ticker": "7701 JP",
+      "Identifier": "6804369",
       "Weight": "0.05",
-      "Market Value": "131186.38",
-      "Shares Held": "5442",
+      "Market Value": "112492.4",
+      "Shares Held": "3684",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "ADNOC Logistics & Services",
+      "Ticker": "ADNOCLS UH",
+      "Identifier": "BRBN103",
+      "Weight": "0.05",
+      "Market Value": "111221.21",
+      "Shares Held": "48174",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "China Gold International Resources Corp Ltd",
+      "Ticker": "2099 HK",
+      "Identifier": "B60FNV8",
+      "Weight": "0.05",
+      "Market Value": "127992.81",
+      "Shares Held": "7037",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Eisai Co Ltd",
+      "Ticker": "4523 JP",
+      "Identifier": "6307200",
+      "Weight": "0.05",
+      "Market Value": "129882.43",
+      "Shares Held": "3724",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Bank AlBilad",
+      "Ticker": "ALBI AB",
+      "Identifier": "B12LZP7",
+      "Weight": "0.05",
+      "Market Value": "124368.65",
+      "Shares Held": "22198",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "BE Semiconductor Industries NV",
+      "Ticker": "BESI NA",
+      "Identifier": "BG0SCK9",
+      "Weight": "0.05",
+      "Market Value": "129584.25",
+      "Shares Held": "839",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Aritzia Inc",
+      "Ticker": "ATZ CN",
+      "Identifier": "BDCG2C2",
+      "Weight": "0.05",
+      "Market Value": "123823.16",
+      "Shares Held": "1158",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Globalwafers Co Ltd",
+      "Ticker": "6488 TT",
+      "Identifier": "BS7JP33",
+      "Weight": "0.05",
+      "Market Value": "130447.87",
+      "Shares Held": "7459",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Petronas Gas Bhd",
+      "Ticker": "PTG MK",
+      "Identifier": "6703972",
+      "Weight": "0.05",
+      "Market Value": "123408.05",
+      "Shares Held": "29362",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "BlueScope Steel Ltd",
+      "Ticker": "BSL AU",
+      "Identifier": "6533232",
+      "Weight": "0.05",
+      "Market Value": "128348.77",
+      "Shares Held": "5766",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "BYD Co Ltd",
+      "Ticker": "002594 C2",
+      "Identifier": "BD5CQ69",
+      "Weight": "0.05",
+      "Market Value": "127800.16",
+      "Shares Held": "11807",
       "Asset Category": "Equity"
     },
     {
@@ -640,35 +451,215 @@
       "Ticker": "MKTAY",
       "Identifier": "560877300",
       "Weight": "0.05",
-      "Market Value": "127375.22",
+      "Market Value": "125744.58",
       "Shares Held": "3706",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Eoptolink Technology Inc Ltd",
-      "Ticker": "300502 C2",
-      "Identifier": "BD761B9",
-      "Weight": "0.04",
-      "Market Value": "86817.42",
-      "Shares Held": "2700",
+      "Name": "Henkel AG & Co KGaA",
+      "Ticker": "HENKY",
+      "Identifier": "42550U109",
+      "Weight": "0.05",
+      "Market Value": "116178.56",
+      "Shares Held": "5344",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Pro Medicus Ltd",
-      "Ticker": "PME AU",
-      "Identifier": "6292782",
-      "Weight": "0.04",
-      "Market Value": "98836.12",
-      "Shares Held": "693",
+      "Name": "ADNOC Drilling Co PJSC",
+      "Ticker": "ADNOCDRI UH",
+      "Identifier": "BN12D39",
+      "Weight": "0.05",
+      "Market Value": "123253.79",
+      "Shares Held": "77652",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Bangkok Dusit Medical Services PCL",
-      "Ticker": "BDMS TB",
-      "Identifier": "BLZGSL6",
+      "Name": "SCREEN Holdings Co Ltd",
+      "Ticker": "7735 JP",
+      "Identifier": "6251028",
+      "Weight": "0.05",
+      "Market Value": "120095.7",
+      "Shares Held": "2498",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Unicharm Corp",
+      "Ticker": "UNICY",
+      "Identifier": "90460M204",
+      "Weight": "0.05",
+      "Market Value": "115570.56",
+      "Shares Held": "34396",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Raia Drogasil SA",
+      "Ticker": "RADL3 BZ",
+      "Identifier": "B7FQV64",
+      "Weight": "0.05",
+      "Market Value": "114086.49",
+      "Shares Held": "39399",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Coloplast A/S",
+      "Ticker": "CLPBY",
+      "Identifier": "19624Y200",
+      "Weight": "0.05",
+      "Market Value": "118797.2",
+      "Shares Held": "16732",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Beiersdorf AG",
+      "Ticker": "BDRFY",
+      "Identifier": "07724U103",
+      "Weight": "0.05",
+      "Market Value": "113854.87",
+      "Shares Held": "6411",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "H & M Hennes & Mauritz AB",
+      "Ticker": "HNNMY",
+      "Identifier": "425883105",
+      "Weight": "0.05",
+      "Market Value": "110849.04",
+      "Shares Held": "32412",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "WuXi AppTec Co Ltd",
+      "Ticker": "603259 C1",
+      "Identifier": "BHWLWV4",
+      "Weight": "0.05",
+      "Market Value": "116484.27",
+      "Shares Held": "5100",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Elm Co",
+      "Ticker": "ELM AB",
+      "Identifier": "BNYDSH8",
+      "Weight": "0.05",
+      "Market Value": "121570.25",
+      "Shares Held": "713",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Orkla ASA",
+      "Ticker": "ORKLY",
+      "Identifier": "686331109",
+      "Weight": "0.05",
+      "Market Value": "112180.15",
+      "Shares Held": "10061",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Airtac International Group",
+      "Ticker": "1590 TT",
+      "Identifier": "B52J816",
+      "Weight": "0.05",
+      "Market Value": "128443.72",
+      "Shares Held": "4345",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Tenaris SA",
+      "Ticker": "TS",
+      "Identifier": "88031M109",
+      "Weight": "0.05",
+      "Market Value": "120848.65",
+      "Shares Held": "2089",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Fortune Electric Co Ltd",
+      "Ticker": "1519 TT",
+      "Identifier": "6347604",
+      "Weight": "0.05",
+      "Market Value": "122963.69",
+      "Shares Held": "7389",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Ebara Corp",
+      "Ticker": "6361 JP",
+      "Identifier": "6302700",
+      "Weight": "0.05",
+      "Market Value": "123053.91",
+      "Shares Held": "5442",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Norsk Hydro ASA",
+      "Ticker": "NHYDY",
+      "Identifier": "656531605",
+      "Weight": "0.05",
+      "Market Value": "118252.43",
+      "Shares Held": "17729",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Lynas Rare Earths Ltd",
+      "Ticker": "LYC AU",
+      "Identifier": "6121176",
+      "Weight": "0.05",
+      "Market Value": "109076.25",
+      "Shares Held": "11409",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Pan Pacific International Holdings Corp",
+      "Ticker": "DQJCY",
+      "Identifier": "69807K105",
+      "Weight": "0.05",
+      "Market Value": "125735.25",
+      "Shares Held": "12765",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "SKF AB",
+      "Ticker": "SKFRY",
+      "Identifier": "784375404",
+      "Weight": "0.05",
+      "Market Value": "121752.93",
+      "Shares Held": "4397",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Macronix International Co Ltd",
+      "Ticker": "2337 TT",
+      "Identifier": "6574101",
+      "Weight": "0.05",
+      "Market Value": "127050.15",
+      "Shares Held": "58482",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Moncler SpA",
+      "Ticker": "MONC IM",
+      "Identifier": "BGLP232",
+      "Weight": "0.05",
+      "Market Value": "129942.25",
+      "Shares Held": "3031",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "LS Electric Co Ltd",
+      "Ticker": "010120 KS",
+      "Identifier": "6378217",
       "Weight": "0.04",
-      "Market Value": "87745.94",
-      "Shares Held": "144610",
+      "Market Value": "105617.2",
+      "Shares Held": "897",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Telekom Malaysia Bhd",
+      "Ticker": "T MK",
+      "Identifier": "6868398",
+      "Weight": "0.04",
+      "Market Value": "103285.23",
+      "Shares Held": "58368",
       "Asset Category": "Equity"
     },
     {
@@ -676,35 +667,8 @@
       "Ticker": "6525 JP",
       "Identifier": "BNGHNG2",
       "Weight": "0.04",
-      "Market Value": "103798.99",
+      "Market Value": "92245.29",
       "Shares Held": "2894",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Indutrade AB",
-      "Ticker": "INDT SS",
-      "Identifier": "B0LDBX7",
-      "Weight": "0.04",
-      "Market Value": "88253.12",
-      "Shares Held": "3352",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Chocoladefabriken Lindt & Spruengli AG",
-      "Ticker": "LISN SW",
-      "Identifier": "5962309",
-      "Weight": "0.04",
-      "Market Value": "99335.8",
-      "Shares Held": "1",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Kingboard Laminates Holdings Ltd",
-      "Ticker": "1888 HK",
-      "Identifier": "B1HHFV6",
-      "Weight": "0.04",
-      "Market Value": "91536.1",
-      "Shares Held": "27056",
       "Asset Category": "Equity"
     },
     {
@@ -712,26 +676,8 @@
       "Ticker": "MASAR AB",
       "Identifier": "BS80BH1",
       "Weight": "0.04",
-      "Market Value": "91439.54",
+      "Market Value": "91438.33",
       "Shares Held": "20839",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "TFI INTERNATIONAL INC",
-      "Ticker": "TFII CN",
-      "Identifier": "BDRXBF4",
-      "Weight": "0.04",
-      "Market Value": "102380.97",
-      "Shares Held": "1017",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Air Arabia PJSC",
-      "Ticker": "AIRARABI UH",
-      "Identifier": "B23DL40",
-      "Weight": "0.04",
-      "Market Value": "95992.18",
-      "Shares Held": "66904",
       "Asset Category": "Equity"
     },
     {
@@ -739,7 +685,7 @@
       "Ticker": "267260 KS",
       "Identifier": "BD4HFR9",
       "Weight": "0.04",
-      "Market Value": "105742.29",
+      "Market Value": "94232.24",
       "Shares Held": "236",
       "Asset Category": "Equity"
     },
@@ -748,7 +694,7 @@
       "Ticker": "010140 KS",
       "Identifier": "6772217",
       "Weight": "0.04",
-      "Market Value": "105825.39",
+      "Market Value": "97966.3",
       "Shares Held": "8423",
       "Asset Category": "Equity"
     },
@@ -757,44 +703,26 @@
       "Ticker": "4204 JP",
       "Identifier": "6793821",
       "Weight": "0.04",
-      "Market Value": "90297.13",
+      "Market Value": "89362.54",
       "Shares Held": "5335",
       "Asset Category": "Equity"
     },
     {
-      "Name": "WinWay Technology Co Ltd",
-      "Ticker": "6515 TT",
-      "Identifier": "BV1VXB0",
+      "Name": "Chocoladefabriken Lindt & Spruengli AG",
+      "Ticker": "LISP SW",
+      "Identifier": "5962280",
       "Weight": "0.04",
-      "Market Value": "100984.77",
-      "Shares Held": "831",
+      "Market Value": "97983.89",
+      "Shares Held": "10",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Kawasaki Kisen Kaisha Ltd",
-      "Ticker": "9107 JP",
-      "Identifier": "6484686",
+      "Name": "MakeMyTrip Ltd",
+      "Ticker": "MMYT",
+      "Identifier": "V5633W109",
       "Weight": "0.04",
-      "Market Value": "97732.78",
-      "Shares Held": "4787",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Alteogen Inc",
-      "Ticker": "196170 KS",
-      "Identifier": "BSTJWN0",
-      "Weight": "0.04",
-      "Market Value": "88356.33",
-      "Shares Held": "603",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Abu Dhabi National Oil Co for Distribution PJSC",
-      "Ticker": "ADNOCDIS UH",
-      "Identifier": "BYVGM64",
-      "Weight": "0.04",
-      "Market Value": "88385.76",
-      "Shares Held": "84105",
+      "Market Value": "105133.27",
+      "Shares Held": "2057",
       "Asset Category": "Equity"
     },
     {
@@ -802,35 +730,8 @@
       "Ticker": "8069 TT",
       "Identifier": "6744283",
       "Weight": "0.04",
-      "Market Value": "110381.25",
+      "Market Value": "108785.78",
       "Shares Held": "28310",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Hyosung Heavy Industries Corp",
-      "Ticker": "298040 KS",
-      "Identifier": "BD83175",
-      "Weight": "0.04",
-      "Market Value": "98252.41",
-      "Shares Held": "54",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Associated British Foods PLC",
-      "Ticker": "ASBFY",
-      "Identifier": "045519402",
-      "Weight": "0.04",
-      "Market Value": "102596.64",
-      "Shares Held": "4052",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Sichuan Kelun-Biotech Biopharmaceutical Co Ltd",
-      "Ticker": "6990 HK",
-      "Identifier": "BPXZ192",
-      "Weight": "0.04",
-      "Market Value": "102279.64",
-      "Shares Held": "1840",
       "Asset Category": "Equity"
     },
     {
@@ -838,7 +739,7 @@
       "Ticker": "DNPLY",
       "Identifier": "233806306",
       "Weight": "0.04",
-      "Market Value": "95701.98",
+      "Market Value": "94526.28",
       "Shares Held": "11757",
       "Asset Category": "Equity"
     },
@@ -847,62 +748,17 @@
       "Ticker": "IOI MK",
       "Identifier": "B1Y3WG1",
       "Weight": "0.04",
-      "Market Value": "94864.32",
+      "Market Value": "92423.03",
       "Shares Held": "93034",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Sanrio Co Ltd",
-      "Ticker": "8136 JP",
-      "Identifier": "6776349",
+      "Name": "Hyosung Heavy Industries Corp",
+      "Ticker": "298040 KS",
+      "Identifier": "BD83175",
       "Weight": "0.04",
-      "Market Value": "88988.52",
-      "Shares Held": "13784",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "AddTech AB",
-      "Ticker": "ADDTB SS",
-      "Identifier": "BLN8T44",
-      "Weight": "0.04",
-      "Market Value": "102537.25",
-      "Shares Held": "3117",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Jiangsu Hengrui Pharmaceuticals Co Ltd",
-      "Ticker": "600276 C1",
-      "Identifier": "BP3R369",
-      "Weight": "0.04",
-      "Market Value": "102729.38",
-      "Shares Held": "14259",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "MakeMyTrip Ltd",
-      "Ticker": "MMYT",
-      "Identifier": "V5633W109",
-      "Weight": "0.04",
-      "Market Value": "107354.83",
-      "Shares Held": "2057",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "ADNOC Logistics & Services",
-      "Ticker": "ADNOCLS UH",
-      "Identifier": "BRBN103",
-      "Weight": "0.04",
-      "Market Value": "105095.16",
-      "Shares Held": "47598",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Telekom Malaysia Bhd",
-      "Ticker": "T MK",
-      "Identifier": "6868398",
-      "Weight": "0.04",
-      "Market Value": "104748.71",
-      "Shares Held": "58368",
+      "Market Value": "88492.46",
+      "Shares Held": "54",
       "Asset Category": "Equity"
     },
     {
@@ -910,7 +766,7 @@
       "Ticker": "XRO AU",
       "Identifier": "B8P4LP4",
       "Weight": "0.04",
-      "Market Value": "109317.44",
+      "Market Value": "106436.32",
       "Shares Held": "2084",
       "Asset Category": "Equity"
     },
@@ -919,17 +775,179 @@
       "Ticker": "1209 HK",
       "Identifier": "BMXWXT6",
       "Weight": "0.04",
-      "Market Value": "92105.66",
+      "Market Value": "91264.9",
       "Shares Held": "18886",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Chocoladefabriken Lindt & Spruengli AG",
-      "Ticker": "LISP SW",
-      "Identifier": "5962280",
+      "Name": "Associated British Foods PLC",
+      "Ticker": "ASBFY",
+      "Identifier": "045519402",
       "Weight": "0.04",
-      "Market Value": "96102.98",
-      "Shares Held": "10",
+      "Market Value": "102758.72",
+      "Shares Held": "4052",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "TFI INTERNATIONAL INC",
+      "Ticker": "TFII CN",
+      "Identifier": "BDRXBF4",
+      "Weight": "0.04",
+      "Market Value": "97645.46",
+      "Shares Held": "1017",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Bangkok Dusit Medical Services PCL",
+      "Ticker": "BDMS TB",
+      "Identifier": "BLZGSL6",
+      "Weight": "0.04",
+      "Market Value": "88073.3",
+      "Shares Held": "144610",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Air Arabia PJSC",
+      "Ticker": "AIRARABI UH",
+      "Identifier": "B23DL40",
+      "Weight": "0.04",
+      "Market Value": "97527.26",
+      "Shares Held": "67716",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "WinWay Technology Co Ltd",
+      "Ticker": "6515 TT",
+      "Identifier": "BV1VXB0",
+      "Weight": "0.04",
+      "Market Value": "98186.23",
+      "Shares Held": "831",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Sanrio Co Ltd",
+      "Ticker": "8136 JP",
+      "Identifier": "6776349",
+      "Weight": "0.04",
+      "Market Value": "87708.95",
+      "Shares Held": "13784",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Pro Medicus Ltd",
+      "Ticker": "PME AU",
+      "Identifier": "6292782",
+      "Weight": "0.04",
+      "Market Value": "98303.51",
+      "Shares Held": "693",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Sichuan Kelun-Biotech Biopharmaceutical Co Ltd",
+      "Ticker": "6990 HK",
+      "Identifier": "BPXZ192",
+      "Weight": "0.04",
+      "Market Value": "102162.2",
+      "Shares Held": "1840",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Chocoladefabriken Lindt & Spruengli AG",
+      "Ticker": "LISN SW",
+      "Identifier": "5962309",
+      "Weight": "0.04",
+      "Market Value": "100511.37",
+      "Shares Held": "1",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "AddTech AB",
+      "Ticker": "ADDTB SS",
+      "Identifier": "BLN8T44",
+      "Weight": "0.04",
+      "Market Value": "102031.53",
+      "Shares Held": "3117",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Jiangsu Hengrui Pharmaceuticals Co Ltd",
+      "Ticker": "600276 C1",
+      "Identifier": "BP3R369",
+      "Weight": "0.04",
+      "Market Value": "102202.72",
+      "Shares Held": "14259",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Kawasaki Kisen Kaisha Ltd",
+      "Ticker": "9107 JP",
+      "Identifier": "6484686",
+      "Weight": "0.04",
+      "Market Value": "97239.9",
+      "Shares Held": "4787",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Abu Dhabi National Oil Co for Distribution PJSC",
+      "Ticker": "ADNOCDIS UH",
+      "Identifier": "BYVGM64",
+      "Weight": "0.04",
+      "Market Value": "89690.65",
+      "Shares Held": "85125",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Indutrade AB",
+      "Ticker": "INDT SS",
+      "Identifier": "B0LDBX7",
+      "Weight": "0.04",
+      "Market Value": "88956.66",
+      "Shares Held": "3352",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Lifco AB",
+      "Ticker": "LIFCOB SS",
+      "Identifier": "BL6K7K9",
+      "Weight": "0.04",
+      "Market Value": "85287.29",
+      "Shares Held": "3004",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "UBTech Robotics Corp Ltd",
+      "Ticker": "9880 HK",
+      "Identifier": "BR4VSK3",
+      "Weight": "0.03",
+      "Market Value": "71322.34",
+      "Shares Held": "9560",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Amman Mineral Internasional PT",
+      "Ticker": "AMMN IJ",
+      "Identifier": "BRK2Z98",
+      "Weight": "0.03",
+      "Market Value": "82590.04",
+      "Shares Held": "418752",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Kingboard Laminates Holdings Ltd",
+      "Ticker": "1888 HK",
+      "Identifier": "B1HHFV6",
+      "Weight": "0.03",
+      "Market Value": "81362.08",
+      "Shares Held": "27056",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Advanced Micro-Fabrication Equipment Inc China",
+      "Ticker": "688012 C1",
+      "Identifier": "BK71F66",
+      "Weight": "0.03",
+      "Market Value": "80378.39",
+      "Shares Held": "1908",
       "Asset Category": "Equity"
     },
     {
@@ -937,7 +955,7 @@
       "Ticker": "329180 KS",
       "Identifier": "BMDHSH4",
       "Weight": "0.03",
-      "Market Value": "76929.04",
+      "Market Value": "71505.65",
       "Shares Held": "373",
       "Asset Category": "Equity"
     },
@@ -946,89 +964,8 @@
       "Ticker": "603993 C1",
       "Identifier": "BP3R574",
       "Weight": "0.03",
-      "Market Value": "77042.51",
+      "Market Value": "74194.56",
       "Shares Held": "40400",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Advanced Micro-Fabrication Equipment Inc China",
-      "Ticker": "688012 C1",
-      "Identifier": "BK71F66",
-      "Weight": "0.03",
-      "Market Value": "79076.7",
-      "Shares Held": "1908",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Petronas Chemicals Group Bhd",
-      "Ticker": "PCHEM MK",
-      "Identifier": "B5KQGT3",
-      "Weight": "0.03",
-      "Market Value": "76724.75",
-      "Shares Held": "85277",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lifco AB",
-      "Ticker": "LIFCOB SS",
-      "Identifier": "BL6K7K9",
-      "Weight": "0.03",
-      "Market Value": "83790.99",
-      "Shares Held": "3004",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "WuXi XDC Cayman Inc",
-      "Ticker": "2268 HK",
-      "Identifier": "BQHNQ38",
-      "Weight": "0.03",
-      "Market Value": "79503.98",
-      "Shares Held": "10475",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Kimberly-Clark de Mexico SAB de CV",
-      "Ticker": "KIMBERA MM",
-      "Identifier": "2491914",
-      "Weight": "0.03",
-      "Market Value": "77634.07",
-      "Shares Held": "39991",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Amman Mineral Internasional PT",
-      "Ticker": "AMMN IJ",
-      "Identifier": "BRK2Z98",
-      "Weight": "0.03",
-      "Market Value": "85069.66",
-      "Shares Held": "418752",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Mitsui Kinzoku Co Ltd",
-      "Ticker": "5706 JP",
-      "Identifier": "6597346",
-      "Weight": "0.03",
-      "Market Value": "62580.32",
-      "Shares Held": "7060",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "CAR Group Ltd",
-      "Ticker": "CAR AU",
-      "Identifier": "BW0BGZ3",
-      "Weight": "0.03",
-      "Market Value": "81269.61",
-      "Shares Held": "4748",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "UBTech Robotics Corp Ltd",
-      "Ticker": "9880 HK",
-      "Identifier": "BR4VSK3",
-      "Weight": "0.03",
-      "Market Value": "76892.04",
-      "Shares Held": "9560",
       "Asset Category": "Equity"
     },
     {
@@ -1036,7 +973,7 @@
       "Ticker": "268 HK",
       "Identifier": "6327587",
       "Weight": "0.03",
-      "Market Value": "83550.43",
+      "Market Value": "81383.76",
       "Shares Held": "86280",
       "Asset Category": "Equity"
     },
@@ -1045,71 +982,62 @@
       "Ticker": "AG CN",
       "Identifier": "2833583",
       "Weight": "0.03",
-      "Market Value": "76415.81",
+      "Market Value": "76615.47",
       "Shares Held": "6065",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Chandra Asri Pacific Tbk PT",
-      "Ticker": "TPIA IJ",
-      "Identifier": "B39NJF8",
-      "Weight": "0.02",
-      "Market Value": "59154.84",
-      "Shares Held": "764239",
+      "Name": "Eoptolink Technology Inc Ltd",
+      "Ticker": "300502 C2",
+      "Identifier": "BD761B9",
+      "Weight": "0.03",
+      "Market Value": "79539.15",
+      "Shares Held": "2700",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Shengyi Technology Co Ltd",
-      "Ticker": "600183 C1",
-      "Identifier": "BP3RC39",
-      "Weight": "0.02",
-      "Market Value": "57585.18",
-      "Shares Held": "5000",
+      "Name": "Petronas Chemicals Group Bhd",
+      "Ticker": "PCHEM MK",
+      "Identifier": "B5KQGT3",
+      "Weight": "0.03",
+      "Market Value": "74331",
+      "Shares Held": "85277",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Suzhou Dongshan Precision Manufacturing Co Ltd",
-      "Ticker": "002384 C2",
-      "Identifier": "BD5CF28",
-      "Weight": "0.02",
-      "Market Value": "49496.67",
-      "Shares Held": "3700",
+      "Name": "Alteogen Inc",
+      "Ticker": "196170 KS",
+      "Identifier": "BSTJWN0",
+      "Weight": "0.03",
+      "Market Value": "83449.16",
+      "Shares Held": "603",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Astor Transformator Enerji Turizm Insaat Ve Petrol Sanayi Ticaret AS",
-      "Ticker": "ASTOR TI",
-      "Identifier": "BMHB9P7",
-      "Weight": "0.02",
-      "Market Value": "39838.45",
-      "Shares Held": "12702",
+      "Name": "WuXi XDC Cayman Inc",
+      "Ticker": "2268 HK",
+      "Identifier": "BQHNQ38",
+      "Weight": "0.03",
+      "Market Value": "78148.69",
+      "Shares Held": "10475",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Bumi Resources Minerals Tbk PT",
-      "Ticker": "BRMS IJ",
-      "Identifier": "B3R5893",
-      "Weight": "0.02",
-      "Market Value": "43835.19",
-      "Shares Held": "2521893",
+      "Name": "Kimberly-Clark de Mexico SAB de CV",
+      "Ticker": "KIMBERA MM",
+      "Identifier": "2491914",
+      "Weight": "0.03",
+      "Market Value": "77153.25",
+      "Shares Held": "39991",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Zhongji Innolight Co Ltd",
-      "Ticker": "3308 HK",
-      "Identifier": "BTNPL23",
-      "Weight": "0.02",
-      "Market Value": "55719.03",
-      "Shares Held": "763",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Suzhou TFC Optical Communication Co Ltd",
-      "Ticker": "300394 C2",
-      "Identifier": "BL5P4J3",
-      "Weight": "0.02",
-      "Market Value": "49967.12",
-      "Shares Held": "2100",
+      "Name": "CAR Group Ltd",
+      "Ticker": "CAR AU",
+      "Identifier": "BW0BGZ3",
+      "Weight": "0.03",
+      "Market Value": "80268.17",
+      "Shares Held": "4748",
       "Asset Category": "Equity"
     },
     {
@@ -1117,8 +1045,80 @@
       "Ticker": "603986 C1",
       "Identifier": "BHWLWF8",
       "Weight": "0.02",
-      "Market Value": "47028.54",
+      "Market Value": "45193.92",
       "Shares Held": "1300",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Chandra Asri Pacific Tbk PT",
+      "Ticker": "TPIA IJ",
+      "Identifier": "B39NJF8",
+      "Weight": "0.02",
+      "Market Value": "58132.82",
+      "Shares Held": "764239",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Suzhou TFC Optical Communication Co Ltd",
+      "Ticker": "300394 C2",
+      "Identifier": "BL5P4J3",
+      "Weight": "0.02",
+      "Market Value": "44138.94",
+      "Shares Held": "2100",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Shengyi Technology Co Ltd",
+      "Ticker": "600183 C1",
+      "Identifier": "BP3RC39",
+      "Weight": "0.02",
+      "Market Value": "52778.74",
+      "Shares Held": "5000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Zhongji Innolight Co Ltd",
+      "Ticker": "3308 HK",
+      "Identifier": "BTNPL23",
+      "Weight": "0.02",
+      "Market Value": "51226.35",
+      "Shares Held": "763",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Mitsui Kinzoku Co Ltd",
+      "Ticker": "5706 JP",
+      "Identifier": "6597346",
+      "Weight": "0.02",
+      "Market Value": "56401.72",
+      "Shares Held": "7060",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Astor Transformator Enerji Turizm Insaat Ve Petrol Sanayi Ticaret AS",
+      "Ticker": "ASTOR TI",
+      "Identifier": "BMHB9P7",
+      "Weight": "0.02",
+      "Market Value": "40325.98",
+      "Shares Held": "12702",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Suzhou Dongshan Precision Manufacturing Co Ltd",
+      "Ticker": "002384 C2",
+      "Identifier": "BD5CF28",
+      "Weight": "0.02",
+      "Market Value": "44697.54",
+      "Shares Held": "3700",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Bumi Resources Minerals Tbk PT",
+      "Ticker": "BRMS IJ",
+      "Identifier": "B3R5893",
+      "Weight": "0.02",
+      "Market Value": "42202.83",
+      "Shares Held": "2521893",
       "Asset Category": "Equity"
     },
     {
@@ -1126,8 +1126,26 @@
       "Ticker": "JPY",
       "Identifier": "CASHJPY",
       "Weight": "0.01",
-      "Market Value": "20866.08",
-      "Shares Held": "3353283",
+      "Market Value": "17426.27",
+      "Shares Held": "2797527",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "NEW TAIWAN DOLLAR",
+      "Ticker": "TWD",
+      "Identifier": "CASHTWD",
+      "Weight": "0",
+      "Market Value": "417.04",
+      "Shares Held": "13783",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "BRAZILIAN REAL",
+      "Ticker": "BRL",
+      "Identifier": "CASHBRL",
+      "Weight": "0",
+      "Market Value": "125",
+      "Shares Held": "711",
       "Asset Category": "Equity"
     },
     {
@@ -1135,26 +1153,17 @@
       "Ticker": "AUD",
       "Identifier": "CASHAUD",
       "Weight": "0",
-      "Market Value": "-81.05",
+      "Market Value": "-80.7",
       "Shares Held": "-122",
       "Asset Category": "Equity"
     },
     {
-      "Name": "MEXICAN PESO",
-      "Ticker": "MXN",
-      "Identifier": "CASHMXN",
+      "Name": "CHINESE YUAN",
+      "Ticker": "CNY",
+      "Identifier": "CASHCNY",
       "Weight": "0",
-      "Market Value": "994.18",
-      "Shares Held": "19558",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SWISS FRANC",
-      "Ticker": "CHF",
-      "Identifier": "CASHCHF",
-      "Weight": "0",
-      "Market Value": "-422.11",
-      "Shares Held": "-359",
+      "Market Value": "49.71",
+      "Shares Held": "332",
       "Asset Category": "Equity"
     },
     {
@@ -1171,26 +1180,35 @@
       "Ticker": "GBP",
       "Identifier": "CASHGBP",
       "Weight": "0",
-      "Market Value": "2402.68",
+      "Market Value": "2406.74",
       "Shares Held": "1851",
       "Asset Category": "Equity"
     },
     {
-      "Name": "CHINESE YUAN",
-      "Ticker": "CNY",
-      "Identifier": "CASHCNY",
+      "Name": "THAI BAHT",
+      "Ticker": "THB",
+      "Identifier": "CASHTHB",
       "Weight": "0",
-      "Market Value": "-6700.61",
-      "Shares Held": "-44624",
+      "Market Value": "57.4",
+      "Shares Held": "1956",
       "Asset Category": "Equity"
     },
     {
-      "Name": "MALAYSIAN RINGGIT",
-      "Ticker": "MYR",
-      "Identifier": "CASHMYR",
+      "Name": "SWISS FRANC",
+      "Ticker": "CHF",
+      "Identifier": "CASHCHF",
       "Weight": "0",
-      "Market Value": "-11070.13",
-      "Shares Held": "-46140",
+      "Market Value": "-422.11",
+      "Shares Held": "-359",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Accton Technology Corp",
+      "Ticker": "2697649D TT",
+      "Identifier": "BBG026W1SV52",
+      "Weight": "0",
+      "Market Value": "29.47",
+      "Shares Held": "209",
       "Asset Category": "Equity"
     },
     {
@@ -1198,35 +1216,8 @@
       "Ticker": "EUR",
       "Identifier": "CASHEUR",
       "Weight": "0",
-      "Market Value": "-990.66",
+      "Market Value": "-992.26",
       "Shares Held": "-915",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "INDONESIAN RUPIAH",
-      "Ticker": "IDR",
-      "Identifier": "CASHIDR",
-      "Weight": "0",
-      "Market Value": "-2186.87",
-      "Shares Held": "-40260207",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "BRAZILIAN REAL",
-      "Ticker": "BRL",
-      "Identifier": "CASHBRL",
-      "Weight": "0",
-      "Market Value": "-5587.64",
-      "Shares Held": "-31325",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "THAI BAHT",
-      "Ticker": "THB",
-      "Identifier": "CASHTHB",
-      "Weight": "-0.01",
-      "Market Value": "-18761.94",
-      "Shares Held": "-635420",
       "Asset Category": "Equity"
     },
     {
@@ -1234,28 +1225,10 @@
       "Ticker": "CAD",
       "Identifier": "CASHCAD",
       "Weight": "-0.01",
-      "Market Value": "-35987.05",
+      "Market Value": "-36121.28",
       "Shares Held": "-51327",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SOUTH KOREA WON",
-      "Ticker": "KRW",
-      "Identifier": "CASHKRW",
-      "Weight": "-0.09",
-      "Market Value": "-213969.26",
-      "Shares Held": "-282706883",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "NEW TAIWAN DOLLAR",
-      "Ticker": "TWD",
-      "Identifier": "CASHTWD",
-      "Weight": "-0.1",
-      "Market Value": "-248741.57",
-      "Shares Held": "-8197776",
       "Asset Category": "Equity"
     }
   ],
-  "asOfDate": "2026-12-04"
+  "asOfDate": "2026-12-07"
 }
