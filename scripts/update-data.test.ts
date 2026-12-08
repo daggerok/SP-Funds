@@ -949,8 +949,13 @@ describe('pipeline', () => {
     expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 5 }, ['SPRE', 'SPSK', 'SPTE', 'SPUS', 'SPWO']]);
     expect(ranges.ranges.SPUS).toEqual({ asOf: '2026-09-27', close: 59.29, since: '2026-08-29', low: [59.22, null, null, null, null, null, null, null, null], high: [59.29, null, null, null, null, null, null, null, null] });
 
+    const candles = JSON.parse(await readFile(new URL('candles.json', apiRoot), 'utf8'));
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 5 }, ['SPRE', 'SPSK', 'SPTE', 'SPUS', 'SPWO']]);
+    // the 30 mocked bars of SPUS, one a calendar day from 2026-08-29 (59) to 2026-09-27 (a Sunday, 59.29): D = the last three bars, W starts on Mondays, M, Q, Y on first days, years and quarters before the first bar are null, ath = the highest close before August (none) and before September
+    expect(candles.candles.SPUS).toEqual({ asOf: '2026-09-27', close: 59.29, since: '2026-08-29', D: [['2026-09-25', 59.27, 59.27, 59.27], ['2026-09-26', 59.28, 59.28, 59.28], ['2026-09-27', 59.29, 59.29, 59.29]], W: [['2026-09-07', 59.09, 59.15, 59.15], ['2026-09-14', 59.16, 59.22, 59.22], ['2026-09-21', 59.23, 59.29, 59.29]], M: [null, ['2026-08-01', 59, 59.02, 59.02], ['2026-09-01', 59.03, 59.29, 59.29]], Q: [null, null, ['2026-07-01', 59, 59.29, 59.29]], Y: [null, null, ['2026-01-01', 59, 59.29, 59.29]], ath: [null, [59.02, '2026-08-31']] });
+
     const tree = await listFiles(apiRoot);
-    expect(tree.length).toBe(2 + 5 * 3); // index.json, ranges.json + meta, one holdings and one history page per fund
+    expect(tree.length).toBe(3 + 5 * 3); // index.json, ranges.json, candles.json + meta, one holdings and one history page per fund
     const before = new Map<string, string>();
     for (const file of tree) before.set(file, await readFile(new URL(file, apiRoot), 'utf8'));
     seen.length = 0;
@@ -1243,8 +1248,8 @@ describe('pipeline 4', () => {
     const apiRoot = await tempApiRoot();
     await runUpdater(offlineConfig({ TICKERS: 'SPUS' }), { apiRoot, fetcher: sampleFetcher().fetcher, now: NOW });
     const first = await snapshot(apiRoot);
-    // ranges.json is compared apart: the mocked fund is 30 days old, so a shorter answer starts inside the 31-day truncation margin of the block and moves its entry (a gap of 100 days is beyond it and keeps the entry)
-    const withoutRanges = (files: Record<string, string>): Record<string, string> => Object.fromEntries(Object.entries(files).filter(([file]) => file !== 'ranges.json'));
+    // ranges.json and candles.json are compared apart: the mocked fund is 30 days old, so a shorter answer starts inside the 31-day truncation margin of the block and moves its entry (a gap of 100 days is beyond it and keeps the entry)
+    const withoutRanges = (files: Record<string, string>): Record<string, string> => Object.fromEntries(Object.entries(files).filter(([file]) => file !== 'ranges.json' && file !== 'candles.json'));
     const windowed = offlineConfig({ TICKERS: 'SPUS', HISTORY_RANGE: '1y' });
     const second = await runUpdater(windowed, { apiRoot, fetcher: sampleFetcher({ 'yahoo-SPUS': yahooWindow('SPUS', 5) }).fetcher, now: day(0.5) });
     expect(second.written).toBe(0);
