@@ -8,20 +8,20 @@
   "terValue": 0.55,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$29.06",
-  "navValue": 29.06,
-  "aum": "$241.93M",
-  "aumValue": 241930000,
-  "asOfDate": "2026-12-04",
+  "nav": "$28.54",
+  "navValue": 28.54,
+  "aum": "$237.61M",
+  "aumValue": 237610000,
+  "asOfDate": "2026-12-07",
   "inceptionDate": "2023-12-19",
   "exchange": "NYSE Arca",
-  "closePrice": "$29.29",
-  "closePriceValue": 29.29,
-  "closePriceAsOfDate": "2026-12-04",
-  "premiumDiscount": "0.79%",
-  "premiumDiscountValue": 0.79,
+  "closePrice": "$28.59",
+  "closePriceValue": 28.59,
+  "closePriceAsOfDate": "2026-12-07",
+  "premiumDiscount": "0.17%",
+  "premiumDiscountValue": 0.17,
   "sharesOutstanding": 8325000,
-  "midpoint": 241924500,
+  "midpoint": 237595500,
   "cusip": "84612A200",
   "isin": null,
   "distributions": {
@@ -278,8 +278,8 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": 14.8,
-    "dividendYield": 1.05,
-    "dividendYieldText": "1.05%",
+    "dividendYield": 1.07,
+    "dividendYieldText": "1.07%",
     "dividendYieldBasis": "indicated",
     "secYield": 0.92,
     "secYieldText": "0.92%",
@@ -293,7 +293,7 @@
     ],
     "pageSize": 250,
     "totalRows": 385,
-    "asOfDate": "2026-12-07"
+    "asOfDate": "2026-12-08"
   },
   "history": {
     "pages": [
@@ -303,7 +303,7 @@
     "totalRows": 743,
     "asOfDate": "2026-12-07"
   },
-  "generatedAt": "2026-12-07T19:57:37Z",
+  "generatedAt": "2026-12-08T14:31:24Z",
   "netTerValue": 0.55,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -324,11 +324,11 @@
     "benchmark": "S&P DM Ex-U.S. & EM 50/50 Shariah Index"
   },
   "yields": {
-    "dividendYield": 1.05,
-    "dividendYieldText": "1.05%",
+    "dividendYield": 1.07,
+    "dividendYieldText": "1.07%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "derived: latest official distribution x inferred payments per year / official NAV",
-    "distributionRate": 1.05,
+    "distributionRate": 1.07,
     "secYield": 0.92,
     "secYieldText": "0.92%",
     "secYieldKind": "official SP Funds 30-day SEC yield (fund page Fund Details)"
