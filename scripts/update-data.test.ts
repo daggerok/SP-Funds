@@ -1264,7 +1264,7 @@ describe('pipeline 4', () => {
     gap.chart.result[0].timestamp = gap.chart.result[0].timestamp.map((epoch: number) => epoch + 100 * 86_400);
     const before = await snapshot(apiRoot);
     const kept = await runUpdater(windowed, { apiRoot, fetcher: sampleFetcher({ 'yahoo-SPUS': JSON.stringify(gap) }).fetcher, now: day(2) });
-    expect(kept.degraded).toEqual(['SPUS']);
+    expect(kept.degraded).toEqual([]); // the history stays as published, the fund is no longer failed (joinWindowedChart)
     expect(await snapshot(apiRoot)).toEqual(before);
     // a truncated `max` answer (Yahoo served 2 bars for some funds on 2026-10-29) never shrinks the history either:
     // one that joins the published days keeps them all, one that does not join keeps the fund as published
@@ -1272,7 +1272,7 @@ describe('pipeline 4', () => {
     await runUpdater(full, { apiRoot, fetcher: sampleFetcher({ 'yahoo-SPUS': yahooWindow('SPUS', 2, 0.98) }).fetcher, now: day(3) });
     expect(withoutRanges(await snapshot(apiRoot))).toEqual(withoutRanges(before));
     const lone = await runUpdater(full, { apiRoot, fetcher: sampleFetcher({ 'yahoo-SPUS': JSON.stringify(gap) }).fetcher, now: day(4) });
-    expect(lone.degraded).toEqual(['SPUS']);
+    expect(lone.degraded).toEqual([]);
     expect(withoutRanges(await snapshot(apiRoot))).toEqual(withoutRanges(before));
   });
 
@@ -1397,6 +1397,44 @@ describe('pipeline 5', () => {
     expect((index['source'] as JsonRecord)['trustCik']).toBe('0001742912');
     expect((index['source'] as JsonRecord)['nportTrustCik']).toContain('0001989916');
     expect(catalogIndexEntry({ entry: { ticker: 'SPUS' } } as unknown as FundOutcome)).toEqual({ ticker: 'SPUS' });
+  });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const apiRoot = await tempApiRoot();
+    const config = offlineConfig({ TICKERS: 'SPUS' });
+    await runUpdater(config, { apiRoot, fetcher: sampleFetcher().fetcher, now: NOW });
+    const historyOf = async (): Promise<string> => readFile(new URL('funds/SPUS/history/001.json', apiRoot), 'utf8');
+    const metaOf = async (): Promise<string> => readFile(new URL('funds/SPUS/meta.json', apiRoot), 'utf8');
+    const published = await historyOf();
+    const meta = await metaOf();
+    // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice
+    const lastTs = 1_788_000_000 + 29 * 86_400;
+    const lone = JSON.parse(yahooJson('SPUS'));
+    const result = lone.chart.result[0];
+    result.timestamp = [lastTs + 13 * 86_400];
+    result.events = { dividends: {} };
+    result.indicators.quote[0].close = [60];
+    result.indicators.quote[0].volume = [1000];
+    result.indicators.adjclose[0].adjclose = [60];
+    const page = fundPageHtml('SPUS').split(SAMPLES['SPUS'].nav).join('$60.11'); // the issuer NAV changes
+    const { fetcher, seen } = sampleFetcher({ 'yahoo-SPUS': JSON.stringify(lone), spus: page });
+    const warned: string[] = [];
+    const warn = spyOn(console, 'warn').mockImplementation((...args: unknown[]) => { warned.push(args.join(' ')); });
+    try {
+      const run = await runUpdater(config, { apiRoot, fetcher, now: day(1) });
+      expect(run.failures).toEqual([]);
+      expect(run.degraded).toEqual([]);
+    } finally {
+      warn.mockRestore();
+    }
+    expect(await historyOf()).toBe(published);
+    expect(await metaOf()).not.toBe(meta);
+    const lastDay = new Date(lastTs * 1000).toISOString().slice(0, 10);
+    const from = Date.parse(`${lastDay}T00:00:00Z`) / 1000 - 10 * 86_400; // last published day minus 10 days
+    expect(seen.some((url) => /query1\.finance\.yahoo\.com\/v8\/finance\/chart\/SPUS/.test(url) && url.includes(`period1=${from}&`))).toBe(true);
+    const lines = warned.filter((line) => line.startsWith('[ chart    ] SPUS:'));
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toContain('kept the published history');
   });
 });
 
