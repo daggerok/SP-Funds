@@ -44,7 +44,7 @@ bun test
 
 Run `./scripts/update-data.ts -h` (or `--help`) to print every configuration variable with its default and usage examples.
 
-Defaults live in `scripts/update-data.config.json` (every control as a string). Precedence: file defaults < advanced JSON < nonblank individual inputs < protected Actions variable/environment. An explicitly set environment variable always wins, even when empty, and invalid values fail with a clear message instead of falling back silently. The **Update SP Funds ETF data** GitHub Actions workflow runs on Sundays at 00:00 UTC and on demand, and resolves controls with the same `resolveControls` function as the CLI: individual `workflow_dispatch` inputs are blank by default and inherit the file, and the `advanced` input accepts a JSON object with any control (for example `{"EDGAR_FALLBACK":"false","VERBOSE":"true"}`; GitHub allows at most 25 inputs). The updater only writes below `api/spfunds`. All supplied filters use **AND** logic, and pacing stays polite at 1 second per lane with 2 lanes because sp-funds.com is not WAF-protected.
+Defaults live in `scripts/update-data.config.json` (every control as a string). Precedence: file defaults < advanced JSON < nonblank individual inputs < environment variable (`SEC_UA`: the repository secret in the workflow). An explicitly set environment variable always wins, even when empty, and invalid values fail with a clear message instead of falling back silently. The **Update SP Funds ETF data** GitHub Actions workflow runs on Sundays at 00:00 UTC and on demand, and resolves controls with the same `resolveControls` function as the CLI: individual `workflow_dispatch` inputs are blank by default and inherit the file, and the `advanced` input accepts a JSON object with any control (for example `{"EDGAR_FALLBACK":"false","VERBOSE":"true"}`; GitHub allows at most 25 inputs). The updater only writes below `api/spfunds`. All supplied filters use **AND** logic, and pacing stays polite at 1 second per lane with 2 lanes because sp-funds.com is not WAF-protected.
 
 ### Data sources
 
@@ -146,7 +146,7 @@ Defaults below are from `scripts/update-data.config.json`; blank Actions inputs 
 | `TOTAL_RETURN_3Y` | `:` | 3Y cumulative total return percent min:max |
 | `TOTAL_RETURN_5Y` | `:` | 5Y cumulative total return percent min:max |
 | `TOTAL_RETURN_10Y` | `:` | 10Y cumulative total return percent min:max |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | SEC EDGAR User-Agent contact; redacted in logs. The repository Actions variable `SEC_UA` overrides it in the workflow |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `SKIP_SPFUNDS` | `false` | Skip the official sp-funds.com fund pages (keeps published facts); alias `SKIP_SP_FUNDS` |
 | `SKIP_YAHOO` | `false` | Skip Yahoo Finance (keeps published history/dividends) |
 | `EDGAR_FALLBACK` | `true` | Use SEC EDGAR N-PORT-P when the issuer's daily holdings file is unavailable |
