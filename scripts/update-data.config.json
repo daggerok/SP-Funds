@@ -21,7 +21,7 @@
   "TOTAL_RETURN_3Y": ":",
   "TOTAL_RETURN_5Y": ":",
   "TOTAL_RETURN_10Y": ":",
-  "SEC_UA": "daggerok ETF feed daggerok@gmail.com",
+  "SEC_UA": "",
   "SKIP_SPFUNDS": "false",
   "SKIP_YAHOO": "false",
   "EDGAR_FALLBACK": "true",

@@ -389,7 +389,7 @@ describe('controls', () => {
   test('the checked-in JSON holds exactly the canonical controls with the provider defaults', () => {
     expect(Object.keys(file).sort()).toEqual([...CONTROL_NAMES].sort());
     expect(Object.values(file).every((value) => typeof value === 'string')).toBe(true);
-    expect(file['SEC_UA']).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(file['SEC_UA']).toBe('');
     expect(SEC_UA_DEFAULT).toBe(file['SEC_UA']);
     const config = readConfig(resolveControls(file));
     expect(config.tickers).toEqual([]);
@@ -535,7 +535,7 @@ describe('controls 2', () => {
       const text = log.mock.calls.map((call) => String(call[0])).join('\n');
       expect(text).toContain('SEC_UA=<redacted>');
       expect(text).not.toContain('secret contact');
-      expect(text).not.toContain('daggerok@gmail.com');
+      expect(text).not.toContain('test@invalid.test');
     } finally {
       log.mockRestore();
     }
@@ -1523,7 +1523,7 @@ describe('network', () => {
 
   test('SEC and Yahoo headers declare the right identity', () => {
     expect(secHeaders(readConfig({ SEC_UA: 'My Fund Feed me@mail.test' }))['User-Agent']).toBe('My Fund Feed me@mail.test');
-    expect(secHeaders(readConfig({}))['User-Agent']).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(secHeaders(readConfig({}))['User-Agent']).toBe('');
     expect(yahooHeaders()['User-Agent']).toContain('Mozilla');
   });
 });
