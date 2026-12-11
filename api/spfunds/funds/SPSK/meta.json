@@ -12,12 +12,12 @@
   "navValue": 17.42,
   "aum": "$491.66M",
   "aumValue": 491660000,
-  "asOfDate": "2026-12-09",
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2019-12-27",
   "exchange": "NYSE",
   "closePrice": "$17.42",
   "closePriceValue": 17.42,
-  "closePriceAsOfDate": "2026-12-09",
+  "closePriceAsOfDate": "2026-12-10",
   "premiumDiscount": "0.00%",
   "premiumDiscountValue": 0,
   "sharesOutstanding": 28225000,
@@ -442,7 +442,7 @@
     ],
     "pageSize": 250,
     "totalRows": 177,
-    "asOfDate": "2026-12-10"
+    "asOfDate": "2026-12-11"
   },
   "history": {
     "pages": [
@@ -453,7 +453,7 @@
     "totalRows": 1746,
     "asOfDate": "2026-12-10"
   },
-  "generatedAt": "2026-12-10T14:35:56Z",
+  "generatedAt": "2026-12-11T09:14:58Z",
   "netTerValue": 0.5,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
