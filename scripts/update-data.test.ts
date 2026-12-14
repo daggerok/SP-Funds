@@ -1210,7 +1210,7 @@ describe('pipeline 3', () => {
     const stale = await updateFund(fundFor('SPUS'), offlineConfig(), apiRoot, quietTransport(noCsv), edgar(), day(1));
     expect([stale.providers.edgar, stale.failedSources]).toEqual([false, ['holdings']]);
     expect(await snapshot(apiRoot)).toEqual(before);
-    expect(notes).toContain('[ nport    ] SPUS: N-PORT 2026-07-31 is not newer than the published holdings (2026-10-01)');
+    expect(notes).toContain('[ nport     ] SPUS: N-PORT 2026-07-31 is not newer than the published holdings (2026-10-01)');
     // nothing published: the report of the fund own series rebuilds the holdings
     const fresh = await tempApiRoot();
     const rebuilt = await updateFund(fundFor('SPUS'), offlineConfig(), fresh, quietTransport(noCsv), edgar(), day(1));
@@ -1224,7 +1224,7 @@ describe('pipeline 3', () => {
     notes.length = 0;
     const other = await updateFund(fundFor('SPRE'), offlineConfig(), await tempApiRoot(), quietTransport(noCsv), edgar(), day(1));
     expect(other.providers.edgar).toBe(false);
-    expect(notes).toContain('[ nport    ] SPRE: no N-PORT-P filing of its own: 0002000324-26-004454 names series S000070027, not S000070034');
+    expect(notes).toContain('[ nport     ] SPRE: no N-PORT-P filing of its own: 0002000324-26-004454 names series S000070027, not S000070034');
   });
 
   test('a row without a published meta.json has dataFile null; a soft deadline leaves unprocessed funds as such rows', async () => {
@@ -1432,7 +1432,7 @@ describe('pipeline 5', () => {
     const lastDay = new Date(lastTs * 1000).toISOString().slice(0, 10);
     const from = Date.parse(`${lastDay}T00:00:00Z`) / 1000 - 10 * 86_400; // last published day minus 10 days
     expect(seen.some((url) => /query1\.finance\.yahoo\.com\/v8\/finance\/chart\/SPUS/.test(url) && url.includes(`period1=${from}&`))).toBe(true);
-    const lines = warned.filter((line) => line.startsWith('[ chart    ] SPUS:'));
+    const lines = warned.filter((line) => line.startsWith('[ chart     ] SPUS:'));
     expect(lines).toHaveLength(1);
     expect(lines[0]).toContain('kept the published history');
   });
@@ -1619,7 +1619,7 @@ describe('network 2', () => {
     expect(calls.filter((url) => url.includes('company_tickers_mf')).length).toBe(1);
     expect(await fallback('SPRE', null, { asOf: null, rows: 0 })).toBeNull(); // another series' filing is rejected, rows are never mixed
     expect(calls.filter((url) => url.includes('company_tickers_mf')).length).toBe(1); // one SEC table load per run
-    expect(notes).toEqual(['[ nport    ] SPRE: no N-PORT-P filing of its own: 0002000324-26-004454 names series S000070027, not S000070034']);
+    expect(notes).toEqual(['[ nport     ] SPRE: no N-PORT-P filing of its own: 0002000324-26-004454 names series S000070027, not S000070034']);
   });
 
   test('the EDGAR fallback refuses a registrant outside the two verified trusts', async () => {
