@@ -24,7 +24,8 @@ import {
   stableStringify, toIsoDate, trustForTicker, installSystemCa, isCertError, updateFund, writeIfChanged, writePages,
   writeCursor, yahooChartUrl, dayFromHistoryRow, emptyMetrics, formatSheetDate, historyRowsFromDays, isoStamp,
   mergeHistoryDays, ADJ_CLOSE_NOISE, entryFromMeta, placeholderEntry, type CatalogFund, type FundOutcome, type JsonRecord,
-  type SheetRow, type Transport, type UpdaterConfig
+  type SheetRow, type Transport, type UpdaterConfig,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 import type { DerivedMetrics } from './update-data';
 
@@ -428,7 +429,9 @@ describe('controls', () => {
     expect(controls['SEC_UA']).toBe('');
     expect(readConfig(controls).secUa).toBe(SEC_UA_DEFAULT); // the code default still identifies the feed
   });
+});
 
+describe('controls 3', () => {
   test('strict validation: bad values, unknown keys, non-scalars and CR/LF/NUL are errors, never fallbacks', () => {
     const invalid: unknown[] = [
       { UNKNOWN: 1 }, { SEC_UA: 'x\nEVIL=yes' }, { SEC_UA: 'x\rfoo' }, { SEC_UA: 'x\0y' }, { CONCURRENCY: 0 }, { MAX_RETRIES: 0 }, { MAX_RETRIES: -1 },
@@ -464,6 +467,7 @@ describe('controls', () => {
     expect(filters.totalReturnRanges['3Y']).toBeUndefined();
     expect(filters.secYieldRange!.min).toBe(0.4);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
