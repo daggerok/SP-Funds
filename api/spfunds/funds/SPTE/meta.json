@@ -12,12 +12,12 @@
   "navValue": 38.94,
   "aum": "$226.85M",
   "aumValue": 226850000,
-  "asOfDate": "2026-12-11",
+  "asOfDate": "2026-12-14",
   "inceptionDate": "2023-11-30",
   "exchange": "NYSE Arca",
   "closePrice": "$39.16",
   "closePriceValue": 39.16,
-  "closePriceAsOfDate": "2026-12-11",
+  "closePriceAsOfDate": "2026-12-14",
   "premiumDiscount": "0.55%",
   "premiumDiscountValue": 0.55,
   "sharesOutstanding": 5825000,
@@ -291,8 +291,8 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 108,
-    "asOfDate": "2026-12-14"
+    "totalRows": 107,
+    "asOfDate": "2026-12-15"
   },
   "history": {
     "pages": [
@@ -302,7 +302,7 @@
     "totalRows": 761,
     "asOfDate": "2026-12-14"
   },
-  "generatedAt": "2026-12-14T22:55:41Z",
+  "generatedAt": "2026-12-15T10:48:15Z",
   "netTerValue": 0.55,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
