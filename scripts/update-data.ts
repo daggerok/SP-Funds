@@ -1746,25 +1746,32 @@ export function outputPercent(value: unknown): unknown {
   return Number.isFinite(number) ? Number(number.toFixed(2)) : outputClean(raw);
 }
 
-export function outputFundLine(index: number, total: number, ticker: string, status: string, data: JsonRecord = {}, reason?: unknown): string {
-  const width = Math.max(2, String(total).length);
-  const metrics = (data['metrics'] ?? {}) as JsonRecord;
-  const yields = (data['yields'] ?? {}) as JsonRecord;
+export function outputFundLine(index: number, total: number, ticker: string, status: string, data: any = {}, reason?: unknown): string {
+  const metrics = data.metrics ?? {};
   // Presentation only. Keep valid zero/false values; omit unavailable fields.
+  // outputMoney returns the string 'null' for an unavailable monetary value.
   const field = (key: string, value: unknown): string =>
     value === null || value === undefined || value === 'null' ? '' : `${key}=${outputClean(value)}`;
+  const sources = [
+    field('official', data.officialHistoryCount),
+    field('yahoo', data.yahooHistoryCount),
+  ].filter(part => part !== '').join(' ');
   const detail = [
-    field('history', outputCount(data['history'] ?? data['historyCount'])),
-    field('holdings', outputCount(data['holdings'] ?? data['holdingsCount'])),
-    field('divs', outputCount(data['distributions'])),
-    field('netAssets', outputMoney(data['netAssets'] ?? data['aum'])),
-    field('div', outputPercent(data['dividendYield'] ?? yields['dividendYield'] ?? metrics['dividendYield'])),
-    field('sec', outputPercent(data['secYield'] ?? yields['secYield'] ?? metrics['secYield'])),
-  ].filter((part) => part !== '').join(' ');
-  return `[ ${`${String(index).padStart(width)}/${total}`.padEnd(9)} ] ${outputClean(ticker).padEnd(6)} ${status.padEnd(9)}${detail ? ` ${detail}` : ''}${reason ? ` reason=${outputClean(reason)}` : ''}`;
+    field('port', data.portId ?? data.portfolioId),
+    field('history', outputCount(data.history ?? data.historyCount)),
+    sources ? `(${sources})` : '',
+    field('holdings', outputCount(data.holdings ?? data.holdingsCount)),
+    field('divs', outputCount(data.worksheets?.Distributions ?? data.distributions)),
+    field('netAssets', outputMoney(data.netAssets ?? data.aum)),
+    field('total', outputMoney(data.totalFundNetAssets ?? data.totalNetAssets)),
+    field('div', outputPercent(data.trailingYield ?? data.yields?.effectiveYield ?? data.yields?.dividendYield ?? data.dividendYield ?? metrics.dividendYield)),
+    field('sec', outputPercent(data.secYield ?? data.yields?.secYield ?? metrics.secYield)),
+    field('wp', data.workplaceRaw),
+  ].filter(part => part !== '').join(' ');
+  // The slash always sits in the same column: n right-aligned to 4, N left-aligned to 4 (Stocks counts up to 7670/7670).
+  return `[ ${String(index).padStart(4)}/${String(total).padEnd(4)} ] ${outputClean(ticker).padEnd(6)} ${status.padEnd(9)}${detail ? ` ${detail}` : ''}${reason ? ` reason=${outputClean(reason)}` : ''}`;
 }
-
-export function outputCreateReporter(total: number) {
+function outputCreateReporter(total: number) {
   let completed = 0;
   const tally = new Map<string, number>();
   return {
