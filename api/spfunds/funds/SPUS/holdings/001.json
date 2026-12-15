@@ -19,7 +19,7 @@
       "Ticker": "AAPL",
       "Identifier": "037833100",
       "Weight": "14.28",
-      "Market Value": "451867657.02",
+      "Market Value": "451867657",
       "Shares Held": "1358306",
       "Asset Category": "Equity"
     },
@@ -28,7 +28,7 @@
       "Ticker": "MSFT",
       "Identifier": "594918104",
       "Weight": "9.35",
-      "Market Value": "295860449.64",
+      "Market Value": "295860449.6",
       "Shares Held": "690956",
       "Asset Category": "Equity"
     },
@@ -46,7 +46,7 @@
       "Ticker": "AVGO",
       "Identifier": "11135F101",
       "Weight": "4.87",
-      "Market Value": "154093229.28",
+      "Market Value": "154093229.3",
       "Shares Held": "442644",
       "Asset Category": "Equity"
     },
@@ -55,7 +55,7 @@
       "Ticker": "GOOGL",
       "Identifier": "02079K305",
       "Weight": "4.6",
-      "Market Value": "145615190.26",
+      "Market Value": "145615190.3",
       "Shares Held": "546214",
       "Asset Category": "Equity"
     },
@@ -64,7 +64,7 @@
       "Ticker": "LLY",
       "Identifier": "532457108",
       "Weight": "3.21",
-      "Market Value": "101573665.05",
+      "Market Value": "101573665.1",
       "Shares Held": "74503",
       "Asset Category": "Equity"
     },
