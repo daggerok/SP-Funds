@@ -450,10 +450,10 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1762,
-    "asOfDate": "2026-12-22"
+    "totalRows": 1761,
+    "asOfDate": "2026-12-21"
   },
-  "generatedAt": "2026-12-22T19:54:38Z",
+  "generatedAt": "2026-12-23T01:29:35Z",
   "netTerValue": 0.45,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
