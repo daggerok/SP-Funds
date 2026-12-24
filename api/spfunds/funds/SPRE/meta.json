@@ -428,8 +428,8 @@
     "cagr5y": -2.02,
     "cagr10y": null,
     "siAnn": 3.01,
-    "dividendYield": 4.26,
-    "dividendYieldText": "4.26%",
+    "dividendYield": 4.2,
+    "dividendYieldText": "4.20%",
     "dividendYieldBasis": "indicated",
     "secYield": 2.55,
     "secYieldText": "2.55%",
@@ -450,10 +450,10 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1502,
-    "asOfDate": "2026-12-22"
+    "totalRows": 1503,
+    "asOfDate": "2026-12-23"
   },
-  "generatedAt": "2026-12-24T01:36:10Z",
+  "generatedAt": "2026-12-24T07:10:56Z",
   "netTerValue": 0.5,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -474,11 +474,11 @@
     "benchmark": "S&P Global All Equity REIT Shariah Capped Index (USD) TR"
   },
   "yields": {
-    "dividendYield": 4.26,
-    "dividendYieldText": "4.26%",
+    "dividendYield": 4.2,
+    "dividendYieldText": "4.20%",
     "dividendYieldBasis": "indicated",
-    "dividendYieldKind": "derived: latest official distribution x inferred payments per year / official NAV",
-    "distributionRate": 4.26,
+    "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
+    "distributionRate": 4.2,
     "secYield": 2.55,
     "secYieldText": "2.55%",
     "secYieldKind": "official SP Funds 30-day SEC yield (fund page Fund Details)"

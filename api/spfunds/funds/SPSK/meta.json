@@ -428,8 +428,8 @@
     "cagr5y": 0.71,
     "cagr10y": null,
     "siAnn": 0.9,
-    "dividendYield": 3.58,
-    "dividendYieldText": "3.58%",
+    "dividendYield": 3.47,
+    "dividendYieldText": "3.47%",
     "dividendYieldBasis": "indicated",
     "secYield": 5.26,
     "secYieldText": "5.26%",
@@ -450,10 +450,10 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1754,
-    "asOfDate": "2026-12-22"
+    "totalRows": 1755,
+    "asOfDate": "2026-12-23"
   },
-  "generatedAt": "2026-12-24T01:36:10Z",
+  "generatedAt": "2026-12-24T07:10:56Z",
   "netTerValue": 0.5,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -474,11 +474,11 @@
     "benchmark": "Bloomberg Global Aggregate Index"
   },
   "yields": {
-    "dividendYield": 3.58,
-    "dividendYieldText": "3.58%",
+    "dividendYield": 3.47,
+    "dividendYieldText": "3.47%",
     "dividendYieldBasis": "indicated",
-    "dividendYieldKind": "derived: latest official distribution x inferred payments per year / official NAV",
-    "distributionRate": 3.58,
+    "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
+    "distributionRate": 3.47,
     "secYield": 5.26,
     "secYieldText": "5.26%",
     "secYieldKind": "official SP Funds 30-day SEC yield (fund page Fund Details)"

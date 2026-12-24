@@ -299,10 +299,10 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 767,
-    "asOfDate": "2026-12-22"
+    "totalRows": 768,
+    "asOfDate": "2026-12-23"
   },
-  "generatedAt": "2026-12-24T01:36:10Z",
+  "generatedAt": "2026-12-24T07:10:56Z",
   "netTerValue": 0.55,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -326,7 +326,7 @@
     "dividendYield": 0.19,
     "dividendYieldText": "0.19%",
     "dividendYieldBasis": "indicated",
-    "dividendYieldKind": "derived: latest official distribution x inferred payments per year / official NAV",
+    "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "distributionRate": 0.19,
     "secYield": 0.19,
     "secYieldText": "0.19%",
