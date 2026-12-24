@@ -78,7 +78,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `cagr3y` / `cagr5y` / `cagr10y` - official annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized NAV return when the site publishes it
-- `dividendYield` - indicated distribution rate (latest distribution × frequency ÷ NAV) when the page publishes no explicit rate; `—` otherwise
+- `dividendYield` - indicated distribution rate (regular distributions of a year / last close) when the page publishes no explicit rate; `—` otherwise
 - `dividendYieldBasis` - code of the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null`; here only `indicated` (SP Funds publishes no distribution yield). The other codes of the shared standard are not produced:
 
   | Code | Meaning | Used here |
@@ -87,7 +87,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
   | `official-distribution-rate` | provider-published distribution rate | no |
   | `official-other` | provider-published yield with another or unclear definition | no |
   | `computed-trailing-12m` | updater sums the last 12 months of distributions over price/NAV | no |
-  | `indicated` | latest distribution x inferred payments per year / NAV | yes |
+  | `indicated` | regular distributions of a year / last close | yes |
 
 - `secYield` - 30-day SEC yield when published; `—` otherwise
 - Swing metrics (shared `swing` block, the formulas of the Stocks feed) from the split-adjusted, not dividend-adjusted daily `Close` column of the published history, with the last close as the price; `null` (never `0`) when the history is too short:
