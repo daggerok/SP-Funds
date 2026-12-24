@@ -1806,9 +1806,95 @@ export function outputFundLine(index: number, total: number, ticker: string, sta
     field('div', outputPercent(data.trailingYield ?? data.yields?.effectiveYield ?? data.yields?.dividendYield ?? data.dividendYield ?? metrics.dividendYield)),
     field('sec', outputPercent(data.secYield ?? data.yields?.secYield ?? metrics.secYield)),
     field('wp', data.workplaceRaw),
+    field('changed', data.changed || null),
   ].filter(part => part !== '').join(' ');
   // The slash always sits in the same column: n right-aligned to 4, N left-aligned to 4 (Stocks counts up to 7670/7670).
   return `[ ${String(index).padStart(4)}/${String(total).padEnd(4)} ] ${outputClean(ticker).padEnd(6)} ${status.padEnd(9)}${detail ? ` ${detail}` : ''}${reason ? ` reason=${outputClean(reason)}` : ''}`;
+}
+/** SP-Funds reads its funds itself: the parsed meta.json and the content of every other json file by its path
+ *  (the rest is the changed= part of etf-std/output-block.ts, verbatim) */
+type OutputFund = { meta?: any; files?: Record<string, string> };
+const outputContentKey = (value: unknown): string => stableContentKey(value) ?? 'null';
+async function outputReadFund(apiRoot: URL, ticker: string): Promise<OutputFund> {
+  const files: Record<string, string> = {};
+  let meta: any = {};
+  const visit = async (base: URL, prefix: string): Promise<void> => {
+    for (const entry of await readdir(base, { withFileTypes: true }).catch(() => [])) {
+      if (entry.isDirectory()) await visit(new URL(`${entry.name}/`, base), `${prefix}${entry.name}/`);
+      else if (entry.name.endsWith('.json')) {
+        const text = await readFile(new URL(entry.name, base), 'utf8').catch(() => '');
+        let parsed: any;
+        try { parsed = JSON.parse(text); } catch { parsed = text; }
+        if (prefix + entry.name === 'meta.json') meta = parsed;
+        else files[prefix + entry.name] = outputContentKey(parsed);
+      }
+    }
+  };
+  await visit(new URL(`funds/${ticker}/`, apiRoot), '');
+  return { meta, files };
+}
+/** The groups of `changed=` in print order, and the group of every meta.json key, worksheet and data folder (not listed: other) */
+const OUTPUT_GROUPS = ['price', 'nav', 'dividends', 'holdings', 'history', 'returns', 'other'];
+const OUTPUT_GROUP_KEYS: Record<string, string> = Object.fromEntries(Object.entries({
+  price: 'marketPrice closePrice closePriceValue closePriceAsOfDate pricing bidAskSpread bidAskSpreadValue midpoint',
+  nav: 'nav navValue aum aumValue netAssets totalNetAssets netAssetsAsOf premiumDiscount premiumDiscountValue premiumDiscountAsOfDate premiumDiscountDerivedValue premiumDiscountHistory premium-discount sharesOutstanding shares',
+  dividends: 'distributions Distributions distributionEvents distributionCount distributionFrequency yields dividendYield secYield secYieldText secYieldValue secYieldAsOf',
+  holdings: 'holdings Holdings holdingsCount topHoldings',
+  history: 'history Historical historyCount',
+  returns: 'returns officialReturns officialMarketPriceReturns performance Performance metrics',
+}).flatMap(([group, keys]) => keys.split(' ').map((key) => [key, group])));
+/** The yield figures the dividend pass writes into meta.json after the fund line is printed (dividends block,
+ *  dividendSetIndicated): until then the file holds the fund loop's own interim figure, so they are not compared. The plain
+ *  dividendYield family only when the published one is the updater's indicated yield, an official yield counts */
+const OUTPUT_DIVIDEND_FIGURE = /^indicated(Dividend)?Yield(Text)?$/;
+const OUTPUT_DIVIDEND_FIGURE_ALL = /^(indicatedYield|indicatedDividendYield|dividendYield|effectiveYield)(Text|Basis|BasisText|Kind)?$|^(distributionRate|dividendYieldSource|effectiveYieldBasisCode|dividendYieldComputed|effectiveYieldComputed)$/;
+/** Which field groups of one fund differ, as `price,holdings(3)`: the number counts the holdings or history rows that are new
+ *  or changed (or gone, when more). Empty for a fund that was not published before. Clock stamps never count */
+function outputChanged(before: OutputFund, after: OutputFund): string {
+  if (!before.meta || !Object.keys(before.meta).length || !before.files) return '';
+  const rows: Record<string, number> = {};
+  const mark = (key: string): string => {
+    const group = OUTPUT_GROUP_KEYS[key] ?? 'other';
+    rows[group] = rows[group] ?? 0;
+    return group;
+  };
+  const compare = (a: any, b: any, found: (key: string) => void): void => {
+    Object.keys({ ...a, ...b }).forEach((key) => { if (outputContentKey(a?.[key]) !== outputContentKey(b?.[key])) found(key); });
+  };
+  const computed = [before.meta, before.meta.yields, before.meta.metrics].some((part) => part?.dividendYieldBasis === 'indicated');
+  const skip = computed ? OUTPUT_DIVIDEND_FIGURE_ALL : OUTPUT_DIVIDEND_FIGURE;
+  const clean = (meta: any): any => JSON.parse(JSON.stringify(meta ?? {}, (key, value) => (skip.test(key) ? undefined : value)));
+  const published = clean(before.meta), fresh = clean(after.meta);
+  compare(published, fresh, (key) => {
+    if (key === 'worksheets') compare(published.worksheets, fresh.worksheets, mark);
+    else if (key !== 'generatedAt' && key !== 'catalogReadAt') mark(key);
+  });
+  const old: Record<string, string[]> = {};
+  const now: Record<string, string[]> = {};
+  const collect = (into: Record<string, string[]>, group: string, content: string | undefined): void => {
+    let page: any;
+    try { page = JSON.parse(content ?? 'null'); } catch { return; }
+    if (Array.isArray(page?.rows)) into[group] = (into[group] ?? []).concat(page.rows.map(outputContentKey));
+  };
+  const files = { ...before.files, ...after.files };
+  Object.keys(files).forEach((name) => {
+    const folder = name.split(/[\\/]/).filter(Boolean);
+    const group = OUTPUT_GROUP_KEYS[folder.length > 1 ? folder[0] : ''] ?? 'other';
+    collect(old, group, before.files?.[name]);
+    collect(now, group, after.files?.[name]);
+    if (before.files?.[name] !== after.files?.[name]) rows[group] = rows[group] ?? 0;
+  });
+  const missing = (from: string[], other: string[]): number => {
+    const left: Record<string, number> = {};
+    other.forEach((row) => { left[row] = (left[row] ?? 0) + 1; });
+    return from.filter((row) => (left[row] ? (left[row]--, false) : true)).length;
+  };
+  ['holdings', 'history'].forEach((group) => {
+    if (rows[group] === undefined) return;
+    const a = old[group] ?? [], b = now[group] ?? [];
+    rows[group] = Math.max(missing(b, a), missing(a, b));
+  });
+  return OUTPUT_GROUPS.filter((group) => rows[group] !== undefined).map((group) => (rows[group] ? `${group}(${rows[group]})` : group)).join(',');
 }
 function outputCreateReporter(total: number) {
   let completed = 0;
@@ -2599,6 +2685,7 @@ export async function runUpdater(
       const fund = queue.shift();
       if (!fund) return;
       const before = await fundDigest(apiRoot, fund.ticker);
+      const published = await outputReadFund(apiRoot, fund.ticker);
       try {
         const outcome = await updateFund(fund, config, apiRoot, transport, edgar, now);
         const changed = (await fundDigest(apiRoot, fund.ticker)) !== before;
@@ -2607,7 +2694,10 @@ export async function runUpdater(
         if (outcome.status !== 'skipped' && !outcome.failedSources?.length && !outcome.reason?.startsWith('retained')) refreshed.push(fund.ticker);
         outcomes.push({ ticker: fund.ticker, status: outcome.status === 'updated' && !changed ? 'unchanged' : outcome.status, reason: outcome.reason });
         summary.written += changed ? 1 : 0;
-        reporter.result(fund.ticker, outcome.status === 'updated' && !changed ? 'unchanged' : outcome.status, {
+        const lineStatus = outcome.status === 'updated' && !changed ? 'unchanged' : outcome.status;
+        const changedGroups = lineStatus === 'updated' ? outputChanged(published, await outputReadFund(apiRoot, fund.ticker)) : '';
+        reporter.result(fund.ticker, lineStatus, {
+          changed: changedGroups,
           history: outcome.entry['history'],
           holdings: outcome.entry['holdings'],
           distributions: (outcome.entry['distributions'] as JsonRecord | undefined)?.['frequency'],
