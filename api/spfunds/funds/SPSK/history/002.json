@@ -4530,11 +4530,11 @@
       "Volume": "230500"
     },
     {
-      "Date": "Dec 23 2026",
-      "Close": "17.4",
-      "Adj Close": "17.4",
-      "Volume": "53663"
+      "Date": "Dec 22 2026",
+      "Close": "17.41",
+      "Adj Close": "17.41",
+      "Volume": "63800"
     }
   ],
-  "asOfDate": "2026-12-23"
+  "asOfDate": "2026-12-22"
 }
