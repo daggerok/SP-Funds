@@ -8,20 +8,20 @@
   "terValue": 0.55,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$28.24",
-  "navValue": 28.24,
-  "aum": "$245.70M",
-  "aumValue": 245700000,
-  "asOfDate": "2026-12-23",
+  "nav": "$28.40",
+  "navValue": 28.4,
+  "aum": "$247.07M",
+  "aumValue": 247070000,
+  "asOfDate": "2026-12-24",
   "inceptionDate": "2023-12-19",
   "exchange": "NYSE Arca",
-  "closePrice": "$28.48",
-  "closePriceValue": 28.48,
-  "closePriceAsOfDate": "2026-12-23",
-  "premiumDiscount": "0.84%",
-  "premiumDiscountValue": 0.84,
+  "closePrice": "$28.53",
+  "closePriceValue": 28.53,
+  "closePriceAsOfDate": "2026-12-24",
+  "premiumDiscount": "0.46%",
+  "premiumDiscountValue": 0.46,
   "sharesOutstanding": 8700000,
-  "midpoint": 245688000,
+  "midpoint": 247080000,
   "cusip": "84612A200",
   "isin": null,
   "distributions": {
@@ -299,7 +299,7 @@
     ],
     "pageSize": 250,
     "totalRows": 382,
-    "asOfDate": "2026-12-24"
+    "asOfDate": "2026-12-28"
   },
   "history": {
     "pages": [
@@ -309,7 +309,7 @@
     "totalRows": 756,
     "asOfDate": "2026-12-24"
   },
-  "generatedAt": "2026-12-25T04:43:11Z",
+  "generatedAt": "2026-12-25T19:18:50Z",
   "netTerValue": 0.55,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
