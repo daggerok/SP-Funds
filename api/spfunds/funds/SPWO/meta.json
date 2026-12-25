@@ -15,7 +15,7 @@
   "asOfDate": "2026-12-23",
   "inceptionDate": "2023-12-19",
   "exchange": "NYSE Arca",
-  "closePrice": "$28.53",
+  "closePrice": "$28.48",
   "closePriceValue": 28.48,
   "closePriceAsOfDate": "2026-12-23",
   "premiumDiscount": "0.84%",
@@ -26,8 +26,8 @@
   "isin": null,
   "distributions": {
     "frequency": "Monthly",
-    "exDate": "2026-11-24",
-    "dividend": "0.0255",
+    "exDate": "2026-12-24",
+    "dividend": "0.0287",
     "paymentsPerYear": 12,
     "headers": [
       "Ex-Date",
@@ -36,6 +36,12 @@
       "Amount"
     ],
     "rows": [
+      [
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-28",
+        "0.0287"
+      ],
       [
         "2026-11-24",
         "2026-11-24",
@@ -278,48 +284,13 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": 14.8,
-    "dividendYield": 1.17,
-    "dividendYieldText": "1.17%",
+    "dividendYield": 1.01,
+    "dividendYieldText": "1.01%",
     "dividendYieldBasis": "indicated",
     "secYield": 0.92,
     "secYieldText": "0.92%",
     "returnsBasis": "official SP Funds month-end NAV total returns (fund page Performance Statistics table, fund NAV row); cumulative 3/5/10-year figures derived exactly from the published annualized returns",
-    "performanceAsOf": "2026-11-30",
-    "week52Low": 26.22,
-    "week52High": 35.08,
-    "range52w": 26.07,
-    "range52wClose": 28.53,
-    "range52wAsOf": "2026-12-24",
-    "range52wSince": null,
-    "range52wBasis": "Close",
-    "pctFrom52wHigh": -18.67,
-    "athPrice": 35.08,
-    "athDate": "2026-06-22",
-    "athBasis": "daily closes since 2023-12-20",
-    "pctFromAth": -18.67,
-    "volatility1y": 29.25,
-    "sigmaFromMean60d": -0.83,
-    "high60d": 34.62,
-    "low60d": 26.22,
-    "perf1y": 3.78,
-    "perf3y": 42.83,
-    "maxDrawdown1y": -24.97,
-    "maxDrawdown3y": -24.97,
-    "vsSpy1y": -3.42,
-    "vsSpy3y": -3.47,
-    "beta1ySpy": 1.6,
-    "corr1ySpy": 0.86,
-    "relStrength3mSpy": -11.78,
-    "stressReturnSpy": -21.52,
-    "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-    "vsQqq1y": -4.69,
-    "vsQqq3y": -5.28,
-    "beta1yQqq": 1.09,
-    "corr1yQqq": 0.91,
-    "relStrength3mQqq": -7.27,
-    "stressReturnQqq": -23.94,
-    "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-    "benchmarkAsOf": "2026-12-24"
+    "performanceAsOf": "2026-11-30"
   },
   "holdings": {
     "pages": [
@@ -335,10 +306,10 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 755,
-    "asOfDate": "2026-12-23"
+    "totalRows": 756,
+    "asOfDate": "2026-12-24"
   },
-  "generatedAt": "2026-12-25T01:28:56Z",
+  "generatedAt": "2026-12-25T04:43:11Z",
   "netTerValue": 0.55,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -359,11 +330,11 @@
     "benchmark": "S&P DM Ex-U.S. & EM 50/50 Shariah Index"
   },
   "yields": {
-    "dividendYield": 1.17,
-    "dividendYieldText": "1.17%",
+    "dividendYield": 1.01,
+    "dividendYieldText": "1.01%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-    "distributionRate": 1.17,
+    "distributionRate": 1.01,
     "secYield": 0.92,
     "secYieldText": "0.92%",
     "secYieldKind": "official SP Funds 30-day SEC yield (fund page Fund Details)"
