@@ -8,7 +8,7 @@ One searchable catalog of SP Funds ETFs. Sort, filter and compare the funds by r
   - [How to use](#how-to-use)
   - [Features](#features)
   - [Getting started](#getting-started)
-  - [License](#license)
+  - [Disclaimer](#disclaimer)
   - [Data reference](#reference)
     - [Column types and filters](#column-filters)
     - [Updating the data](#updating-the-data)
@@ -23,7 +23,7 @@ One searchable catalog of SP Funds ETFs. Sort, filter and compare the funds by r
   - [Как пользоваться](#kak-polzovatsya)
   - [Возможности](#vozmozhnosti)
   - [Запуск для разработки](#zapusk)
-  - [Лицензия](#licenziya)
+  - [Отказ от ответственности](#otkaz)
   - [Справочник по данным, на английском](#reference)
     - [Типы колонок и фильтры](#column-filters)
     - [Обновление данных](#updating-the-data)
@@ -117,10 +117,8 @@ bun run build                      # the static site into dist/
 
 [back to contents](#toc)
 
-<a id="license"></a>
-## License
-
-MIT, see [LICENSE](LICENSE)
+<a id="disclaimer"></a>
+## Disclaimer
 
 SP Funds, the fund names and tickers referenced here, and all index names are the property of their respective owners. This is an independent, unofficial tool; it is not affiliated with, endorsed by, or sponsored by SP Funds or the funds' trusts. All data is reproduced from sp-funds.com's own public fund pages and downloads, public SEC EDGAR filings and Yahoo Finance, for some tickers also from TradingView, for research purposes. All other trademarks, including index names, are the property of their respective owners. Nothing here is investment advice
 
@@ -210,10 +208,8 @@ bun run build                      # статический сайт в dist/
 
 [к оглавлению](#toc)
 
-<a id="licenziya"></a>
-## Лицензия
-
-MIT, см. [LICENSE](LICENSE)
+<a id="otkaz"></a>
+## Отказ от ответственности
 
 SP Funds, упомянутые здесь названия и тикеры фондов и все названия индексов принадлежат их владельцам. Это независимый неофициальный инструмент без связи, одобрения или спонсорства со стороны SP Funds или трастов этих фондов. Все данные взяты из собственных открытых страниц фондов и загрузок sp-funds.com, открытых отчётов SEC EDGAR и Yahoo Finance, для некоторых тикеров также из TradingView, в исследовательских целях. Все остальные товарные знаки, включая названия индексов, принадлежат их владельцам. Здесь нет инвестиционных рекомендаций
 
