@@ -1313,7 +1313,7 @@ function rowNumber(row: any, index: number): number {
 
 /** Catalog rows as shown: the tab, the blacklist, the search, the sort and the column filters. */
 function filteredCatalogFunds(): FundRow[] {
-  return tableView('catalog', FUND_FILTER_COLUMNS, state.funds, `${[...hiddenCategories].join(',')}#${[...state.blacklist].join(',')}`, visibleFunds);
+  return tableView('catalog', FUND_FILTER_COLUMNS, state.funds, `${Array.from(hiddenCategories).join(',')}#${Array.from(state.blacklist).join(',')}`, visibleFunds);
 }
 
 /** Sheet rows (holdings, history, distributions) as objects with the cells in col0..colN, as shown (search, sort, column filters). */
@@ -2323,11 +2323,11 @@ async function loadCatalog(): Promise<void> {
   state.counts = data.counts || null;
 
   // A restored selection/blacklist must reference known funds only.
-  state.blacklist = new Set([...state.blacklist].filter(ticker => state.funds.some(fund => fund.ticker === ticker)));
-  state.selected = new Set([...state.selected].filter(ticker => state.funds.some(fund => fund.ticker === ticker) && !state.blacklist.has(ticker)));
-  if (!state.activeFundTicker && state.selected.size) state.activeFundTicker = [...state.selected][0] || null;
+  state.blacklist = new Set(Array.from(state.blacklist).filter(ticker => state.funds.some(fund => fund.ticker === ticker)));
+  state.selected = new Set(Array.from(state.selected).filter(ticker => state.funds.some(fund => fund.ticker === ticker) && !state.blacklist.has(ticker)));
+  if (!state.activeFundTicker && state.selected.size) state.activeFundTicker = Array.from(state.selected)[0] || null;
   if (state.activeFundTicker && !state.selected.has(state.activeFundTicker)) {
-    state.activeFundTicker = [...state.selected][0] || null;
+    state.activeFundTicker = Array.from(state.selected)[0] || null;
   }
 
   el.searchInput.disabled = false;
@@ -2450,7 +2450,7 @@ async function loadNextSheetPage(sheet: 'holdings' | 'history'): Promise<void> {
 
 /** True while any selected ETF's holdings have not finished loading. */
 function isHoldingsLoading(): boolean {
-  for (const ticker of state.selected) {
+  for (const ticker of Array.from(state.selected)) {
     if (!holdingsComplete.has(ticker) && !holdingsFailed.has(ticker)) return true;
   }
   return false;
@@ -2495,7 +2495,7 @@ async function loadAllHoldingsForTicker(ticker: string): Promise<boolean> {
  */
 async function ensureHoldingsForSelection(): Promise<void> {
   holdingsFailed.forEach(ticker => { if (!state.selected.has(ticker)) holdingsFailed.delete(ticker); }); // deselect clears a failure: re-select retries
-  const queue = [...state.selected].filter(ticker => !holdingsComplete.has(ticker) && !holdingsInFlight.has(ticker) && !holdingsFailed.has(ticker));
+  const queue = Array.from(state.selected).filter(ticker => !holdingsComplete.has(ticker) && !holdingsInFlight.has(ticker) && !holdingsFailed.has(ticker));
   if (!queue.length) return;
   queue.forEach(ticker => holdingsInFlight.add(ticker));
   const workers = Array.from({ length: Math.min(HOLDINGS_CONCURRENCY, queue.length) }, async () => {
@@ -2583,7 +2583,7 @@ function categoryLabel(category: string): string {
 }
 
 function uniqueCategories(): string[] {
-  const categories = [...new Set(state.funds.map(fund => fund.category).filter(Boolean))];
+  const categories = Array.from(new Set(state.funds.map(fund => fund.category).filter(Boolean)));
   return categories.sort((a, b) => b.length - a.length || a.localeCompare(b));
 }
 
@@ -3587,7 +3587,7 @@ function sheetPositions(ticker: string): HoldingPosition[] {
 }
 
 function getSelectedPositions(): HoldingPosition[] {
-  return [...state.selected].flatMap(ticker => sheetPositions(ticker));
+  return Array.from(state.selected).flatMap(ticker => sheetPositions(ticker));
 }
 
 let watchlistCache: { signature: string; rows: WatchlistRow[] } | null = null;
@@ -3606,7 +3606,7 @@ function watchlistSignature(keys: string[]): string {
  */
 function watchlistTabCount(): number {
   if (state.activeTab === 'watchlist') return (watchlistCountShown = getDedupedWatchlistRows().length);
-  const keys = [...state.selected].sort();
+  const keys = Array.from(state.selected).sort();
   if (watchlistCache && watchlistCache.signature === watchlistSignature(keys)) return (watchlistCountShown = watchlistCache.rows.length);
   if (watchlistCountTimer === null) {
     watchlistCountTimer = setTimeout(() => {
@@ -3622,7 +3622,7 @@ function getDedupedWatchlistRows(): WatchlistRow[] {
   // Memoized: the aggregation is recomputed only when the selection or the
   // loaded row counts change (progressive streaming and tab label updates
   // otherwise re-render many times per second on large selections).
-  const tickers = [...state.selected].sort();
+  const tickers = Array.from(state.selected).sort();
   const signature = watchlistSignature(tickers);
   if (watchlistCache && watchlistCache.signature === signature) return watchlistCache.rows;
 
@@ -3661,7 +3661,7 @@ function getDedupedWatchlistRows(): WatchlistRow[] {
     row.identifier = row.cusips[0] || '';
     row.searchIndex = [row.symbol, row.name, row.cusips.join(' '), row.funds.join(' ')].join(' ').toLowerCase();
   });
-  const rows = [...map.values()];
+  const rows = Array.from(map.values());
   watchlistCache = { signature, rows };
   return rows;
 }
@@ -4032,7 +4032,7 @@ function renderHeaderSummary(subtitle: HTMLElement, tickers: Iterable<string>, a
   // Move existing nodes: provenance links and their handlers remain intact.
   panel.replaceChildren(...Array.from(subtitle.childNodes));
   subtitle.replaceChildren();
-  const selected = [...tickers].sort();
+  const selected = Array.from(tickers).sort();
   if (!selected.length) return;
   const paint = (count: number): void => {
     subtitle.replaceChildren();
@@ -4077,7 +4077,7 @@ function renderSubtitleDetails(text?: string): void {
   const baseText = text ? String(text) : 'Search SP Funds ETFs, select ETFs via the “Use” checkbox, then use the Watchlist tab.';
   const viewLabel = state.activeTab === 'All' ? 'All ETFs' : state.activeTab === 'watchlist' ? 'Watchlist' : state.activeTab.startsWith('detail:') ? state.activeTab.slice(7) : categoryLabel(state.activeTab);
   const contextText = text ? baseText : `${baseText} ${viewLabel}: ${el.tickerCount.textContent || ''}.`;
-  const hasLocalHoldings = [...state.selected].some(ticker => Boolean(fundMetaCache.get(ticker)?.uploaded));
+  const hasLocalHoldings = Array.from(state.selected).some(ticker => Boolean(fundMetaCache.get(ticker)?.uploaded));
   const base = hasLocalHoldings ? `${contextText} Local N-PORT XML holdings are included for this session.` : contextText;
   const dataLabel = hasLocalHoldings ? 'Static catalog data:' : 'Data:';
   // Selected ETF count and clickable ticker badges (active fund highlighted);
@@ -4089,7 +4089,7 @@ function renderSubtitleDetails(text?: string): void {
     if (catalogFunds.length > 0 && catalogFunds.length === selectedCount && catalogFunds.every(fund => state.selected.has(fund.ticker))) {
       selectionItem = ` · All ${catalogFunds.length} ETFs selected`;
     } else {
-      const badges = [...state.selected].sort().map(ticker => {
+      const badges = Array.from(state.selected).sort().map(ticker => {
         const isActive = ticker === state.activeFundTicker;
         return `<a href="javascript:void(0)" data-activate-fund="${escapeHtml(ticker)}" title="View ${escapeHtml(ticker)} details" class="font-semibold ${isActive ? 'text-blue-700 dark:text-blue-300 underline' : 'text-blue-600 dark:text-blue-400 hover:underline'}">${escapeHtml(ticker)}</a>`;
       }).join(', ');
@@ -4127,7 +4127,7 @@ function updateActiveFundFallback(): void {
   // panel renders as an empty shell until the next page reload restores the
   // fallback in loadCatalog().
   if (!state.activeFundTicker || !state.selected.has(state.activeFundTicker)) {
-    state.activeFundTicker = [...state.selected][0] || null;
+    state.activeFundTicker = Array.from(state.selected)[0] || null;
   }
 }
 
@@ -4237,7 +4237,7 @@ function activateFund(ticker: string): void {
 type ResetItem = { id: string; label: string; keys: string[]; reset(): void };
 const CLEAR_CHOICES_KEY = `${THEME_KEY.replace(/-theme$/, '')}-clear-choices`; // what the Clear dialog had ticked at the last OK (not reset by Clear itself)
 const RESET_ITEMS: ResetItem[] = [
-  { id: 'selected-etfs', label: 'Selected ETFs', keys: [SELECTED_KEY, ACTIVE_FUND_KEY], reset: () => { state.selected = new Set(DEFAULT_SELECTED_TICKERS); state.activeFundTicker = [...state.selected][0] || null; } },
+  { id: 'selected-etfs', label: 'Selected ETFs', keys: [SELECTED_KEY, ACTIVE_FUND_KEY], reset: () => { state.selected = new Set(DEFAULT_SELECTED_TICKERS); state.activeFundTicker = Array.from(state.selected)[0] || null; } },
   { id: 'searches', label: 'Searches', keys: [FILTERS_KEY, LEGACY_FILTERS_KEY], reset: () => { state.queryByTab = {}; } },
   { id: 'sort-order', label: 'Sort order', keys: [SORTS_KEY], reset: () => { state.sortByTab = {}; } },
   { id: 'open-tab', label: 'Open tab', keys: [SITE_STATE_KEY], reset: () => { state.activeTab = 'All'; } },
@@ -4374,9 +4374,9 @@ function blacklistTickers(rawTickers: string[]): void {
     .filter(Boolean)
     .filter(ticker => known.has(ticker))
     .forEach(ticker => state.blacklist.add(ticker));
-  state.selected = new Set([...state.selected].filter(ticker => !state.blacklist.has(ticker)));
+  state.selected = new Set(Array.from(state.selected).filter(ticker => !state.blacklist.has(ticker)));
   if (state.activeFundTicker && state.blacklist.has(state.activeFundTicker)) {
-    state.activeFundTicker = [...state.selected][0] || null;
+    state.activeFundTicker = Array.from(state.selected)[0] || null;
   }
   persistBlacklist();
   persistSelection();
@@ -4405,7 +4405,7 @@ function clearBlacklist(): void {
 
 function renderBlacklistPanel(): void {
   el.blacklistChips.innerHTML = '';
-  const tickers = [...state.blacklist].sort();
+  const tickers = Array.from(state.blacklist).sort();
   tickers.forEach(ticker => {
     const chip = document.createElement('span');
     chip.className = 'ui-chip is-danger';
@@ -4742,13 +4742,13 @@ function fitTableHeight(): void {
 // =========================================================================
 
 function persistSelection(): void {
-  localStorage.setItem(SELECTED_KEY, JSON.stringify([...state.selected]));
+  localStorage.setItem(SELECTED_KEY, JSON.stringify(Array.from(state.selected)));
   if (state.activeFundTicker) localStorage.setItem(ACTIVE_FUND_KEY, state.activeFundTicker);
   else localStorage.removeItem(ACTIVE_FUND_KEY);
 }
 
 function persistBlacklist(): void {
-  localStorage.setItem(BLACKLIST_KEY, JSON.stringify([...state.blacklist]));
+  localStorage.setItem(BLACKLIST_KEY, JSON.stringify(Array.from(state.blacklist)));
 }
 
 function cleanFilterMap(source: Record<string, unknown>): Record<string, string> {
@@ -4827,7 +4827,7 @@ function restoreSelectedEtfs(): void {
     state.selected = new Set(DEFAULT_SELECTED_TICKERS);
   }
   const savedActive = sanitizeTicker(localStorage.getItem(ACTIVE_FUND_KEY) || '');
-  state.activeFundTicker = savedActive && state.selected.has(savedActive) ? savedActive : ([...state.selected][0] || null);
+  state.activeFundTicker = savedActive && state.selected.has(savedActive) ? savedActive : (Array.from(state.selected)[0] || null);
 }
 
 function restoreBlacklist(): void {

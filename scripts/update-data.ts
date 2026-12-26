@@ -7,7 +7,7 @@
 import { createHash } from 'node:crypto';
 import { appendFile, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 // --- TLS trust store (identical in every ETF repo) ---
 const SYSTEM_CA_MARKER = 'ETF_UPDATER_SYSTEM_CA';
@@ -325,7 +325,7 @@ export const CONTROL_NAMES = [
   'SEC_UA', 'SKIP_SPFUNDS', 'SKIP_YAHOO', 'EDGAR_FALLBACK', 'VERBOSE', 'USE_SYSTEM_CA',
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 /** Environment aliases accepted next to the canonical control name. */
 const CONTROL_ALIASES: Partial<Record<ControlName, string[]>> = { SKIP_SPFUNDS: ['SKIP_SP_FUNDS'] };
 
@@ -509,9 +509,9 @@ Controls:
 /** Split a fragment into its `<tr>` bodies (nested tables are not used by this site). */
 export function tableRows(tableHtml: string): string[][] {
   const rows: string[][] = [];
-  for (const row of tableHtml.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+  for (const row of Array.from(tableHtml.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi))) {
     const cells: string[] = [];
-    for (const cell of row[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)) cells.push(cleanText(cell[1]));
+    for (const cell of Array.from(row[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi))) cells.push(cleanText(cell[1]));
     if (cells.length) rows.push(cells);
   }
   return rows;
@@ -545,7 +545,7 @@ export function nameValueMap(rows: string[][]): Map<string, string> {
 
 /** The first map entry whose key matches the pattern (the site appends `*`/as-of text to labels). */
 export function lookupPattern(map: Map<string, string>, pattern: RegExp): string | null {
-  for (const [key, value] of map) if (pattern.test(key)) return value;
+  for (const [key, value] of Array.from(map)) if (pattern.test(key)) return value;
   return null;
 }
 
@@ -555,7 +555,7 @@ export type CatalogCard = { ticker: string; name: string | null; description: st
 export function parseCatalogCards(html: string): CatalogCard[] {
   const cards: CatalogCard[] = [];
   const blockRe = /<div\b[^>]*class="[^"]*bdt-ep-advanced-icon-box-content[^"]*"[^>]*>([\s\S]*?)(?=<div\b[^>]*class="[^"]*bdt-ep-advanced-icon-box-content|$)/gi;
-  for (const block of html.matchAll(blockRe)) {
+  for (const block of Array.from(html.matchAll(blockRe))) {
     const body = block[1];
     const tickerMatch = /<h3\b[^>]*class="[^"]*bdt-ep-advanced-icon-box-title[^"]*"[^>]*>([\s\S]*?)<\/h3>/i.exec(body);
     const ticker = sanitizeTicker(tickerMatch ? cleanText(tickerMatch[1]) : '');
@@ -588,7 +588,7 @@ export function parseCatalogMenu(html: string): CatalogCard[] {
   const body = menu ? menu[1] : '';
   if (!body) return [];
   const entries: CatalogCard[] = [];
-  for (const item of body.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+  for (const item of Array.from(body.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi))) {
     const raw = cleanText(item[1]);
     const href = /^https?:\/\//.test(raw) ? raw : (/^\/[a-z0-9-]+\/?$/.test(raw) ? `${SPFUNDS_SITE}${raw}` : '');
     // Section pages (for example /spre-2/) still resolve to the fund page once the
@@ -640,7 +640,7 @@ export function buildCatalog(html: string): CatalogFund[] {
     outputNote('[ catalog   ] fund lineup not found on the homepage; using the known SP Funds ETFs');
     for (const fund of FALLBACK_CATALOG) byTicker.set(fund.ticker, fund);
   }
-  return [...byTicker.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(byTicker.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 export type FundPage = {
@@ -730,7 +730,7 @@ export function parseFundPage(html: string, expectedTicker: string): FundPage {
   const documents: Record<string, string | null> = {};
   // Document tiles carry the PDF in a data-ep-wrapper-link JSON attribute; the
   // visible label is the h3 that follows it inside the same tile.
-  for (const match of html.matchAll(/data-ep-wrapper-link="([^"]+)"/gi)) {
+  for (const match of Array.from(html.matchAll(/data-ep-wrapper-link="([^"]+)"/gi))) {
     const raw = decodeXml(match[1]).replace(/&quot;/g, '"');
     const urlMatch = /"url":"((?:[^"\\]|\\.)*)"/.exec(raw);
     if (!urlMatch) continue;
@@ -749,7 +749,7 @@ export function parseFundPage(html: string, expectedTicker: string): FundPage {
   // of the performance tables (fallback: the longest heading mentioning the ticker).
   let name = monthEnd?.fundName ?? null;
   if (!name) {
-    for (const heading of html.matchAll(/<h[12]\b[^>]*>([\s\S]*?)<\/h[12]>/gi)) {
+    for (const heading of Array.from(html.matchAll(/<h[12]\b[^>]*>([\s\S]*?)<\/h[12]>/gi))) {
       const text = cleanText(heading[1]);
       if (text && text.toUpperCase() !== ticker && text.length > ticker.length) { name = text; break; }
     }
@@ -1046,7 +1046,7 @@ export function mergeDividends(
     if (!dividend.exDate || merged.has(dividend.exDate)) continue;
     merged.set(dividend.exDate, dividend);
   }
-  return [...merged.values()].sort((a, b) => b.epoch - a.epoch);
+  return Array.from(merged.values()).sort((a, b) => b.epoch - a.epoch);
 }
 
 // ---------------------------------------------------------------------------
@@ -1180,7 +1180,7 @@ export function inferDistributionFrequency(exDates: string[], now: Date = new Da
   const cutoff = new Date(now.getTime() - 400 * 24 * 3600 * 1000).toISOString().slice(0, 10);
   const recent = exDates.map((value) => toIsoDate(value)).filter((value): value is string => Boolean(value) && value! >= cutoff).sort();
   if (recent.length < 3) return null;
-  const unique = [...new Set(recent)].slice(-12);
+  const unique = Array.from(new Set(recent)).slice(-12);
   if (unique.length <= 1) return null;
   const gaps: number[] = [];
   for (let index = 1; index < unique.length; index += 1) {
@@ -1717,7 +1717,7 @@ export function outputConfigEntries(config: JsonRecord): Array<[string, string]>
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a);
     const bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
@@ -1907,7 +1907,7 @@ function outputCreateReporter(total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number, now: number = Date.now()): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter((status) => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter((status) => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map((status) => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((now - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -1928,7 +1928,7 @@ export async function outputWriteSummary(lines: string[], env: Record<string, st
 // Per-fund processing
 // ---------------------------------------------------------------------------
 
-export const API_ROOT = new URL('../api/spfunds/', import.meta.url);
+export const API_ROOT = new URL('../api/spfunds/', pathToFileURL(__filename).href);
 export const STATE_FILE = 'update-state.json';
 
 /** Built-in catalog used when the issuer page cannot be read (name comes from the fund page). */
@@ -2104,7 +2104,7 @@ export function detailsFromPage(page: FundPage, ticker: string): FundDetails {
   const gross = numberOrNull(lookupPattern(page.details, /gross expense/i));
   // terValue is the NET (or the only published) expense ratio, terGrossValue the gross one when published.
   const ter = numberOrNull(lookupPattern(page.details, /net expense/i))
-    ?? numberOrNull(lookupPattern(new Map([...page.details].filter(([key]) => !/gross/i.test(key))), /expense ratio/i));
+    ?? numberOrNull(lookupPattern(new Map(Array.from(page.details).filter(([key]) => !/gross/i.test(key))), /expense ratio/i));
   const cusip = cleanText(lookupPattern(page.details, /cusip/i)) || null;
   const exchange = cleanText(lookupPattern(page.details, /primary exchange/i)) || null;
   const secYield = numberOrNull(lookupPattern(page.details, /sec yield/i));
@@ -2323,7 +2323,7 @@ export async function updateFund(
     outputNote(`[ ${'keep'.padEnd(9)} ] ${ticker}: ${failedSources.join(' + ')} failed, the fund stays exactly as published`);
     return {
       entry: entryFromMeta(ticker, previous.meta),
-      providers: { ...providers, retained: [...new Set([...providers.retained, 'all published files'])] },
+      providers: { ...providers, retained: Array.from(new Set([...providers.retained, 'all published files'])) },
       reason: `retained: ${failedSources.join('+')} failed, fund kept as published`,
       written: false,
       status: 'unchanged',
@@ -2533,7 +2533,7 @@ export async function updateFund(
   const written = await writeIfChanged(new URL('meta.json', dir), await dividendHeldMeta(new URL('meta.json', dir), meta));
   await prunePages(new URL('holdings/', dir), holdingsManifest);
   await prunePages(new URL('history/', dir), historyManifest);
-  const reason = providers.retained.length ? `retained: ${[...new Set(providers.retained)].join(', ')}` : undefined;
+  const reason = providers.retained.length ? `retained: ${Array.from(new Set(providers.retained)).join(', ')}` : undefined;
   return { entry: entryFromMeta(ticker, meta), providers, reason, written, status: written ? 'updated' : 'unchanged' };
 }
 
@@ -2642,7 +2642,7 @@ export async function runUpdater(
   // Q27: a TICKERS entry outside the live lineup and the published funds stops the run before any fund request (without a
   // live lineup the built-in SP Funds tickers count as known too)
   assertKnownTickers(config.tickers, live ? knownTickers(live, previousRows) : knownTickers(null, previousRows).concat(SPFUNDS_TICKERS), 'the SP Funds lineup or published feed');
-  const universe = [...catalog.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  const universe = Array.from(catalog.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
   console.log(`[ catalog   ] ${universe.length} SP Funds ETFs (${catalogHtml ? 'spfunds.com lineup' : 'known SP Funds tickers'}${previousIndex.size ? ' + published index' : ''})`);
   // Closed funds leave the run here, before the MAX_FETCHES batch and any request: never fetched, guarded or reported failed.
   const filtered = withoutClosedFunds(universe.filter((fund) => !config.tickers.length || config.tickers.includes(fund.ticker)), (fund) => fund.ticker, CLOSED_FUNDS);
@@ -2838,7 +2838,7 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   return summary.failures.length || everyFundDegraded ? 1 : 0;
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   main()
     .then((code) => { process.exitCode = code; })
     .catch((error) => {

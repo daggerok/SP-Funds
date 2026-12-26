@@ -4,6 +4,7 @@
  * excerpt in the shape the real pages and feeds use; no test performs network I/O.
  * Groups (same names in every ETF repo): controls, parsing, metrics, pipeline, network.
  */
+import { pathToFileURL } from 'node:url';
 import { afterEach, beforeEach, describe, expect, setSystemTime, spyOn, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
 import { mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
@@ -42,7 +43,7 @@ beforeEach(() => {
   process.env['TZ'] = 'UTC';
 });
 afterEach(async () => {
-  for (const [name, value] of savedEnv) { if (value === undefined) delete process.env[name]; else process.env[name] = value; }
+  for (const [name, value] of Array.from(savedEnv)) { if (value === undefined) delete process.env[name]; else process.env[name] = value; }
   globalThis.fetch = savedFetch;
   process.exitCode = 0;
   setSystemTime();
@@ -330,7 +331,7 @@ const fundFor = (ticker: string): CatalogFund => ({
   terValue: null, netTerValue: null, aumValue: null, officialReturns: { asOfDate: null, ytd: null, yr1: null, yr3: null, yr5: null, yr10: null, sinceInception: null },
 });
 
-const read = (path: string): string => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const read = (path: string): string => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 
 
 const NOW = new Date('2026-10-01T12:00:00Z');
