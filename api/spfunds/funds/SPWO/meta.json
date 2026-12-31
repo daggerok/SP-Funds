@@ -8,20 +8,20 @@
   "terValue": 0.55,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$28.36",
-  "navValue": 28.36,
-  "aum": "$246.69M",
-  "aumValue": 246690000,
-  "asOfDate": "2026-12-29",
+  "nav": "$28.23",
+  "navValue": 28.23,
+  "aum": "$249.11M",
+  "aumValue": 249110000,
+  "asOfDate": "2026-12-30",
   "inceptionDate": "2023-12-19",
   "exchange": "NYSE Arca",
-  "closePrice": "$28.38",
-  "closePriceValue": 28.38,
-  "closePriceAsOfDate": "2026-12-29",
-  "premiumDiscount": "0.09%",
-  "premiumDiscountValue": 0.09,
-  "sharesOutstanding": 8700000,
-  "midpoint": 246732000,
+  "closePrice": "$28.13",
+  "closePriceValue": 28.13,
+  "closePriceAsOfDate": "2026-12-30",
+  "premiumDiscount": "-0.34%",
+  "premiumDiscountValue": -0.34,
+  "sharesOutstanding": 8825000,
+  "midpoint": 249129750,
   "cusip": "84612A200",
   "isin": null,
   "distributions": {
@@ -298,18 +298,18 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 383,
-    "asOfDate": "2026-12-30"
+    "totalRows": 384,
+    "asOfDate": "2026-12-31"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 759,
-    "asOfDate": "2026-12-30"
+    "totalRows": 760,
+    "asOfDate": "2026-12-31"
   },
-  "generatedAt": "2026-12-30T20:13:52Z",
+  "generatedAt": "2026-12-31T20:31:05Z",
   "netTerValue": 0.55,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -344,7 +344,7 @@
     "prospectus": "https://www.sp-funds.com/wp-content/uploads/spfunds-485bpos_022626-PRO-SPTE.pdf",
     "summaryProspectus": "https://www.sp-funds.com/wp-content/uploads/spwo-497k_022726.pdf",
     "sai": "https://www.sp-funds.com/wp-content/uploads/spfunds-485bpos_022626-SAI-SPTE.pdf",
-    "annualReport": "https://www.sp-funds.com/wp-content/uploads/SP_Financial_Statments_annual_report.pdf",
+    "annualReport": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-Trust-Annual-Report-10.31.2026-Final.pdf",
     "semiAnnualReport": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-Trust-SAR-4.30.2026-Final.pdf",
     "certificateOfShariaAccreditation": "https://www.sp-funds.com/wp-content/uploads/SPWO-Certificate-of-Sharia-Accreditation-2023.pdf",
     "shariaAuditorReport": "https://www.sp-funds.com/wp-content/uploads/SPWO-Shariah-Auditors-Report-2026-SP-Funds.pdf",
@@ -352,7 +352,7 @@
     "fiscalQ1Holdings": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-SP-World-ex-US-ETF-1.31.2026-SOI_v2.pdf",
     "fiscalQ3Holdings": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-SP-World-ex-US-ETF-7.31.2026-SOI.pdf",
     "proxyVotes": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-Trust-Voting-Table.xlsx",
-    "annualTsr": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-SP-World-ex-US-ETF.pdf"
+    "annualTsr": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-SP-World-ex-US-ETF-TSR-10.31.26-Final.pdf"
   },
   "performance": {
     "benchmark": "SPDUESUT",

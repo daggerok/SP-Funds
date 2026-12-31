@@ -8,20 +8,20 @@
   "terValue": 0.55,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$40.49",
-  "navValue": 40.49,
-  "aum": "$241.91M",
-  "aumValue": 241910000,
-  "asOfDate": "2026-12-29",
+  "nav": "$40.25",
+  "navValue": 40.25,
+  "aum": "$243.52M",
+  "aumValue": 243520000,
+  "asOfDate": "2026-12-30",
   "inceptionDate": "2023-11-30",
   "exchange": "NYSE Arca",
-  "closePrice": "$40.63",
-  "closePriceValue": 40.63,
-  "closePriceAsOfDate": "2026-12-29",
-  "premiumDiscount": "0.35%",
-  "premiumDiscountValue": 0.35,
-  "sharesOutstanding": 5975000,
-  "midpoint": 241927750,
+  "closePrice": "$40.23",
+  "closePriceValue": 40.23,
+  "closePriceAsOfDate": "2026-12-30",
+  "premiumDiscount": "-0.05%",
+  "premiumDiscountValue": -0.05,
+  "sharesOutstanding": 6050000,
+  "midpoint": 243512500,
   "cusip": "84612A101",
   "isin": null,
   "distributions": {
@@ -284,8 +284,8 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": 27.9,
-    "dividendYield": 1.41,
-    "dividendYieldText": "1.41%",
+    "dividendYield": 1.43,
+    "dividendYieldText": "1.43%",
     "dividendYieldBasis": "indicated",
     "secYield": 0.19,
     "secYieldText": "0.19%",
@@ -297,18 +297,18 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 107,
-    "asOfDate": "2026-12-30"
+    "totalRows": 108,
+    "asOfDate": "2026-12-31"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 772,
-    "asOfDate": "2026-12-30"
+    "totalRows": 773,
+    "asOfDate": "2026-12-31"
   },
-  "generatedAt": "2026-12-30T23:40:23Z",
+  "generatedAt": "2026-12-31T20:31:05Z",
   "netTerValue": 0.55,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -329,11 +329,11 @@
     "benchmark": "S&P Global 1200 Shariah Information Technology (Sector) Capped (USD) TR"
   },
   "yields": {
-    "dividendYield": 1.41,
-    "dividendYieldText": "1.41%",
+    "dividendYield": 1.43,
+    "dividendYieldText": "1.43%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-    "distributionRate": 1.41,
+    "distributionRate": 1.43,
     "secYield": 0.19,
     "secYieldText": "0.19%",
     "secYieldKind": "official SP Funds 30-day SEC yield (fund page Fund Details)"
@@ -343,7 +343,7 @@
     "prospectus": "https://www.sp-funds.com/wp-content/uploads/spfunds-485bpos_022626-PRO-SPTE.pdf",
     "summaryProspectus": "https://www.sp-funds.com/wp-content/uploads/spte-497k_022726_web.pdf",
     "sai": "https://www.sp-funds.com/wp-content/uploads/spfunds-485bpos_022626-SAI-SPTE.pdf",
-    "annualReport": "https://www.sp-funds.com/wp-content/uploads/SP_Financial_Statments_annual_report.pdf",
+    "annualReport": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-Trust-Annual-Report-10.31.2026-Final.pdf",
     "semiAnnualReport": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-Trust-SAR-4.30.2026-Final.pdf",
     "factsheet": "https://www.sp-funds.com/wp-content/uploads/SPTE-Factsheet-2026-Q3.pdf",
     "fiscalQ1Holdings": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-SP-Global-Technology-ETF-1.31.2026-SOI.pdf",
@@ -351,7 +351,7 @@
     "certificateOfShariaAccreditation": "https://www.sp-funds.com/wp-content/uploads/SPTE-Certificate-of-Sharia-Accreditation-2023.pdf.pdf",
     "shariaAuditorReport": "https://www.sp-funds.com/wp-content/uploads/SPTE-Shariah-Auditors-Report-2026-SP-Funds.pdf",
     "proxyVotes": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-Trust-Voting-Table.xlsx",
-    "annualTsr": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-SP-Global-Technology-ETF-1.pdf"
+    "annualTsr": "https://www.sp-funds.com/wp-content/uploads/SP-Funds-SP-Global-Technology-ETF-TSR-10.31.26-Final.pdf"
   },
   "performance": {
     "benchmark": "SPSITUT",
