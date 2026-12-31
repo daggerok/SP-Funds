@@ -8,20 +8,20 @@
   "terValue": 0.55,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$28.40",
-  "navValue": 28.4,
-  "aum": "$247.07M",
-  "aumValue": 247070000,
-  "asOfDate": "2026-12-24",
+  "nav": "$28.36",
+  "navValue": 28.36,
+  "aum": "$246.69M",
+  "aumValue": 246690000,
+  "asOfDate": "2026-12-29",
   "inceptionDate": "2023-12-19",
   "exchange": "NYSE Arca",
-  "closePrice": "$28.53",
-  "closePriceValue": 28.53,
-  "closePriceAsOfDate": "2026-12-24",
-  "premiumDiscount": "0.46%",
-  "premiumDiscountValue": 0.46,
+  "closePrice": "$28.38",
+  "closePriceValue": 28.38,
+  "closePriceAsOfDate": "2026-12-29",
+  "premiumDiscount": "0.09%",
+  "premiumDiscountValue": 0.09,
   "sharesOutstanding": 8700000,
-  "midpoint": 247080000,
+  "midpoint": 246732000,
   "cusip": "84612A200",
   "isin": null,
   "distributions": {
@@ -284,8 +284,8 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": 14.8,
-    "dividendYield": 1.01,
-    "dividendYieldText": "1.01%",
+    "dividendYield": 1.03,
+    "dividendYieldText": "1.03%",
     "dividendYieldBasis": "indicated",
     "secYield": 0.92,
     "secYieldText": "0.92%",
@@ -298,18 +298,18 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 382,
-    "asOfDate": "2026-12-28"
+    "totalRows": 383,
+    "asOfDate": "2026-12-30"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 756,
-    "asOfDate": "2026-12-24"
+    "totalRows": 759,
+    "asOfDate": "2026-12-30"
   },
-  "generatedAt": "2026-12-25T19:18:50Z",
+  "generatedAt": "2026-12-30T20:13:52Z",
   "netTerValue": 0.55,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
@@ -330,11 +330,11 @@
     "benchmark": "S&P DM Ex-U.S. & EM 50/50 Shariah Index"
   },
   "yields": {
-    "dividendYield": 1.01,
-    "dividendYieldText": "1.01%",
+    "dividendYield": 1.03,
+    "dividendYieldText": "1.03%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-    "distributionRate": 1.01,
+    "distributionRate": 1.03,
     "secYield": 0.92,
     "secYieldText": "0.92%",
     "secYieldKind": "official SP Funds 30-day SEC yield (fund page Fund Details)"

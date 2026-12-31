@@ -1,0 +1,22 @@
+{
+  "ticker": "SPUR",
+  "kind": "history",
+  "page": 1,
+  "pageSize": 1000,
+  "totalRows": 1,
+  "headers": [
+    "Date",
+    "Close",
+    "Adj Close",
+    "Volume"
+  ],
+  "rows": [
+    {
+      "Date": "Dec 29 2026",
+      "Close": "19.87",
+      "Adj Close": "19.87",
+      "Volume": "52309"
+    }
+  ],
+  "asOfDate": "2026-12-29"
+}

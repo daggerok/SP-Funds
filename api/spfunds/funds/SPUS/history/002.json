@@ -3,7 +3,7 @@
   "kind": "history",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1764,
+  "totalRows": 1767,
   "headers": [
     "Date",
     "Close",
@@ -4594,7 +4594,25 @@
       "Close": "55.04",
       "Adj Close": "55.04",
       "Volume": "154600"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "54.95",
+      "Adj Close": "54.95",
+      "Volume": "512500"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "54.68",
+      "Adj Close": "54.68",
+      "Volume": "340700"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "54.22",
+      "Adj Close": "54.22",
+      "Volume": "404243"
     }
   ],
-  "asOfDate": "2026-12-24"
+  "asOfDate": "2026-12-30"
 }

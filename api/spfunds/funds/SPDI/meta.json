@@ -1,0 +1,124 @@
+{
+  "ticker": "SPDI",
+  "name": "The SP Funds Equity Income ETF",
+  "category": null,
+  "fundPage": "https://www.sp-funds.com/spdi/",
+  "dataFile": "funds/SPDI/meta.json",
+  "ter": "0.62%",
+  "terValue": 0.62,
+  "terGross": "—",
+  "terGrossValue": null,
+  "nav": "$20.00",
+  "navValue": 20,
+  "aum": "$0.00",
+  "aumValue": 0,
+  "asOfDate": "2026-12-28",
+  "inceptionDate": "2026-12-28",
+  "exchange": "NYSE Arca",
+  "closePrice": "$20.00",
+  "closePriceValue": 20,
+  "closePriceAsOfDate": "2026-12-28",
+  "premiumDiscount": "0.00%",
+  "premiumDiscountValue": 0,
+  "sharesOutstanding": 1,
+  "midpoint": 20,
+  "cusip": "84612A887",
+  "isin": null,
+  "distributions": {
+    "frequency": null,
+    "exDate": null,
+    "dividend": null,
+    "paymentsPerYear": null,
+    "headers": [
+      "Ex-Date",
+      "Record Date",
+      "Payable Date",
+      "Amount"
+    ],
+    "rows": []
+  },
+  "returns": {
+    "monthEnd": {
+      "asOfDate": null,
+      "ytd": null,
+      "yr1": null,
+      "yr3": null,
+      "yr5": null,
+      "yr10": null,
+      "sinceInception": null
+    },
+    "quarterEnd": {
+      "asOfDate": null,
+      "ytd": null,
+      "yr1": null,
+      "yr3": null,
+      "yr5": null,
+      "yr10": null,
+      "sinceInception": null
+    }
+  },
+  "metrics": {
+    "ytd": null,
+    "tr1y": null,
+    "tr3y": null,
+    "tr5y": null,
+    "tr10y": null,
+    "cagr3y": null,
+    "cagr5y": null,
+    "cagr10y": null,
+    "siAnn": null,
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "dividendYieldBasis": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "returnsBasis": "official SP Funds month-end NAV total returns (fund page Performance Statistics table, fund NAV row); cumulative 3/5/10-year figures derived exactly from the published annualized returns",
+    "performanceAsOf": null
+  },
+  "holdings": {
+    "pages": [],
+    "pageSize": 250,
+    "totalRows": 0,
+    "asOfDate": null
+  },
+  "history": {
+    "pages": [
+      "history/001.json"
+    ],
+    "pageSize": 1000,
+    "totalRows": 1,
+    "asOfDate": "2026-12-29"
+  },
+  "generatedAt": "2026-12-29T20:46:33Z",
+  "netTerValue": 0.62,
+  "source": {
+    "provider": "SP Funds (Sharia-compliant ETFs)",
+    "site": "https://www.sp-funds.com/",
+    "catalog": "https://www.sp-funds.com/",
+    "details": "https://www.sp-funds.com/spdi/",
+    "holdingsSource": "https://www.sp-funds.com/wp-content/uploads/data/TidalFG_Holdings_SPDI.csv",
+    "historySource": "https://query1.finance.yahoo.com/v8/finance/chart/SPDI (daily market price history)",
+    "distributionsSource": "https://query1.finance.yahoo.com/v8/finance/chart/SPDI",
+    "yahoo": "https://query1.finance.yahoo.com/v8/finance/chart/SPDI",
+    "trust": "Tidal Trust I",
+    "trustCik": "0001742912"
+  },
+  "identifiers": {
+    "cusip": "84612A887",
+    "isin": null,
+    "indexTicker": null,
+    "benchmark": null
+  },
+  "yields": {
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "dividendYieldBasis": null,
+    "dividendYieldKind": null,
+    "distributionRate": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "secYieldKind": null
+  },
+  "documents": {},
+  "performance": null
+}
