@@ -8,20 +8,20 @@
   "terValue": 0.5,
   "terGross": "—",
   "terGrossValue": null,
-  "nav": "$17.19",
-  "navValue": 17.19,
-  "aum": "$488.33M",
-  "aumValue": 488330000,
-  "asOfDate": "2026-12-30",
+  "nav": "$17.15",
+  "navValue": 17.15,
+  "aum": "$498.30M",
+  "aumValue": 498300000,
+  "asOfDate": "2026-12-31",
   "inceptionDate": "2019-12-27",
   "exchange": "NYSE",
-  "closePrice": "$17.22",
-  "closePriceValue": 17.22,
-  "closePriceAsOfDate": "2026-12-30",
-  "premiumDiscount": "0.15%",
-  "premiumDiscountValue": 0.15,
-  "sharesOutstanding": 28400000,
-  "midpoint": 488196000,
+  "closePrice": "$17.07",
+  "closePriceValue": 17.07,
+  "closePriceAsOfDate": "2026-12-31",
+  "premiumDiscount": "-0.49%",
+  "premiumDiscountValue": -0.49,
+  "sharesOutstanding": 29050000,
+  "midpoint": 498207500,
   "cusip": "886364702",
   "isin": null,
   "distributions": {
@@ -442,7 +442,7 @@
     ],
     "pageSize": 250,
     "totalRows": 178,
-    "asOfDate": "2026-12-31"
+    "asOfDate": "2027-01-04"
   },
   "history": {
     "pages": [
@@ -453,7 +453,7 @@
     "totalRows": 1760,
     "asOfDate": "2026-12-31"
   },
-  "generatedAt": "2026-12-31T20:31:05Z",
+  "generatedAt": "2027-01-01T20:51:43Z",
   "netTerValue": 0.5,
   "source": {
     "provider": "SP Funds (Sharia-compliant ETFs)",
